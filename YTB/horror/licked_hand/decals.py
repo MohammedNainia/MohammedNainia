@@ -154,3 +154,54 @@ for h in range(12):
     a = math.radians(h * 30); r1, r2 = 200, 230 if h % 3 else 190
     d.line((256 + r1 * math.sin(a), 256 - r1 * math.cos(a), 256 + r2 * math.sin(a), 256 - r2 * math.cos(a)), fill=(30, 30, 34, 255), width=10 if h % 3 == 0 else 6)
 save(im, 'clock_face')
+
+
+# ================================================================== The Back Seat (Haru #10)
+def man(name, brows='flat', mouth='line', beard=False):
+    """the trucker: dot eyes, heavy brows; with a beard the mouth sits low in it"""
+    im = blank(); d = ImageDraw.Draw(im)
+    for s in (-1, 1):
+        cx = 256 + s * 94
+        d.ellipse((cx - 24, 226, cx + 24, 278), fill=INK); d.ellipse((cx - 12, 234, cx - 2, 244), fill=(255, 255, 255, 230))
+        if brows == 'angry': d.line((cx - s * 40, 196, cx + s * 34, 172), fill=INK, width=16)   # inner ends down
+        elif brows == 'up': d.line((cx - s * 40, 168, cx + s * 34, 190), fill=INK, width=16)
+        else: d.line((cx - 38, 184, cx + 38, 184), fill=INK, width=16)
+    my = 380
+    if mouth == 'shout': d.ellipse((214, my - 30, 298, my + 46), fill=INK); d.rectangle((228, my - 26, 284, my - 14), fill=(245, 245, 240, 255))
+    else: d.line((222, my, 290, my), fill=INK, width=10)
+    save(im, name)
+
+
+man('trucker_calm'); man('trucker_shout', 'angry', 'shout'); man('trucker_worried', 'up', 'line')
+
+im = Image.new('RGBA', (512, 512), (14, 14, 18, 255)); d = ImageDraw.Draw(im)      # the face inside the hood: dark, two pale eyes
+for s in (-1, 1): d.ellipse((256 + s * 90 - 16, 236, 256 + s * 90 + 16, 262), fill=(215, 215, 205, 255))
+save(im, 'hood_face')
+
+im = blank(512, 512); d = ImageDraw.Draw(im)                                       # speedometer
+d.ellipse((16, 16, 496, 496), fill=(10, 14, 22, 255), outline=(90, 170, 255, 255), width=10)
+for k in range(11):
+    a = math.radians(-135 + k * 27); r1, r2 = 190, 226
+    d.line((256 + r1 * math.sin(a), 256 - r1 * math.cos(a), 256 + r2 * math.sin(a), 256 - r2 * math.cos(a)), fill=(150, 210, 255, 255), width=8)
+    d.text((256 + 150 * math.sin(a), 256 - 150 * math.cos(a)), str(k * 10), font=font('arialbd.ttf', 34), fill=(170, 220, 255, 255), anchor='mm')
+d.text((256, 360), 'MPH', font=font('arialbd.ttf', 36), fill=(120, 180, 240, 255), anchor='mm')
+save(im, 'speedo')
+
+im = Image.new('RGBA', (1024, 256), (20, 110, 60, 255)); d = ImageDraw.Draw(im)  # the petrol station sign
+d.text((512, 128), 'FUEL  24H', font=font('impact.ttf', 170), fill=(255, 255, 255, 255), anchor='mm')
+save(im, 'fuel_sign')
+
+im = blank(512, 512); d = ImageDraw.Draw(im); R = random.Random(11)              # a handprint on a fogged window
+for _ in range(2600):
+    x, y = R.uniform(0, 512), R.uniform(0, 512); d.ellipse((x - 6, y - 6, x + 6, y + 6), fill=(225, 232, 240, 38))
+hp = Image.new('L', (512, 512), 0); hd = ImageDraw.Draw(hp)
+hd.rounded_rectangle((176, 250, 340, 420), 50, fill=255)                         # palm
+for i, (x, l) in enumerate(((186, 120), (226, 150), (266, 156), (306, 130))):   # fingers
+    hd.rounded_rectangle((x, 250 - l, x + 30, 270), 15, fill=255)
+hd.rounded_rectangle((330, 300, 400, 330), 15, fill=255)                         # thumb
+hp = hp.filter(ImageFilter.GaussianBlur(4))
+im.paste(Image.new('RGBA', (512, 512), (0, 0, 0, 0)), (0, 0), hp)               # the hand wiped the fog clear
+d = ImageDraw.Draw(im)
+for i in range(6):                                                               # drips from the print
+    x = R.uniform(190, 330); d.line((x, 420, x, 420 + R.uniform(20, 70)), fill=(225, 232, 240, 70), width=4)
+save(im, 'fog_hand')
