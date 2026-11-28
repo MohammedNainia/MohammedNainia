@@ -209,3 +209,16 @@ on screen at frame 0, even in wordless reels.**
 - The YouTube Data API works through the proxy with no key parameter (`https://www.googleapis.com/youtube/v3/...`).
   `i.ytimg.com` (thumbnails) was added to the environment's allowed hosts on Nov 24.
 - Useful skills in `.claude/skills`: clay-character, camera-cinematography (Blender camera work), writing-principles, storyteller, cinematic-director.
+
+## Render speed (benchmarked 2026-11-28 on Sector B13, RTX 5090 laptop, 1080x1920)
+- Measure, don't guess: `blender -b -P scenes/render_bench.py -- scenes/<scene>.py 72,300,456 --res 1080 1920 --samples 96`
+  renders those frames under several settings (`sync` = 1 sample, i.e. scene update + BVH only) and prints seconds;
+  `BENCH_CONFIGS='{"name": {"samples": 48, ...}}'` adds your own Cycles settings. Images land in renders/bench/ to compare.
+- Sampling is the cost, not scene sync (0.6 to 1.7 s of a 5 to 11 s frame). 48 samples with fast_cycles() and the
+  denoiser looks the same as 96 (mean pixel difference under 1/255) and is about 45% faster: it is now the cli default.
+  32 samples is about 60% faster and still clean on the close-ups; fine for drafts.
+- Volume step rate made no difference on the fog shots.
+- The machine matters more than the settings: the same 24 frames took 5 s each in a quiet test and 17 to 24 s each
+  during the full Sector B13 render. The laptop GPU sits at 86 to 88 C and hits its thermal and power limits. For long
+  renders: plug in, use the Windows/vendor performance power mode, keep the vents clear (a cooling pad helps), and
+  don't game or run other GPU work alongside. Expect about 528 frames x 3 to 4 s = 30 to 40 min at 48 samples.
