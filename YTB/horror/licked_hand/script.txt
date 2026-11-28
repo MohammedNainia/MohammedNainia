@@ -1,0 +1,56 @@
+Haru #9 "Humans Can Lick Too" (NARRATED, about 50 s, 9:16, Blender clay)
+Based on the classic American urban legend "The Licked Hand" / "Humans Can Lick Too" (folklore, free to adapt).
+Our version: the dog lives (she was shut in the bathroom all night), which keeps the twist and stays safe for the feed.
+Goal: 50% or more stayed to watch at 48 h (Sector B13 is the comparison).
+
+Cast: Haru (leads, narrates), Mochi (her small clay dog: round, cream and brown, curly tail), the thing under the bed
+(never shown whole: a long grey arm, a wet tongue, and at the end two eyes and a smile in the dark).
+Sets: Haru's bedroom at night (bed, rug, lamp, window, door; reuse the under_bed / lights_off bedroom), the hallway,
+the bathroom with a mirror (reuse mirror_rules if it fits), the kitchen at morning.
+Opening rules: a white hook line from frame 0, a sound inside 0.5 s (a wet lick on frame 0), and a loop back to frame 0.
+
+Voices:
+  Haru: Samara X (Eleven v3, stability 0.5, one generation per line), quiet, close, whispering at night.
+  Newsreader: a calm adult voice from the TV, band-limited in post (pink italic caption).
+
+HOOK LINE (white, frame 0 to 3 s):
+  "Something licked my hand last night."
+  "It wasn't my dog."
+
+0.0   FRAME 0. Dark bedroom, close and low: Haru's hand hanging over the edge of the bed into the black gap underneath.
+      SOUND 0.0: a slow, wet lick. Her fingers twitch, then relax.
+      n1 Haru [whispering]: Something licked my hand last night. It wasn't my dog.
+5.0   Evening, warm lamp light. Haru on the sofa with Mochi on her lap, the TV glowing.
+      n2 Haru [softly]: My parents were away for the night. Just me and Mochi.
+8.5   Close on the TV: a news report, a blurry photo, a red ESCAPED banner.
+      NEWS [calm, through the TV]: ...escaped earlier this evening. Residents are asked to lock their doors.
+12.5  Quick cuts: Haru turning the key in the front door, pulling a window latch, the back door bolt, all with Mochi
+      trotting behind her.
+      n3 Haru [softly]: So I locked every door. Every window. Then I went to bed.
+17.5  Bedroom, dark. Mochi's basket by the door is empty. Haru in bed, eyes open. SOUND: drip... drip... from the hall.
+      n4 Haru [whispering]: At midnight I heard dripping. I reached down. A warm tongue. Mochi was there.
+      Her hand slides off the bed into the dark. SOUND: a lick. Her shoulders drop. She closes her eyes.
+24.0  The clock: 2:14. SOUND: a far-off scratching, slow, again and again.
+      n5 Haru [whispering]: At two, a scratching sound. I reached down again. Lick.
+29.0  The clock: 4:02. Low angle under the bed, her fingers in the dark. Something breathes on them.
+      n6 Haru [barely a whisper]: At four, something breathed on my fingers. Then it licked. Slowly.
+      SOUND: a long, slow lick, much bigger than a dog's.
+34.0  MORNING, cold daylight. The kitchen. Mochi's bowl is full.
+      n7 Haru [softly]: In the morning, Mochi didn't come for breakfast.
+37.0  The hallway. Under the bathroom door: deep claw scratches. Haru opens it. Mochi bolts out into her arms, shaking.
+      n8 Haru [shaken]: She'd been locked in the bathroom all night. Scratching to get out.
+42.0  Haru looks up. The mirror. Written across it in something wet and running:
+      "HUMANS CAN LICK TOO"
+      SOUND: silence, one drip into the sink.
+45.5  Close on Haru, holding Mochi, face drained.
+      n9 Haru [whispering]: I locked every door. I never checked under the bed.
+49.0  Back in the bedroom, the camera low on the floor, looking into the dark under the bed. Two pale eyes open.
+      A long, wide smile. HARD CUT to frame 0: her hand hanging into the dark, the lick. The loop.
+
+NOTES
+- YouTube title: "Something licked my hand last night. It wasn't my dog. #shorts #horror"
+- Pinned comment: "Would you have checked under the bed?"
+- No music. Clock tick, house creaks, the drip, the scratching, the licks. Silence before the mirror.
+- The thing under the bed is never seen whole. The mirror line is the reveal; the eyes are the button.
+- New to build: Mochi (dog puppet, reusable), the long grey arm and tongue, the bathroom mirror writing, the TV news
+  screen, a wall clock with settable hands.
