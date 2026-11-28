@@ -1,0 +1,55 @@
+Haru #10 "The Back Seat" (NARRATED, about 55 s, 9:16, blocky style)
+Based on the classic urban legend "The Killer in the Back Seat" (folklore, free to adapt).
+The twist: the truck was never the threat. Every high-beam flash made the man hiding behind her duck back down.
+The second half replays the same drive from the back seat, so a rewatch shows what the flashes were doing.
+Goal: 50% or more stayed to watch at 48 h; compare with Humans Can Lick Too (the first blocky reel).
+
+Cast: Haru (leads, narrates; just passed her driving test, driving her mum's car home from a late cafe shift),
+the trucker (big, beard, cap, scary at first, the hero; one shouted line), the man in the back seat (only ever a
+dark hooded shape, pale hands, eyes in the mirror; never clear, no weapon on screen).
+Sets: a petrol station at night (pumps, buzzing sign, the car under the light), the inside of her car (dashboard,
+seats, rear-view mirror), an empty country road with trees, her driveway at home.
+Opening rules: a white hook line from frame 0, a sound inside 0.5 s (a high-beam thump on frame 0), and a loop back
+to frame 0.
+
+Voices:
+  Haru: Samara X (Eleven v3, stability 0.5, British, one generation per line), tense, close, telling it the next day.
+  Trucker: a deep, rough adult voice, shouting through the car window (pink italic caption, muffled by the glass).
+
+HOOK LINE (white, frame 0 to about 4 s):
+  "A truck followed me home last night,"
+  "flashing its high beams the whole way."
+
+0.0   FRAME 0. Close on the rear-view mirror: Haru's eyes, wide. Blinding high beams fill the back window. FLASH.
+      SOUND 0.0: a low thump with the flash, the engine under it.
+      n1 Haru [tense, quiet]: A truck followed me home last night, flashing its high beams the whole way.
+5.0   The petrol station, late. A buzzing sign. Haru fills the car, then walks inside to pay. Wide: the car alone under
+      the light; the back door is not quite shut, and something dark moves behind its window (easy to miss).
+      n2 Haru [softly]: I'd just got my licence. Mum's car. I stopped for petrol on the way home.
+12.0  Driving. A dark country road, trees, no other cars. Far behind, two headlights appear and close in fast.
+      n3 Haru [uneasy]: The road was empty. Then a truck came up behind me.
+17.0  FLASH: the inside of the car goes white. Haru squints into the mirror. Dark. FLASH again.
+      n4 Haru [scared]: Every few seconds. Flash. Flash. Like he wanted me to pull over.
+23.0  Her foot presses down. The speedometer climbs. The truck stays right on her bumper. Tears on her face.
+      n5 Haru [scared, fast]: I didn't stop. I drove faster. So did he.
+28.0  The driveway. She skids in. The truck screeches in behind her. The trucker jumps down and runs at her car.
+      n6 Haru [breathless]: I got home, and he pulled in right behind me.
+32.0  He pounds on her window, pointing past her, into the back.
+      TRUCKER [shouting, through the glass]: Get out! There's someone in your back seat!
+35.0  THE REPLAY. The same drive, seen from the back seat. A hooded man sits up slowly behind her, pale hands
+      reaching for her neck. FLASH: he drops flat. He rises again. FLASH: he drops.
+      SOUND: his breathing, close (it was faintly there the whole drive).
+      n7 Haru [shaken, quiet]: Every time he flashed his lights, the man behind me ducked back down.
+45.0  The driveway. The rear door swings open by itself. A dark shape runs off between the houses.
+      n8 Haru [whispering]: He'd been in my car since the petrol station.
+50.0  Close on the rear-view mirror: the back seat is empty. A hand print slowly fades from the fogged back window.
+      Silence. HARD CUT to frame 0: her eyes in the mirror, the high beams, FLASH. The loop.
+
+NOTES
+- YouTube title: "A truck followed me home flashing its high beams #shorts #horror"
+- Pinned comment: "Would you have pulled over?"
+- No music. Engine hum, indicator tick, fuel pump click, the truck's diesel closing in, one horn, a thump on every
+  flash, the skid. The man's breathing only becomes clear in the replay.
+- The replay is the payoff: build the flash shots so the back-seat angle matches them flash for flash.
+- New to build: the car (blocky, interior and exterior), the truck and trucker, the hooded man, the petrol station,
+  the road, the driveway. The car and truck are reusable.
