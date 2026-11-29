@@ -1,0 +1,55 @@
+Haru #12 "The Window" (NARRATED, about 90 s, 9:16, blocky style)
+Based on "The Boarded Window" by Ambrose Bierce (1891, public domain). Bierce's structure and ending, moved to an
+English cottage. A vigil over a body; something comes for it in the dark; the morning shows she was alive, and fought.
+Goal: a well-written story first. Compare stayed-to-watch with The Paw (95 s).
+
+Cast: Haru (narrates, years later, flat and tired; never says the worst thing out loud), Nan (on the table, then on the
+floor; never moves on screen), the thing (never seen: breathing, the creak of the table, a shape in the lightning).
+Set: one room of an old cottage. A table with Nan under a sheet to the chest, one candle, a window with shutters that
+bang in the storm, a fireplace with a poker, a chair by the window. Rain all night; lightning is the only light in the dark.
+Opening rules: white hook from frame 0, a sound inside 0.5 s (rain and a shutter knock), loop back to frame 0.
+
+Voice: Haru, Samara X (Eleven v3, stability 0.5, British, one generation per line). Quiet, tired, close to the mic.
+
+HOOK LINE (white, frame 0 to about 4 s):
+  "I sat up all night with my nan's body."
+  "In the morning, she'd moved."
+
+n1   My nan died on a Tuesday, in the cottage she'd lived in for sixty years.
+     (The cottage in the rain, one lit window. Inside: Nan on the table, the sheet, Haru standing.)
+n2   The road was flooded. The doctor couldn't come till morning, so I sat up with her.
+     (The flooded lane. Haru pulling the chair to the window.)
+n3   You don't leave them alone the first night. That's what she always said.
+     (Nan's photo on the mantel. The candle being lit.)
+n4   I washed her face. I folded her hands. I closed her eyes. Twice. The left one kept opening.
+     (Close: the cloth, the hands, Haru's fingers on the eyelids. The left lid slowly opening a crack. The clue.)
+n5   I lit one candle, sat by the window, and at some point I fell asleep.
+     (Wide, still. The candle burning down. Haru's head dropping.)
+n6   I woke in the dark. The candle was out. Something was on the table with her.
+     (Black. Rain. A lightning flash: the table, a hunched shape beside the sheet, gone. Black.)
+n7   Not her. Something heavier. It breathed like a dog that's been running.
+     (Black. Breathing. A flash: Haru's face, eyes wide, in the chair.)
+n8   I could hear the table creak. I could hear something wet.
+     (Black. The creak. A flash: the table leg, shaking.)
+n9   I found the poker by the fire, and I swung it into the dark until I couldn't lift my arms.
+     (Flashes: her hand on the poker; her swinging; black; swinging; black.)
+n10  The window banged open. Something went through it. Then just the rain.
+     (A flash: the shutters open, a dark shape through them. Rain on the floor.)
+n11  When it got light, Nan wasn't on the table.
+     (Grey dawn. The empty table, the sheet half on the floor.)
+n12  She was on the floor under the window. Her hands weren't folded any more. There was fur under her nails.
+     (Slow tilt down to the floor. Nan's hands, clawed, dark fur in the nails.)
+n13  And in her teeth, she was holding a piece of its ear.
+     (Nan's face from the side, jaw clenched. A dark scrap. Both eyes open.)
+n14  There was a mark on her temple. The shape of the poker.
+     (The poker on the floor beside her. Haru's hands, shaking.)
+n15  The doctor wrote that she died on Tuesday.   (pause)   I let him.
+     (Haru alone by the window in the grey light. Hard cut to frame 0: Nan on the table, the candle lit, the rain.)
+
+NOTES
+- YouTube title: "I sat up all night with my nan's body. In the morning, she'd moved #shorts #horror"
+- Pinned comment: "When did she wake up?"
+- No music. Rain all night, the shutter knocking, the candle hiss, the thing's breathing (an animal, never a voice),
+  the table creaking, wet sounds kept low, the poker swings, thunder with every flash, birds at dawn.
+- Never show the thing clearly. Never show Nan move. Nothing graphic: fur, a scrap in her teeth, a mark.
+- One set to build: the cottage room (plus an outside of the cottage in the rain for n1, and the flooded lane for n2).
