@@ -25,9 +25,9 @@ def grade(a):
 
 # 9:16
 t = grade(im); d = ImageDraw.Draw(t)
-text(d, (540, 470), "DON'T", 210, (255, 255, 255))
-text(d, (540, 680), 'WISH', 250, (255, 255, 255))
-text(d, (900, 1330), '400x', 130, (230, 30, 30), 9)
+text(d, (540, 1430), "DON'T", 230, (255, 255, 255))
+text(d, (540, 1660), 'WISH', 270, (255, 255, 255))
+text(d, (230, 330), '400x', 140, (230, 30, 30), 9)
 t.save(os.path.join(HERE, 'thumb_1080x1920.png')); print('thumb_1080x1920.png')
 
 # 16:9: the middle of the frame, scaled to 1280 wide

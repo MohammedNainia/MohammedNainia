@@ -353,7 +353,7 @@ def reach(u):
     HARU.joint('neck', -18 * ease(u), 0, 0)
 
 
-HOOK_CAM = (M(-0.36, 0.98, 1.0), M(-0.63, 1.38, 0.77), 42)          # frame 0 and the last frame (the loop)
+HOOK_CAM = (M(-0.36, 0.98, 1.0), M(-0.63, 1.38, 0.79), 42)          # frame 0 and the last frame (the loop)
 
 
 def shot_hook(t, a, b):
@@ -618,8 +618,8 @@ def shot_nail(t, a, b):
 def shot_thumb(t, a, b):
     HARU.place(M(8.72, -0.45, 0), rz=heading(M(8.72, -0.45, 0), M(8.45, -1.6, 0))); HARU.face('terrified')
     R = HARU.state['rot'].to_matrix(); HARU.aim('armR', R @ M(0.25, -0.35, 0.9), front_hint=R @ M(0, -1, 0)); HARU.joint('armL', -30, 0, 20)
-    MUM.place(M(8.08, 0.5, 0), rz=heading(M(8.08, 0.5, 0), M(8.4, -1.6, 0))); MUM.face('eyeless'); MUM.joint('neck', 8, 0, 10)
-    return (M(8.58, -1.55, 0.82), M(8.5, 0.05, 0.92), 28)
+    MUM.place(M(7.72, 0.45, 0), rz=heading(M(7.72, 0.45, 0), M(8.5, -1.8, 0))); MUM.face('eyeless'); MUM.joint('neck', 8, 0, 0)
+    return (M(8.62, -1.5, 0.85), M(8.45, 0.05, 0.92), 24)
 
 
 SHOTS = dict(hook=(shot_hook, ['shop']), hookface=(shot_hookface, ['shop']), keeper=(shot_keeper, ['shop']), tag=(shot_tag, ['shop']),
@@ -689,7 +689,7 @@ for fr in frames:
     cs = curled(t) if not THUMB else [1, 1, 0]
     pose_paw(HELD_F, cs); pose_paw(SHELF_F, [0, 0, 0])
     HELD_PAW.scale = (1, 1, 1) if held else (B.HIDE,) * 3
-    SHELF_PAW.scale = (B.HIDE,) * 3 if held else (1, 1, 1)
+    SHELF_PAW.scale = (B.HIDE,) * 3 if held else ((1.35,) * 3 if name in ('hook', 'reach') else (1, 1, 1))
     cam(fr, pos, tgt, lens)
     for av in CAST: av.key(fr)
     for ob in [HELD_PAW, SHELF_PAW, BELL, NAIL, BIRD, SECOND, MINUTE, HOUR] + WINGS + CEREAL + INBOWL + [p for f in HELD_F for p in f]:
