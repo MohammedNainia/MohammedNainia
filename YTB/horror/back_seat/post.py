@@ -171,9 +171,21 @@ put(FX, hiss(), 29.8, -22)                                                      
 put(FX, clip(os.path.join(TF, '05_bedroom_door.mp3'), sec=0.8), 30.2, -16)                     # his cab door
 put(FX, clip(os.path.join(SB, 'steps.mp3'), sec=1.6), 30.4, -16)                               # running at her car
 put(FX, clip(os.path.join(TF, '11_door_knocks_variations.mp3'), 'lowpass=f=2200', sec=1.4), 31.95, -12)   # fists on the glass
-br = fade(rms_norm(load(os.path.join(SB, 'breath2.mp3'), 'lowpass=f=1800')), 0.3, 0.6)          # his breathing
-put(FX, np.resize(br, int(10.0 * SR)), 14.6, -42)                                              # there all along, barely
-put(FX, fade(np.resize(br, int(9.9 * SR)), 0.3, 0.5), 35.6, -19)                                 # and clear in the replay
+def rasp(sec, period=3.4):
+    """his breathing: slow, dry air through the nose, no voice in it at all (a recorded breath read as a moan):
+    filtered noise only, a short inhale and a longer flat exhale, with a little grit on each exhale"""
+    s = tt(sec); ph = (s % period) / period
+    inh = np.clip(np.sin(np.pi * ph / 0.35), 0, 1) * (ph < 0.35)
+    exh = np.clip(np.sin(np.pi * (ph - 0.42) / 0.5), 0, 1) * ((ph > 0.42) & (ph < 0.92))
+    n = rng.standard_normal(len(s))
+    x = band(n, 900, 3800) * inh * 0.6 + band(n, 350, 1600) * exh ** 1.5
+    grit = (rng.random(len(s)) < 0.004).astype(float) * exh
+    x = x + band(grit, 600, 2500) * 3.0
+    return fade(rms_norm(x), 0.3, 0.6)
+
+
+put(FX, rasp(10.0), 14.6, -44)                                                                  # there all along, barely
+put(FX, rasp(9.9), 35.6, -24)                                                                   # and close in the replay
 put(FX, rewind(), 35.2, -16)
 put(FX, clip(os.path.join(TF, '05_bedroom_door.mp3'), sec=1.2), 45.9, -15)                     # the back door swings open
 put(FX, clip(os.path.join(SB, 'steps.mp3'), 'lowpass=f=2500', sec=2.2), 46.4, -18)            # someone running off
