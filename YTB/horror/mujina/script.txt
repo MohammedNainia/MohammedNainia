@@ -45,7 +45,8 @@ n13  He put down his ladle.
      SELLER: "Was it like this?"
      (He turns in held steps. His hand rises to his face.)
 n14  And he wiped his hand down his face, and it was smooth.   (the lantern goes out)
-     (THE SECOND SCARE: the smooth face in lantern light, then black and silence. Hearn's ending.)
+     (THE SECOND SCARE: the smooth face in lantern light, then the lantern dies: black for 0.5 s only, straight
+     into n15. Hearn's ending. Black never holds longer than half a second anywhere in the reel.)
 n15  They found me at sunrise, at the bottom of the slope. By the water. Crying into my sleeve.
      (Grey dawn on the moat. Haru crouched exactly where the girl was, sleeve over her face.)
 n16  A boy stopped and asked if I was hurt.   (pause)   I lowered my sleeve.
