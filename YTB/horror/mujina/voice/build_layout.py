@@ -1,5 +1,6 @@
 """Lay "Mujina" lines on the timeline; write layout.json and words.json ([word, start, end, other_speaker]).
-Haru: Samara X (Eleven v3, stability 0.5, British) at 1.25x. The seller (s1, s2): Artlist "Professor" (British) at 1.08x.
+Haru: Samara X (Eleven v3, stability 0.5, British) at 1.25x. n7, n14 use the [whispers] tag ([whispering] was ignored);
+n6, n8 needed stability 0 to really whisper. The spoken takes are kept in spoken/. The seller (s1, s2): Artlist "Professor" (British) at 1.08x.
 .wav = Artlist .mp3 with silence trimmed from both ends, then atempo, 48 kHz mono. Word timings from raw_words.json
 (faster-whisper small.en); the script's words replace Whisper's when the counts match, else they are spread evenly."""
 import json, wave

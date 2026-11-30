@@ -37,98 +37,98 @@
  {
   "name": "n6",
   "start": 31.73,
-  "end": 34.07,
+  "end": 34.75,
   "offset": 31.73,
   "audio": "n6"
  },
  {
   "name": "n7",
-  "start": 36.07,
-  "end": 42.69,
-  "offset": 36.07,
+  "start": 36.75,
+  "end": 43.15,
+  "offset": 36.75,
   "audio": "n7"
  },
  {
   "name": "n8",
-  "start": 43.49,
-  "end": 50.59,
-  "offset": 43.49,
+  "start": 43.95,
+  "end": 51.06,
+  "offset": 43.95,
   "audio": "n8"
  },
  {
   "name": "n9",
-  "start": 51.59,
-  "end": 56.54,
-  "offset": 51.59,
+  "start": 52.06,
+  "end": 57.01,
+  "offset": 52.06,
   "audio": "n9"
  },
  {
   "name": "n10",
-  "start": 57.34,
-  "end": 63.32,
-  "offset": 57.34,
+  "start": 57.81,
+  "end": 63.79,
+  "offset": 57.81,
   "audio": "n10"
  },
  {
   "name": "n11",
-  "start": 63.82,
-  "end": 66.75,
-  "offset": 63.82,
+  "start": 64.29,
+  "end": 67.22,
+  "offset": 64.29,
   "audio": "n11"
  },
  {
   "name": "s1",
-  "start": 67.15,
-  "end": 70.34,
-  "offset": 67.15,
+  "start": 67.62,
+  "end": 70.81,
+  "offset": 67.62,
   "audio": "s1"
  },
  {
   "name": "n12",
-  "start": 70.74,
-  "end": 74.88,
-  "offset": 70.74,
+  "start": 71.21,
+  "end": 75.35,
+  "offset": 71.21,
   "audio": "n12"
  },
  {
   "name": "n13",
-  "start": 75.38,
-  "end": 76.7,
-  "offset": 75.38,
+  "start": 75.85,
+  "end": 77.17,
+  "offset": 75.85,
   "audio": "n13"
  },
  {
   "name": "s2",
-  "start": 77.3,
-  "end": 78.41,
-  "offset": 77.3,
+  "start": 77.77,
+  "end": 78.88,
+  "offset": 77.77,
   "audio": "s2"
  },
  {
   "name": "n14",
-  "start": 79.01,
-  "end": 83.41,
-  "offset": 79.01,
+  "start": 79.48,
+  "end": 83.07,
+  "offset": 79.48,
   "audio": "n14"
  },
  {
   "name": "n15",
-  "start": 84.31,
-  "end": 89.46,
-  "offset": 84.31,
+  "start": 83.97,
+  "end": 89.12,
+  "offset": 83.97,
   "audio": "n15"
  },
  {
   "name": "n16",
-  "start": 90.26,
-  "end": 95.42,
-  "offset": 90.26,
+  "start": 89.92,
+  "end": 95.08,
+  "offset": 89.92,
   "audio": "n16"
  },
  {
   "name": "END",
-  "start": 96.9,
-  "end": 96.9,
-  "offset": 96.9
+  "start": 96.6,
+  "end": 96.6,
+  "offset": 96.6
  }
 ]
