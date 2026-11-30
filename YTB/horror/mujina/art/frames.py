@@ -2,7 +2,7 @@
   python frames.py [b d ...]   ->  out/<frame>.png and out/sheet.jpg"""
 import os, sys, math
 import numpy as np
-from PIL import Image, ImageFont, ImageDraw
+from PIL import Image, ImageFont, ImageDraw, ImageFilter
 from paper import Layer, put, background, glow, finish, R, INK, W, H, SS
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out'); os.makedirs(OUT, exist_ok=True)
@@ -67,16 +67,16 @@ def frame_b():
     put(cv, f, rim_rgb=(170, 168, 160))
 
     hf = Layer(17)                                                  # front hair over the forehead and down the cheeks
-    hf.oval(540, 650, 190, 62, HAIR)
+    hf.oval(540, 668, 176, 46, HAIR)
     hf.fill([(386, 690), (420, 690), (404, 860), (380, 960), (350, 860)], HAIR)
     hf.fill(mirror([(386, 690), (420, 690), (404, 860), (380, 960), (350, 860)]), HAIR)
     for i in range(5): hf.stroke([(380 + i * 30, 640), (540, 610 + i * 4), (700 - i * 30, 640)], 2.0, (60, 64, 92))
     put(cv, hf, rim_rgb=MOON_RIM)
 
     t = Layer(18)                                                   # tsunokakushi: the bride's white hood band
-    t.fill([(330, 650), (360, 560), (540, 512), (720, 560), (750, 650), (710, 618), (540, 586), (370, 618)], WHITE)
-    for i in range(3): t.stroke([(380, 600 + i * 14), (540, 556 + i * 14), (700, 600 + i * 14)], 1.8, (140, 138, 140))
-    t.shade([(540, 520), (720, 560), (750, 650), (600, 600)], COOL, 30)
+    t.fill([(352, 690), (372, 612), (450, 566), (540, 552), (630, 566), (708, 612), (728, 690), (690, 664), (540, 640), (390, 664)], WHITE)
+    for i in range(4): t.stroke([(390, 640 + i * 10), (540, 590 + i * 12), (690, 640 + i * 10)], 1.5, (150, 148, 150))
+    t.shade([(560, 556), (708, 612), (728, 690), (620, 640)], COOL, 24); t.vgrad(552, 690, (1.05, 1.05, 1.08), (0.8, 0.8, 0.9))
     put(cv, t, rim_rgb=MOON_RIM)
 
     p = Layer(19)                                                   # tortoiseshell comb and pins, a dangling kanzashi
@@ -181,16 +181,22 @@ def frame_a():
     glow(cv, 780, 330, 260, (150, 160, 210), 0.55)
     m = Layer(2); m.oval(780, 330, 96, 96, (222, 216, 190)); m.shade(oval=(820, 350, 50, 30), k=(0.86, 0.86, 0.9), blur=20)
     put(cv, m, rim=1.6, rim_rgb=(200, 196, 180))
-    for i in range(4):                                              # torn cloud strips
-        c = Layer(60 + i); y = 440 + i * 90; x = 300 + (i % 2) * 300
-        c.fill([(x - 260, y), (x - 120, y - 30), (x + 120, y - 26), (x + 300, y + 4), (x + 120, y + 24), (x - 140, y + 22)], (46, 48, 72))
-        put(cv, c, rim_rgb=(70, 72, 96), shadow=(3, 5))
+    for i, (x, y, L) in enumerate(((260, 430, 520), (720, 520, 440), (330, 640, 600))):   # scalloped cloud bands
+        c = Layer(60 + i); r = R(90 + i); n = int(L / 46)
+        top = [(x - L / 2 + k * L / n, y - r.uniform(24, 44) - 18 * math.sin(math.pi * k / n)) for k in range(n + 1)]
+        c.fill(top + [(x + L / 2 + 30, y + 10), (x + L / 2 - 60, y + 26), (x - L / 2 + 40, y + 24), (x - L / 2 - 30, y + 8)], (40, 44, 70))
+        for k in range(n + 1):                                        # the curled lobes along the top
+            px, py = top[k]; rr = r.uniform(26, 40); c.oval(px, py + 6, rr, rr * 0.8, (44, 48, 76))
+            c.stroke([(px - rr * 0.8, py + 8), (px - rr * 0.3, py - rr * 0.55), (px + rr * 0.4, py - rr * 0.5), (px + rr * 0.6, py)], 2.0, (110, 116, 156))
+        c.vgrad(y - 80, y + 30, (1.35, 1.35, 1.4), (0.75, 0.75, 0.82))
+        put(cv, c, rim_rgb=(74, 78, 108), shadow=(3, 5))
     w = Layer(3)                                                    # the garden wall up the slope, tiled top
     w.fill([(600, 850), (1080, 570), (1080, 1540), (640, 1020)], (86, 84, 92), smooth=False)
-    w.fill([(586, 846), (1080, 548), (1080, 616), (604, 876)], (26, 26, 34), smooth=False)
-    for i in range(16):
-        x = 610 + i * 30; y = 846 - (x - 600) * 0.6
-        w.stroke([(x, y + 4), (x + 15, y - 6), (x + 30, y - 14)], 2, (60, 60, 74))
+    w.fill([(578, 850), (1080, 530), (1080, 630), (606, 884)], (24, 24, 32), smooth=False)
+    for i in range(34):                                             # roof tiles on the wall cap
+        x = 590 + i * 15; y = 852 - (x - 580) * 0.636
+        w.stroke([(x, y + 26), (x + 2, y - 6)], 3, (58, 60, 78), taper=False)
+    w.stroke([(578, 850), (1080, 530)], 3, (96, 100, 130), taper=False)
     w.vgrad(600, 1540, (0.7, 0.7, 0.8), (0.4, 0.4, 0.5))
     for i in range(6): w.stroke([(700 + i * 70, 960 - i * 40), (700 + i * 70, 1100 + i * 70)], 2, (60, 58, 66))
     w.hatch([(600, 880), (1080, 620), (1080, 1540), (640, 1020)], angle=-0.4, gap=9, strength=0.2, blur=4)
@@ -207,11 +213,16 @@ def frame_a():
         mo.stroke([(x, y), (x + r.uniform(30, 90), y + r.uniform(-3, 3))], 2.2, (96, 104, 140))
     mo.stroke([(500, 846), (190, 1960)], 4, (52, 54, 66), taper=False)
     put(cv, mo, rim_rgb=(70, 72, 96))
-    wl = Layer(6)                                                   # the willow
-    wl.fill([(120, 1250), (140, 900), (168, 600), (196, 600), (186, 900), (178, 1260)], (28, 26, 28))
-    for i in range(60):
-        r = R(200 + i); x0 = r.uniform(0, 440); y0 = r.uniform(520, 700)
-        wl.stroke([(x0 + math.sin(k * 0.5 + i) * 6, y0 + k * 80) for k in range(int(r.uniform(5, 11)))], r.uniform(1.4, 3), (36, 52, 50))
+    wl = Layer(6)                                                   # the willow: bent trunk, long hanging threads
+    wl.fill([(110, 1260), (128, 1000), (150, 820), (190, 640), (226, 560), (246, 572), (214, 700), (186, 880), (176, 1060), (178, 1262)], (26, 24, 26))
+    for a in ((210, 610, 60, 520), (190, 680, 380, 560), (170, 760, -30, 640), (220, 590, 330, 500)):
+        wl.stroke([(a[0], a[1]), ((a[0] + a[2]) / 2, a[3] - 40), (a[2], a[3])], 7, (26, 24, 26))
+    for i in range(90):
+        r = R(200 + i); x0 = r.uniform(-30, 420); y0 = 520 + abs(x0 - 200) * 0.25 + r.uniform(-20, 30); L = r.uniform(300, 640)
+        pts = [(x0 + math.sin(k * 0.35 + i * 0.7) * 10 + k * 3, y0 + k * L / 10) for k in range(11)]
+        wl.stroke(pts, r.uniform(1.2, 2.4), (30, 44, 42))
+        for k in range(2, 11, 2):                                     # leaves along the thread
+            px, py = pts[k]; wl.stroke([(px, py), (px + r.uniform(-1, 1) * 6, py + 16)], 3.0, (40, 60, 56))
     put(cv, wl, cut=False)
     g = Layer(7)                                                    # the girl, crouched, sleeve to her face
     g.fill([(300, 1340), (514, 1340), (504, 1236), (474, 1156), (420, 1130), (360, 1134), (320, 1192)], WHITE)
@@ -270,9 +281,14 @@ def frame_c():
     pot = Layer(24); pot.oval(560, 1380, 150, 34, (34, 34, 38)); pot.fill([(410, 1380), (710, 1380), (690, 1300), (430, 1300)], (40, 40, 44), smooth=False)
     pot.light(oval=(450, 1340, 90, 60), k=(1.6, 1.3, 1.1), blur=30)
     put(cv, pot, rim_rgb=(110, 80, 60))
-    sm = Layer(25)
-    for i in range(7): sm.stroke([(520 + i * 18 + math.sin(k * 0.9 + i) * 20, 1290 - k * 55) for k in range(8)], 5, (140, 126, 112))
-    put(cv, sm, cut=False)
+    sm = np.zeros((H * SS, W * SS), np.float32)                     # steam: soft drifting veils, not lines
+    for i in range(5):
+        st_im = Image.new('L', (W * SS, H * SS), 0); dd = ImageDraw.Draw(st_im)
+        for k in range(14):
+            x = 500 + i * 30 + math.sin(k * 0.55 + i * 1.3) * (20 + k * 4); y = 1300 - k * 34; r = (16 + k * 2.4) * SS
+            dd.ellipse((x * SS - r, y * SS - r, x * SS + r, y * SS + r), fill=int(90 - k * 5))
+        sm += np.asarray(st_im.filter(ImageFilter.GaussianBlur(14 * SS)), np.float32) / 255
+    sm = np.clip(sm, 0, 0.55)[..., None]; cv[:] = cv * (1 - sm) + np.array((150, 132, 116), np.float32) * sm
     ln = Layer(26)                                                  # the paper lantern
     ln.stroke([(300, 760), (300, 820)], 4, (20, 16, 14), taper=False)
     ln.oval(300, 966, 118, 148, (224, 128, 58))
@@ -281,13 +297,14 @@ def frame_c():
     ln.fill([(222, 1096), (378, 1096), (378, 1120), (222, 1120)], (26, 20, 16), smooth=False)
     ln.light(oval=(300, 966, 70, 100), k=(1.25, 1.2, 1.1), blur=40)
     put(cv, ln, rim_rgb=(160, 110, 70))
+    glow(cv, 300, 960, 280, (255, 150, 70), 0.5)
     try:
         im = Image.new('RGBA', (W * SS, H * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        f = ImageFont.truetype('C:/Windows/Fonts/msmincho.ttc', 92 * SS)
-        d.text((300 * SS, 915 * SS), '蕎', font=f, fill=(40, 16, 10, 230), anchor='mm'); d.text((300 * SS, 1020 * SS), '麦', font=f, fill=(40, 16, 10, 230), anchor='mm')
+        f = ImageFont.truetype('C:/Windows/Fonts/YuGothB.ttc', 96 * SS)
+        d.text((300 * SS, 912 * SS), '蕎', font=f, fill=(60, 20, 10, 235), anchor='mm'); d.text((300 * SS, 1024 * SS), '麦', font=f, fill=(60, 20, 10, 235), anchor='mm')
+        im = im.filter(ImageFilter.GaussianBlur(1.2 * SS))
         a = np.asarray(im, np.float32); al = a[..., 3:] / 255; cv[:] = cv * (1 - al) + a[..., :3] * al
     except OSError: pass
-    glow(cv, 300, 960, 280, (255, 150, 70), 0.5)
     return finish(cv, os.path.join(OUT, 'c_stall.png'), vig=0.8)
 
 
