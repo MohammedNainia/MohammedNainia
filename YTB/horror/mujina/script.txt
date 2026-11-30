@@ -1,0 +1,71 @@
+Haru #13 "Mujina" (NARRATED, about 70 s, 9:16, PAPER CUT-OUT style, after Yami Shibai)
+Based on "Mujina" from Kwaidan by Lafcadio Hearn (1904, public domain). Hearn's slope, the faceless girl, the noodle
+seller and his question, kept as he wrote them. The last two lines are ours: the curse passes on, and the ending loops.
+Goal: test the paper style; compare with The Window (no #roblox) and the 1K reels.
+
+Cast: Haru (narrates, flat, close to the mic; never says "I have no face"), the girl (wedding kimono, hair pinned,
+never speaks), the seller (old man at a soba stall; one gentle voice, pink italic captions), a boy (last shot, silent).
+Set: Kii-no-kuni-zaka at night: the moat on one side, high garden walls on the other, a willow, no lamps. At the top of
+the slope, a soba stall with one paper lantern.
+Opening rules: white hook from frame 0, a sound inside 0.5 s (water and a girl crying), loop back to frame 0.
+
+Voices: Haru, Samara X (Eleven v3, stability 0.5, British, one generation per line). Seller: an old, kind male voice
+on Artlist (picked at record time).
+
+HOOK LINE (white, frame 0 to about 3 s):
+  "I ran from the girl with no face."
+  "The man I ran to was worse."
+
+n1   There's a slope in Tokyo called Kii-no-kuni-zaka. The old moat on one side. High walls on the other. No lamps.
+     (The slope under the moon, layered paper: moat, walls, willow. Haru very small, walking up.)
+n2   My nan told me never to walk it after dark. The last train had gone, and it was quicker.
+     (Haru's cut-out, close, looking up the black slope. Her breath in the cold.)
+n3   Halfway up, there was a girl by the water. Crouched down. Crying into her sleeve.
+     (The girl from behind, at the moat's edge. Her shoulders shake in two-step paper jerks. FRAME 0 IS THIS SHOT.)
+n4   She was dressed for a wedding. Her hair was done. She couldn't have been older than me.
+     (Details, one per beat: the kimono, the pins in her hair, the sleeve over her face.)
+n5   I asked if she was hurt. She didn't answer. I asked if she was lost. She cried harder.
+     (Haru crouching beside her. Haru's hand hovering.)
+n6   I put my hand on her shoulder, and she stopped.   (two seconds of nothing but water)
+     (Close: Haru's paper hand on the silk. The crying cuts out.)
+n7   She lowered her sleeve. She turned to me. And she wiped her hand slowly down her face.
+     (The sleeve slides down. The head turns in three held steps. The hand passes over the face.)
+n8   No eyes. No nose. No mouth. Just skin, smooth as an egg.
+     (THE FIRST SCARE: the blank face full frame, pale paper, the moon catching it. A hard paper-slap sound.)
+n9   I ran. I don't remember the top of the slope. Only the dark, and my own breathing.
+     (Haru running, the paper layers sliding past fast, walls, willow, walls. Black between.)
+n10  Then a light. A noodle stall by the road. One paper lantern. An old man with his back to me.
+     (The lantern, the only warm colour in the film. The seller hunched over his pot, steam.)
+n11  I fell against his counter. I couldn't get the words out.
+     SELLER: "Slow down, child. Did someone hurt you?"
+     (Haru gasping at the counter. The seller still turned away, stirring.)
+n12  A girl. By the moat. She didn't... she didn't have a...
+     (Haru's hands shaking on the wood. The lantern sways.)
+n13  He put down his ladle.
+     SELLER: "Was it like this?"
+     (He turns in held steps. His hand rises to his face.)
+n14  And he wiped his hand down his face, and it was smooth.   (the lantern goes out)
+     (THE SECOND SCARE: the smooth face in lantern light, then black and silence. Hearn's ending.)
+n15  They found me at sunrise, at the bottom of the slope. By the water. Crying into my sleeve.
+     (Grey dawn on the moat. Haru crouched exactly where the girl was, sleeve over her face.)
+n16  A boy stopped and asked if I was hurt.   (pause)   I lowered my sleeve.
+     (The boy's cut-out stops beside her. Haru's sleeve begins to slide down. Hard cut to frame 0: the girl crying by
+     the water. The viewer works out the girl was the last one it happened to.)
+
+LOOK (paper art, Yami Shibai style, DARK)
+- Every figure and set piece is a flat painted cut-out on thick washi: rough grain, slightly torn pale edges, a thin
+  drop shadow on the card behind. Painted in code (Pillow), set on planes in Blender in 4 to 6 depth layers.
+- Limited motion: pieces slide, tilt and hinge in held steps at 8 fps (the camera may drift smoothly for depth).
+  Mouths never move. Heads turn by swapping a front and a side cut-out.
+- Palette: indigo and black night, the pale faces, the moon; the lantern is the only warm colour.
+  The faceless faces are plain unpainted paper, brighter than anything else in the frame.
+- Haru keeps her dot eyes and long black hair (yellow hoodie, so she reads as ours in a paper world).
+
+NOTES
+- YouTube title: "I ran from the girl with no face. The man I ran to was worse #shorts #horror #japanesehorror"
+  (no #roblox).
+- Pinned comment: "Who was the girl by the water?"
+- No music. Moat water, wind in the willow, the girl's crying (stops dead at n6), Haru's footsteps and breath, the
+  steam and ladle at the stall, the lantern creaking, paper slaps on the two reveals, birds at dawn.
+- Thumbnail: the girl mid-turn, sleeve down, the blank face lit by the moon; text "NO FACE".
+- Nothing graphic. The horror is the blank face, the question, and the ending.
