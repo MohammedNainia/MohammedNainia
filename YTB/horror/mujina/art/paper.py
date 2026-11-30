@@ -164,3 +164,40 @@ def finish(cv, path, vig=0.7, sepia=0.12, contrast=1.06):
     a *= (1 - vig * np.clip(v - 0.4, 0, 1) ** 1.2)[..., None]
     a += R(5).normal(0, 2.5, (H, W, 1))
     im = Image.fromarray(np.clip(a, 0, 255).astype('uint8')); im.save(path); return im
+
+
+def sprite(lay, rim=2.4, rim_rgb=(150, 145, 134), shadow=(5, 8), shadow_k=0.55, wash=0.06, pool=0.26, cut=True):
+    """The same card as put(), but on a transparent sheet at 2x: returns (RGBA image cropped to the card, (ox, oy) in 2x px).
+    The drop shadow and the paper rim are part of the sprite, so a moving piece carries its own shadow."""
+    a = np.asarray(lay.a, np.float32) / 255
+    rgb = np.asarray(lay.im, np.float32)
+    f = 1 + (noise(160, lay.seed) - 0.5) * wash * 2 + (noise(36, lay.seed + 1) - 0.5) * wash * 0.8 \
+        + (R(lay.seed + 2).random((HS, WS)).astype(np.float32) - 0.5) * 0.03
+    inner = np.asarray(lay.a.filter(ImageFilter.GaussianBlur(6 * SS)), np.float32) / 255
+    f *= 1 - pool * np.clip((a - inner) * 2.2, 0, 1)
+    rgb *= f[..., None]
+    for kind, m, k in lay.ops:
+        if kind == 'mul': rgb *= 1 - m[..., None] * (1 - np.array(k, np.float32))
+        elif kind == 'mix': rgb = rgb * (1 - m[..., None]) + k * m[..., None]
+        elif kind == 'grad': rgb *= (k[0] * (1 - m[..., None]) + k[1] * m[..., None]) if k[0].ndim else (k[0] * (1 - m) + k[1] * m)[..., None]
+    ia = np.asarray(lay.ink.getchannel('A'), np.float32) / 255
+    rgb = rgb * (1 - ia[..., None]) + np.asarray(lay.ink.convert('RGB'), np.float32) * ia[..., None]
+    a = np.maximum(a, ia)
+    C = np.zeros((HS, WS, 3), np.float32); Al = np.zeros((HS, WS), np.float32)   # premultiplied, bottom to top
+    if cut:
+        A = Image.fromarray((a * 255).astype('uint8'))
+        big = np.asarray(A.filter(ImageFilter.GaussianBlur(rim * SS)), np.float32) / 255
+        big = np.clip((big + (noise(5, lay.seed + 3) - 0.5) * 0.12 - 0.06) * 12, 0, 1)
+        big = np.maximum(big, a)
+        if shadow:
+            sh = np.asarray(Image.fromarray((big * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(6 * SS)), np.float32) / 255
+            dx, dy = shadow[0] * SS, shadow[1] * SS                  # shift without wrapping round the edges
+            Al = np.zeros_like(sh); Al[dy:, dx:] = sh[:HS - dy, :WS - dx]; Al *= shadow_k
+        rimc = np.array(rim_rgb, np.float32) * (0.92 + 0.08 * noise(8, lay.seed + 4))[..., None]
+        C = rimc * big[..., None] + C * (1 - big[..., None]); Al = big + Al * (1 - big)
+    C = np.clip(rgb, 0, 255) * a[..., None] + C * (1 - a[..., None]); Al = a + Al * (1 - a)
+    out = np.dstack([C / np.maximum(Al, 1e-4)[..., None], Al * 255])
+    ys, xs = np.nonzero(Al > 1 / 255)
+    if not len(xs): return Image.new('RGBA', (1, 1)), (0, 0)
+    x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+    return Image.fromarray(np.clip(out[y0:y1, x0:x1], 0, 255).astype('uint8'), 'RGBA'), (int(x0), int(y0))
