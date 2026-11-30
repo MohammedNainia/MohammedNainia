@@ -221,7 +221,7 @@ FONT = 'C:/Windows/Fonts/arialbd.ttf'
 f_hook = ImageFont.truetype(FONT, 80); f_cap = ImageFont.truetype(FONT, 66)
 HOOK = ["I sat up all night", "with my nan's body.", "In the morning,", "she'd moved."]
 HOOK_END = LAY['n1']['start'] + 3.6
-CAPW = [w for w in WORDS if w[1] >= HOOK_END - 0.2]
+CAPW = list(WORDS)                                            # the hook is not what she says, so caption every line
 CHUNKS, i = [], 0
 while i < len(CAPW):
     n = min(3, len(CAPW) - i) if len(CAPW) - i != 4 else 2
@@ -237,7 +237,7 @@ def overlay(im, t):
         for k, line in enumerate(HOOK):
             d.text((W // 2, 300 + k * 100), line, font=f_hook, fill=(255, 255, 255, int(255 * ha)), stroke_width=8,
                    stroke_fill=(0, 0, 0, int(235 * ha)), anchor='mm')
-    if HOOK_END <= t < PIC:
+    if t < PIC:
         for ch in CHUNKS:
             if ch[0][1] - 0.05 <= t <= ch[-1][2] + 0.25:
                 d.text((W // 2, 1440), ' '.join(w for w, _, _, _ in ch), font=f_cap, fill=(255, 255, 255),
