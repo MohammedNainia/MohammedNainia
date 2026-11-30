@@ -182,18 +182,145 @@ cry_h = load(os.path.join(MY, 'cry1.mp3'), 'highpass=f=150,lowpass=f=5000')
 put(FX, fade(rms_norm(np.resize(cry_h, int((wt('hurt', 'n16') - D0) * SR))), 0.6, 0.4), D0, -26)
 put(FX, footsteps(1.6, 2.2), st('n16') - 0.9, -30)                                            # the boy walking up
 
+# ---------------------------------------------------------------- the scares: hits on every sudden move (own bus, ducked hard under the voice)
+STG = np.zeros(N)
+
+
+def boom(sec=3.0):
+    """a sub hit: a falling sine and a burst of low noise"""
+    s = tt(sec); f = 38 + 60 * np.exp(-s / 0.08)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-s / 0.9) + 0.5 * lowp(rng.standard_normal(len(s)), 300) * np.exp(-s / 0.15)
+    x += 0.35 * band(rng.standard_normal(len(s)), 800, 6000) * np.exp(-s / 0.03)
+    x = np.tanh(3 * x / np.abs(x).max())                                       # harmonics a phone speaker can play
+    return fade(rms_norm(x), 0.0005, 0.5)
+
+
+def shriek(sec=2.2, base=1050):
+    """the string stab: a close, beating cluster with vibrato, fast attack"""
+    s = tt(sec); x = np.zeros(len(s))
+    for k, df in enumerate((0, 63, 118, 171, 240)):
+        f = (base + df) * (1 + 0.012 * np.sin(2 * np.pi * (5.5 + k * 0.7) * s))
+        ph = np.cumsum(f) / SR
+        x += sum(np.sin(2 * np.pi * h * ph) / h for h in (1, 2, 3, 4))
+    x = band(x, 500, 7000) * (1 - np.exp(-s / 0.01)) * np.exp(-s / 0.7)
+    return fade(rms_norm(x), 0.001, 0.4)
+
+
+def braam(sec=3.0):
+    """a low brassy swell, for the big reveals"""
+    s = tt(sec); f = 55 * (1 - 0.03 * s / sec); ph = np.cumsum(f) / SR
+    x = sum(np.sign(np.sin(2 * np.pi * h * ph)) / h ** 1.2 for h in (1, 2, 3, 5))
+    x = lowp(x, 900) * (1 - np.exp(-s / 0.04)) * np.exp(-s / 1.2)
+    return fade(rms_norm(x), 0.002, 0.6)
+
+
+def swish(sec=0.18, lo=1500, hi=9000):
+    """a paper card flicked into place"""
+    s = tt(sec); x = band(rng.standard_normal(len(s)), lo, hi) * np.sin(np.pi * s / sec) ** 3
+    return fade(rms_norm(x), 0.001, 0.02)
+
+
+def flick():
+    """a card snapping: the sharp crack of each held step in a turn"""
+    s = tt(0.15); x = band(rng.standard_normal(len(s)), 2000, 9000) * np.exp(-s / 0.008) + 0.5 * band(rng.standard_normal(len(s)), 200, 1200) * np.exp(-s / 0.02)
+    return fade(rms_norm(x), 0.0002, 0.03)
+
+
+def riser(sec, top=1.0):
+    """noise and a climbing tone that swell and stop dead"""
+    s = tt(sec); e = (s / sec) ** 2.5
+    f = 180 + 900 * (s / sec) ** 2; tone = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    x = (band(rng.standard_normal(len(s)), 400, 6000) * 0.8 + tone * 0.4) * e
+    y = rms_norm(x) * top; y[-int(0.004 * SR):] *= np.linspace(1, 0, int(0.004 * SR)); return y
+
+
+def thump():
+    s = tt(0.5); x = np.sin(2 * np.pi * (50 + 40 * np.exp(-s / 0.03)) * s) * np.exp(-s / 0.12)
+    return fade(rms_norm(x), 0.0005, 0.1)
+
+
+def heartbeat(n, bpm=96):
+    x = np.zeros(int((n * 60 / bpm + 0.6) * SR))
+    for k in range(n):
+        for d, g in ((0, 1.0), (0.22, 0.6)):
+            i = int((k * 60 / bpm + d) * SR); b = thump() * g; x[i:i + len(b)] += b[:len(x) - i]
+    return x
+
+
+# frame 0: something in the first half second
+put(STG, boom(2.5), 0.02, 0); put(STG, shriek(0.9, 1300), 0.02, -10)
+# cuts and the details
+put(STG, swish(0.35, 300, 4000), 2.35, -16)
+for t0 in (st('n4') - 0.2, wt('her', 'n4'), wt('she', 'n4', 1)): put(STG, swish(), t0 - 0.03, -18)
+# her hand lands, the crying stops dead, then two seconds of water: something builds under it
+put(STG, thump(), wt('shoulder', 'n6'), -14)
+put(STG, riser(st('n7') - (STOP + 0.4), 0.6), STOP + 0.4, -18)
+# the sleeve drops in three steps; the turn in three snaps; the hand dragging down
+for k in range(3): put(STG, swish(0.2, 800, 6000), wt('lowered', 'n7') + k * 0.3, -16)
+for k in range(3): put(STG, flick(), wt('turned', 'n7') + k * 0.36, -4)
+put(STG, shriek(1.4, 1500), wt('turned', 'n7') + 0.72, -20)                                   # a face, a hand over it
+for k in range(7): put(STG, swish(0.22, 300, 2500), wt('wiped', 'n7') + k * (en('n7') + 0.2 - wt('wiped', 'n7')) / 7, -19)
+# THE FIRST REVEAL: the gap before "No eyes" is silent but for this
+put(STG, riser(0.7, 1.0), st('n8') - 0.75, -2)
+put(STG, cut(boom(3.5), 1.3, 0.8), st('n8') - 0.05, 6)
+put(STG, cut(shriek(2.6, 1050), 1.3, 0.8), st('n8') - 0.05, 2)
+put(STG, cut(braam(3.5), 1.3, 0.8), st('n8') - 0.05, -6)
+for w_ in ('nose', 'mouth'): put(STG, thump(), wt(w_, 'n8') - 0.02, -10)                    # the stepped zooms
+# the run: a heartbeat, hits on the cuts to black and back
+put(STG, heartbeat(9, 110), st('n9') - 0.1, -12)
+for a, d in ((st('n9') + 0.9, 0.25), (wt('dark', 'n9') - 0.05, 0.35)):
+    put(STG, swish(0.25, 300, 3000), a - 0.2, -12); put(STG, thump(), a + d, -8)
+# the light, the stall
+put(STG, riser(1.2, 0.4), st('n10') - 1.3, -22)
+put(STG, flick(), st('s1') - 0.1, -16); put(STG, flick(), st('n12') - 0.1, -16)
+# he turns: three snaps, and his hand over his face
+t0 = st('s2') - 0.95
+for k in range(3): put(STG, flick(), t0 + k * 0.35, -2)
+put(STG, shriek(1.6, 900), t0 + 0.7, -14)
+for k in range(6): put(STG, swish(0.22, 300, 2500), wt('wiped', 'n14') + k * (wt('smooth', 'n14') - wt('wiped', 'n14')) / 6, -18)
+# THE SECOND REVEAL: smooth; then the lantern dies on the biggest hit, cut dead into the black
+put(STG, thump(), wt('smooth', 'n14') - 0.02, -6)
+put(STG, cut(boom(3.0), 0.5, 0.05), en('n14') - 0.02, 2)
+put(STG, cut(shriek(1.5, 1250), 0.5, 0.05), en('n14') - 0.02, -2)
+put(STG, cut(braam(2.0), 0.5, 0.05), en('n14') - 0.02, -4)
+# dawn: the boy stops; the sleeve comes down; a riser into the loop (frame 0 hits again)
+put(STG, thump(), wt('stopped', 'n16') + 0.2, -14)
+put(STG, riser(DUR - wt('lowered', 'n16') + 0.2, 1.0), wt('lowered', 'n16') - 0.2, 0)
+for k in range(2): put(STG, swish(0.25, 600, 5000), wt('lowered', 'n16') + k * 0.25, -14)
+
 # ---------------------------------------------------------------- ducking and the final mix
 env = uniform_filter1d(maximum_filter1d(np.abs(V), int(0.05 * SR)), int(0.25 * SR))
-duck = db(-5) ** np.clip(env / (env.max() * 0.08 + 1e-9), 0, 1)
-mix = V + A * duck + FX * (0.6 + 0.4 * duck)
-mix *= db(-3) / np.max(np.abs(mix))
-mix *= db(5)
+vo = np.clip(env / (env.max() * 0.08 + 1e-9), 0, 1)
+duck = db(-5) ** vo
+duck_stg = uniform_filter1d(db(-11) ** vo, int(0.06 * SR))                                   # the scares never cover her words
+mix = V + A * duck + FX * (0.6 + 0.4 * duck) + STG * duck_stg
+mix *= db(-3) / np.max(np.abs(V))                                                              # level set by the voice; the limiter takes the hits
 w = int(0.005 * SR)
 g = np.minimum(1.0, db(-4) / np.maximum(maximum_filter1d(np.abs(mix), 2 * w), 1e-9))
 g = uniform_filter1d(minimum_filter1d(g, 2 * w), w); mix *= g
 import scipy.io.wavfile as wf
 wf.write(MIX, SR, (np.stack([mix, mix], 1) * 32767).astype(np.int16)); print('wrote', MIX)
 if '--mix' in args: sys.exit()
+
+
+def finish_audio(video_src):
+    """loudnorm the mix to -18 LUFS and put it on the picture (video stream copied, not re-encoded)"""
+    m = subprocess.run([FF, '-hide_banner', '-i', MIX, '-af', 'loudnorm=I=-18:TP=-3:LRA=15:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    j = json.loads(re.findall(r'\{[^{}]*\}', m)[-1]); print('measured', j['input_i'], 'LUFS, peak', j['input_tp'], 'dBTP')
+    ln = (f"loudnorm=I=-18:TP=-3:LRA=15:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
+          f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
+    subprocess.run([FF, '-y', '-v', 'error', '-i', video_src, '-i', MIX, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln,
+                    '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', OUT], check=True)
+    small = OUT.replace('.mp4', '_small.mp4')
+    subprocess.run([FF, '-y', '-v', 'error', '-i', OUT, '-c:v', 'libx264', '-crf', '24', '-preset', 'slow', '-c:a', 'copy', '-movflags', '+faststart', small], check=True)
+    m = subprocess.run([FF, '-hide_banner', '-i', OUT, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    j = json.loads(re.findall(r'\{[^{}]*\}', m)[-1]); print('final', j['input_i'], 'LUFS, peak', j['input_tp'], 'dBTP')
+    print('saved', OUT, small)
+
+
+if '--remux' in args:                                                                          # new sound on the picture already rendered
+    src = OUT.replace('.mp4', '.prev.mp4'); os.replace(OUT, src)
+    finish_audio(src); os.remove(src); sys.exit()
 
 # ---------------------------------------------------------------- picture: the hook and the captions
 f_hook = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 82); f_cap = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 66)
