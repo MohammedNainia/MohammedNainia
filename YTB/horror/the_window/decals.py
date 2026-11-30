@@ -65,3 +65,6 @@ d.rounded_rectangle((70, 100, 190, 150), 20, fill=(95, 50, 70, 230))
 im = im.filter(ImageFilter.GaussianBlur(9)); d = ImageDraw.Draw(im)
 d.rounded_rectangle((86, 114, 174, 136), 10, fill=(110, 40, 50, 220))
 save(im, 'temple_mark')
+
+# the thumbnail: her right eye shut, her left eye wide open and looking straight at you
+nan('nan_stare', left='open', right='closed')

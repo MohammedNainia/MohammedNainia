@@ -193,7 +193,7 @@ hairm = plastic('Nan_hair', (0.74, 0.73, 0.72), rough=0.6); nk = NAN.p['neck']
 box('Nan_hair_cap', (1.36, 1.3, 0.34), (0, 0.06, 1.2), hairm, 0.14, nk)
 box('Nan_hair_back', (1.36, 0.32, 1.1), (0, 0.6, 0.7), hairm, 0.1, nk)
 for sx in (-1, 1): box('Nan_hair_s%d' % sx, (0.16, 1.0, 0.8), (sx * 0.67, 0.08, 0.85), hairm, 0.06, nk)
-NAN.add_faces(['closed', 'crack', 'open'], 'nan_')
+NAN.add_faces(['closed', 'crack', 'open', 'stare'], 'nan_')
 MARK = quad('Nan_mark', M(-0.42 * S, -0.6 * S - 0.0025, 0.98 * S), (0, -1, 0), 0.42 * S, 0.3 * S, decal_mat('temple_mark'), nk)
 SCRAP = mbox('Nan_scrap', (0.25 * S, 0.12 * S, 0.12 * S), (0, -0.66 * S, 0.27 * S), plastic('fur', (0.10, 0.08, 0.07), rough=0.9), 0.01, nk)
 FUR = []
@@ -213,7 +213,7 @@ mbox('thing_head', (0.26, 0.34, 0.24), (0, -0.62, 0.36), FURM, 0.07, THING, rot=
 for s in (-1, 1): mbox('thing_ear%d' % s, (0.07, 0.04, 0.1), (s * 0.09, -0.55, 0.53), FURM, 0.02, THING)
 for s in (-1, 1):
     for y in (-0.3, 0.28): mbox('thing_leg%d%.1f' % (s, y), (0.11, 0.11, 0.3), (s * 0.13, y, 0.08), FURM, 0.03, THING)
-for s in (-1, 1): quad('thing_eye%d' % s, M(s * 0.06, -0.79, 0.4), (0, -1, 0.3), 0.022, 0.012, plastic('eyeshine', (0.9, 0.85, 0.6), emit=4), THING)
+for s in (-1, 1): quad('thing_eye%d' % s, M(s * 0.065, -0.79, 0.4), (0, -1, 0.3), 0.036, 0.02, plastic('eyeshine', (0.95, 0.85, 0.55), emit=7), THING)
 
 # ================================================================== camera and helpers
 cd = bpy.data.cameras.new('Cam'); cd.sensor_width = 36; cd.dof.use_dof = False; cd.clip_start = 0.02
@@ -419,9 +419,11 @@ def shot_last(t, a, b):
 
 
 def shot_thumb(t, a, b):
-    nan_table('crack'); haru_chair(0.0, 'terrified'); HARU.joint('neck', 0, 0, 0)
+    """close over her face in the candlelight: one eye open, staring up at you; in the dark past her head, two eyes"""
+    nan_table('open'); haru_chair(0.0, 'terrified')
     h = head_of_nan()
-    return (h + M(-0.55, 0.3, 0.42), M(0.55, 0.15, 0.62), 26)
+    THING.location = M(0.0, 1.62, 0.3); THING.rotation_euler = (0, 0, 0)          # eyes just over the table end
+    return (h + M(0.0, -0.42, 0.3), h + M(0.0, 0.3, 0.12), 30)
 
 
 SHOTS = dict(hook=(shot_hook, ['candle', 'rim']), ext=(shot_ext, ['candle', 'ext']), lane=(shot_lane, ['ext', 'candle']),
@@ -429,7 +431,7 @@ SHOTS = dict(hook=(shot_hook, ['candle', 'rim']), ext=(shot_ext, ['candle', 'ext
              wash=(shot_wash, ['candle', 'rim']), eyes=(shot_eyes, ['candle', 'rim']), sleep=(shot_sleep, ['candle', 'rim']),
              dark1=(shot_dark1, []), dark2=(shot_dark2, []), dark3=(shot_dark3, []), dark4=(shot_dark4, []), window=(shot_window, []),
              dawn=(shot_dawn, ['dawn']), floor=(shot_floor, ['dawn']), teeth=(shot_teeth, ['dawn']), temple=(shot_temple, ['dawn']),
-             last=(shot_last, ['dawn']), thumb=(shot_thumb, ['candle', 'rim']))
+             last=(shot_last, ['dawn']), thumb=(shot_thumb, ['candle']))
 
 print('building keys', F, 'frames', flush=True)
 frames = [1] if THUMB else range(1, F + 1)
