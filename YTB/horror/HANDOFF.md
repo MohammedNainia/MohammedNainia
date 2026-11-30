@@ -8,10 +8,15 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 ## Style and rules
 - POSTING TIME: the user's clock is GMT+00 (same as UTC). Post one Short a day around 22:00 GMT (best window 21:30 to 03:30 GMT, from channel stats Nov 13 to 18). Never 16:9 for horror.
 - FORMAT FROM NOW ON (user, Nov 17 2026): every reel is ONE complete story like "The Path" (YTB/horror/the_path):
-  9:16, 2:00 to 2:59 (stays a Short), Haru at the centre, a simple rule the world follows, Haru's own choice/flaw drives it,
+  9:16, UNDER 55 s (aim 30 to 50 s; see LENGTH RULE below), Haru at the centre, a simple rule the world follows, Haru's own choice/flaw drives it,
   a twist that recontextualises everything, a clear ending that leaves one unspoken question (the loop goes back to the hook shot).
   Outcome-first hook spoken + on screen at frame 0. Script audited with writing-principles/storyteller before voicing.
   Close-ups on the key moments; sound motifs set up early and paid off (e.g. the bracelet, the breathing).
+- LENGTH RULE (user, Nov 30 2026): every Short is under 55 s, ideally 30 to 50 s. Evidence from Studio on Nov 30:
+  viewers give a Short about 18 to 20 s whatever its length. The 52 s "Licked My Hand" kept 59.7% past the opening, ~34% watched,
+  1,053 views. Monkey's Paw (95 s) kept 55.8% but ~21% watched, so the feed stopped at 107 views (typical 603). The Window (98 s)
+  got 7 views (typical 673). Mujina (97 s): 13 views at 2.7 h (typical 187). The hooks worked; the length killed them.
+  Plan scripts for about 45 s of voice, cut a scene before cutting the hook or the ending.
 - ENGLISH ONLY until the user says otherwise (Darija / Facebook versions on hold).
 - Every reel needs a clear, understandable ending (a closer line that makes the threat obvious, e.g. "I live alone.")
   and close-ups on the key reveal so it reads at a glance on a phone.
@@ -26,7 +31,7 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 ## Skills
 - writing-principles + storyteller (.claude/skills): use them to write and audit every script (causality, a flaw/choice for Haru, setups that pay off, no explaining feelings).
 - Hooks: state the outcome in the first line ("I walked my whole village to the mountain. I got there alone."), spoken AND on screen at frame 0.
-- Shorts can be up to 3:00: keep 9:16 one-video stories under 2:59 (compress in-line pauses, see the_path/voice/cut.py).
+- Shorts can technically be up to 3:00, but ours must stay under 55 s (LENGTH RULE above). Compress in-line pauses with the_path/voice/cut.py.
 - camera-cinematography (.claude/skills/camera-cinematography): use it when planning shots, lenses and camera moves for any scene.
 - bang-motion: HTML + GSAP motion graphics (openers, title cards, kinetic type, explainers; 9:16 or 16:9, renders to MP4). Use for intros/outros, series title cards, thumbnail-style text animation.
 - claude-drawing: code-painted images in 83 styles (ink wash, ukiyo-e, VHS, cave painting, pencil...), numpy + Pillow only, draw-on GIFs. Use for 2D story art, posters, the "photo"/drawing inserts.
