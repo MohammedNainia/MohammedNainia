@@ -1,4 +1,4 @@
-# Handoff: PaperLit horror pipeline (read this first in a new session)
+﻿# Handoff: PaperLit horror pipeline (read this first in a new session)
 
 **Moving to Blender clay: read `YTB/horror/blender/README.md` first** (character bible, everything learned, research, current work).
 
@@ -62,7 +62,13 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 - The Paw (Haru #11, 9:16, 95 s, FIRST LONGER REEL, blocky style; based on "The Monkey's Paw" (W. W. Jacobs, public domain) with a time-loop twist; Haru (Samara X at 1.35x) + Mum (Artlist Assistance); decals the_paw/decals.py, scene blender/scenes/the_paw.py (~45 min render), sound/captions/WISH counter the_paw/post.py, thumbnail the_paw/thumb.py (THUMB=1 still); retention plan in the_paw/script.txt; https://www.youtube.com/watch?v=0D6FMpHKsvU): posted 2026-11-29. Compare stayed-to-watch with the 52 s reels.
 - The Window (Haru #12, 9:16, 98 s, blocky style, DARK (candle and lightning only, at the user's request); after Ambrose Bierce, "The Boarded Window" (1891, public domain), written as a real story rather than a formula (user: "stop the AI slop"); Haru only (Samara X at 1.25x); decals the_window/decals.py, scene blender/scenes/the_window.py (~45 min render), sound/captions the_window/post.py, thumbnail the_window/thumb.py (Nan's dead stare, the thing's eyes behind her); https://www.youtube.com/watch?v=b0vyeRSlroU): posted 2026-11-30.
 - Mujina (Haru #13, 9:16, 96.6 s, FIRST PAPER CUT-OUT REEL in the Yami Shibai style, painted entirely in code: mujina/art/paper.py (painter), sets.py (2x sprite pieces), anim.py (held-step animator, 8 steps a second); after Lafcadio Hearn, "Mujina" (Kwaidan, 1904, public domain) with a looping ending; Haru (Samara X at 1.25x, true whispers on n6-n8, n14) + the seller (Artlist Professor); sound, scare hits (own bus, ducked -11 dB under the voice) and captions in mujina/post.py (--remux puts a new mix on the rendered picture); thumbnail mujina/thumb.py (NO FACE); no #roblox; https://www.youtube.com/watch?v=9E-MpOPePrU): posted 2026-11-30, the same day as The Window. Compare stayed-to-watch with The Window and the clay reels.
-- Darija versions on the Facebook Page قصص هارو المرعبة (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
+- The Snow Woman (Haru #14, 9:16, 54.7 s, FIRST REEL UNDER THE LENGTH RULE, paper cut-out (reuses the Mujina painter);
+  after Lafcadio Hearn, "Yuki-Onna" (Kwaidan, 1904, public domain); Haru (Samara X at 1.25x) + the snow woman and Mio
+  (Artlist "Gloom", one voice for both: the twist); sets snow_woman/art/sets.py, animator art/anim.py (per-frame snow,
+  camera clamp), sound/captions snow_woman/post.py, thumbnail snow_woman/thumb.py (YOU PROMISED); SEO title "She Let Me
+  Live on One Condition. Last Night I Broke It | Yuki-Onna #shorts #horror", 25 tags; no #roblox; https://www.youtube.com/watch?v=DJF12torbE8): posted 2026-12-01.
+  Compare stayed-to-watch and views with the 95 s reels to confirm the length rule.
+- Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
 
