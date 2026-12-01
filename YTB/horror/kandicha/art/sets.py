@@ -124,7 +124,7 @@ def person(lay, cx, top, kind):
 def face(lay, cx, top, kind, expr):
     for s in (-1, 1):
         ex = cx + s * 40; ey = top + 200
-        if expr == 'scared':
+        if expr in ('scared', 'shout'):                              # wide, terrified eyes
             lay.oval(ex, ey, 18, 16, (236, 232, 226)); lay.dot(ex, ey, 6, (12, 10, 10))
             lay.stroke([(ex - 22, ey - 26), (ex + 20, ey - 30)][::s], 4, (24, 18, 18))
         else:
