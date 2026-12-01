@@ -1,0 +1,19 @@
+THE SNOW WOMAN (Haru #14), approved by the user 2026-12-01
+After Lafcadio Hearn, "Yuki-Onna" (Kwaidan, 1904, public domain). 9:16, 54.7 s (LENGTH RULE: under 55 s).
+Style: paper cut-out (Yami Shibai), reuse mujina/art painter + animator; blue-black and white.
+
+n1   HARU   She let me live, on one condition. Last night, I broke it.            (hook, on screen at frame 0)
+n2   HARU   I was twelve. Lost on the mountain with my dad, in a blizzard.
+n3   HARU   We found a hut. Dad fell asleep. I couldn't.                           (setup: sleep = death)
+n4   HARU   A woman in white leaned over him and breathed. His face turned to ice. (close-up: frost spreading)
+n5   HARU   Then she looked at me.
+w1   WOMAN  You're so young. I'll let you go. But if you ever tell, I'll know.     (pink italic)
+n6   HARU   I didn't tell anyone. For ten years.
+n7   HARU   Then I moved in with Mio. She kept the window open all winter.         (setup: the window)
+n8   HARU   Last night, after too much wine, I told her my ghost story.
+n9   HARU   She didn't laugh. She closed the window.                               (close-up: hand on the latch)
+m1   MIO    You promised.                                                          (same voice as the woman)
+n10  HARU   She's sitting at the end of my bed now. It's snowing in my room.
+            And she's waiting for me to fall asleep.                               (snow indoors; loops to the blizzard)
+
+Thumbnail: the woman's white face over the bed, "YOU PROMISED".
