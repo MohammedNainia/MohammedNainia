@@ -1,0 +1,106 @@
+[
+ {
+  "name": "n1",
+  "start": 0.3,
+  "end": 5.55,
+  "offset": 0.3,
+  "audio": "n1"
+ },
+ {
+  "name": "n2",
+  "start": 5.95,
+  "end": 11.32,
+  "offset": 5.95,
+  "audio": "n2"
+ },
+ {
+  "name": "n3",
+  "start": 11.82,
+  "end": 15.52,
+  "offset": 11.82,
+  "audio": "n3"
+ },
+ {
+  "name": "n4",
+  "start": 15.92,
+  "end": 18.08,
+  "offset": 15.92,
+  "audio": "n4"
+ },
+ {
+  "name": "n5",
+  "start": 18.58,
+  "end": 22.35,
+  "offset": 18.58,
+  "audio": "n5"
+ },
+ {
+  "name": "n6",
+  "start": 22.65,
+  "end": 23.58,
+  "offset": 22.65,
+  "audio": "n6"
+ },
+ {
+  "name": "n7",
+  "start": 24.08,
+  "end": 27.73,
+  "offset": 24.08,
+  "audio": "n7"
+ },
+ {
+  "name": "n8",
+  "start": 28.13,
+  "end": 31.86,
+  "offset": 28.13,
+  "audio": "n8"
+ },
+ {
+  "name": "d1",
+  "start": 32.06,
+  "end": 34.81,
+  "offset": 32.06,
+  "audio": "d1"
+ },
+ {
+  "name": "n9",
+  "start": 35.11,
+  "end": 38.7,
+  "offset": 35.11,
+  "audio": "n9"
+ },
+ {
+  "name": "n10",
+  "start": 39.1,
+  "end": 41.3,
+  "offset": 39.1,
+  "audio": "n10"
+ },
+ {
+  "name": "n11",
+  "start": 42.1,
+  "end": 45.39,
+  "offset": 42.1,
+  "audio": "n11"
+ },
+ {
+  "name": "n12",
+  "start": 45.69,
+  "end": 49.99,
+  "offset": 45.69,
+  "audio": "n12"
+ },
+ {
+  "name": "a1",
+  "start": 50.39,
+  "end": 51.41,
+  "offset": 50.39,
+  "audio": "a1"
+ },
+ {
+  "name": "END",
+  "start": 52.5,
+  "end": 52.5,
+  "offset": 52.5
+ }
+]

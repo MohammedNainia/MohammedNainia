@@ -49,3 +49,9 @@ YTB/horror/snow_woman/check/
 YTB/horror/snow_woman/render.log
 YTB/horror/snow_woman/mix.wav
 YTB/horror/snow_woman/thumb_1080x1920.png
+YTB/horror/kandicha/art/out/
+YTB/horror/kandicha/check/
+YTB/horror/kandicha/render_*.log
+YTB/horror/kandicha/mix_*.wav
+YTB/horror/kandicha/thumb_*_1080x1920.png
+YTB/horror/kandicha/voice/*/*.raw.wav

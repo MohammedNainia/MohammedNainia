@@ -1,0 +1,36 @@
+DON'T STOP FOR HER (Haru #15), the user's premise, after the Moroccan legend of Aicha Kandicha. Two versions, one picture.
+English approved 2026-12-01 ("keep reel as is"). Darija with the user's corrections of 2026-12-01 (hooves = camel feet;
+n2 and n3 in his own words).
+
+ENGLISH (voice/en: Haru Samara X, Dad Artlist Gravity, Aicha Artlist Hushed)
+n1   HARU  Three times, a woman in white waved us down on the empty road. The third time, Dad stopped.
+n2   HARU  After midnight. Me and Dad on the highway. No lights. Only ours.
+n3   HARU  Then a woman in white, at the side of the road. Waving at us to stop.
+n4   HARU  Dad didn't stop. Nobody stops out there.
+n5   HARU  Two kilometres later, there she was again. Same woman. Same wave.
+n6   HARU  We didn't stop again.
+n7   HARU  Then a third time. Dad slowed down. He wanted to see her face.
+n8   HARU  The headlights reached her feet. Not feet. Hooves.
+d1   DAD   Kandicha! It's Kandicha!
+n9   HARU  He floored it. We drove, breathing like we'd been running.
+n10  HARU  Then Dad laughed. I finally breathed out.
+n11  HARU  Something landed on the bonnet. Hooves, on the metal.
+n12  HARU  Her face pressed to the glass. Bloody eyes. A smile too wide for her mouth.
+a1   AICHA You saw my feet.
+           (her fist hits the windscreen; cut to black; loop)
+
+DARIJA (voice/ary: VoiceStudio OmniVoice, Moroccan Arabic)
+n1   HARU  تلات مرات، شي مرا لابسة البيض شيرات لينا فطريق خاوية. فالمرة التالتة، بابا وقف.
+n2   HARU  كنا أنا و بابا فالأطوروت بالليل، طريق خاوية و مظلمة، غير ضو ديال الطوموبيل لي كاين.
+n3   HARU  واحد شوية بانت لينا مرا لابسة البيض و كاتشير لينا نوقفو.
+n4   HARU  بابا ما وقفش. حتى واحد ما كايوقف تما.
+n5   HARU  من بعد جوج كيلومترات، لقيناها تاني. نفس المرا. نفس الإشارة.
+n6   HARU  ما وقفناش تاني.
+n7   HARU  ومن بعد، المرة التالتة. بابا نقص السرعة. بغا يشوف وجهها.
+n8   HARU  الضو وصل لرجليها. ماشي رجلين ديال بنادم. رجلين ديال جمل.
+d1   BABA  عيشة قنديشة! راها عيشة قنديشة!
+n9   HARU  ضرب الكسيراتور. بقينا غاديين، كنتنفسو بحال إلى كنا كنجريو.
+n10  HARU  ومن بعد بابا ضحك. وأنا أخيرا تنفست.
+n11  HARU  شي حاجة طاحت فوق الكابو. رجلين ديال جمل، فوق الحديد.
+n12  HARU  وجهها لاصق فالجاج. عينيها عامرين بالدم. وضحكة واسعة كتر من فمها.
+a1   AICHA شفتي رجليا.
