@@ -6,6 +6,7 @@ Channel: PaperLit (YouTube @paperlit, channel UCEPxEir-yy6bpwdue24CLlA). **YouTu
 Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs unless asked. Never use the long dash in any text.
 
 ## Style and rules
+- Narration never describes what the picture already shows (the monster's look, its weapon). Lines carry what we can't see: the rules, the power, what happens to Haru. Open straight on the monster, no waking-up intros.
 - POSTING TIME: the user's clock is GMT+00 (same as UTC). Post one Short a day around 22:00 GMT (best window 21:30 to 03:30 GMT, from channel stats Nov 13 to 18). Never 16:9 for horror.
 - FORMAT FROM NOW ON (user, Nov 17 2026): every reel is ONE complete story like "The Path" (YTB/horror/the_path):
   9:16, UNDER 55 s (aim 30 to 50 s; see LENGTH RULE below), Haru at the centre, a simple rule the world follows, Haru's own choice/flaw drives it,

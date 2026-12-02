@@ -7,22 +7,24 @@ toward a gate, a flaming sword held point-down, 2 to 108 wings of light (usually
 a voice inside your head that cannot be disobeyed, usually saying FORGET. It cannot be contained; the Foundation only watches it from more than 10 km away, at Site 0, whose location few know.
 
 ENGLISH (voice/en: Haru Samara X; the Guardian: deep layered voice, pink italic caption)
-n1   HARU      A man made of light appeared in the desert, taller than a mountain. Everyone started walking to him. Me too.
+Rule: the narration never describes what the picture already shows. The pictures carry the Guardian's look, the sword, the wings.
+n1   HARU      Something appeared in the desert last night. Everyone in my town started walking to it. Me too.
                (frame 0: the Guardian on the horizon, wings spread, sword burning point-down, the small gate at his feet; walkers on the sand; Haru from behind)
-n2   HARU      Seven hundred cubits tall. Head bowed, praying to a small gate.
-n3   HARU      His sword points at the ground, on fire. His wings keep changing. Two. Four. Too many to count.
-               (the wings multiply on each number)
-n4   HARU      Later I found out the SCP Foundation knows about him. He can't be contained. Nobody can.
+n2   HARU      Nobody talked. Nobody knew why. My legs just kept going.
+               (closer: his bowed face; the wings multiply, two, four, too many to count)
+n3   HARU      The SCP Foundation knows about him. He can't be contained. Nobody can.
                (a Foundation file, SCP-001, stamped CONTAINMENT: IMPOSSIBLE)
-n5   HARU      So they just watch him from ten kilometres away, and write down everyone who walks past.
+n4   HARU      So they just watch from ten kilometres away, and write down everyone who walks past.
                (a far watchtower with one searchlight; a hand writing names on a list)
-n6   HARU      A man ran ahead. One kilometre from the gate, the sword moved once. Nothing was left. Not even ash.
-               (one white flash across the sand, a man-shaped scorch)
-n7   HARU      Then a voice spoke. Not in my ears. Inside my head.
+n5   HARU      A man ran ahead.
+               (a marker in the sand: 1 KM; he passes it; the sword sweeps once; white flash; a man-shaped scorch)
+n6   HARU      One kilometre. That's as close as anyone gets.
+n7   HARU      Then he spoke inside my head. You can't disobey that voice.
 n8   GUARDIAN  FORGET.
                (for the first time he opens his eyes; the screen burns white)
-n9   HARU      I was back in my bed. Sand in my shoes. Writing on my arm, in my own handwriting.
-n10  HARU      "Don't go back. This is the ninth time."
-               (her arm: the message, and eight tally marks under it)
+n9   HARU      I was back home. I don't remember the way back.
+               (her bedroom, sand pouring out of her shoes)
+n10  HARU      But my arm says, "Don't go back. This is the ninth time."
+               (her arm: the message in her handwriting, eight tally marks under it)
 n11  HARU      [whispers] And my feet are already walking.
                (her bare feet on sand, the light rising on the horizon; RULE 001 card; loop to frame 0)
