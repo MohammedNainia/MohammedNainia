@@ -12,10 +12,10 @@ n1   HARU      I woke up walking across a desert at night, towards a light talle
 n2   HARU      A man made of light. Seven hundred cubits tall. Head bowed, praying to a small gate.
 n3   HARU      His sword points at the ground, on fire. His wings keep changing. Two. Four. Too many to count.
                (the wings multiply on each number)
-n4   HARU      Miles back, I'd passed a fence and a sign. "SCP Foundation. Site Zero. Containment impossible."
-               (a wire fence, a sign, a dark watchtower with one searchlight)
-n5   HARU      They don't stop anyone. They just watch, and write down who walks past.
-               (a figure in the tower with binoculars, writing on a clipboard)
+n4   HARU      Later I found out the SCP Foundation knows about him. He can't be contained. Nobody can.
+               (a Foundation file, SCP-001, stamped CONTAINMENT: IMPOSSIBLE)
+n5   HARU      So they just watch him from ten kilometres away, and write down everyone who walks past.
+               (a far watchtower with one searchlight; a hand writing names on a list)
 n6   HARU      A man ran ahead. One kilometre from the gate, the sword moved once. Nothing was left. Not even ash.
                (one white flash across the sand, a man-shaped scorch)
 n7   HARU      Then a voice spoke. Not in my ears. Inside my head.
