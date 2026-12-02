@@ -27,7 +27,9 @@ n8   GUARDIAN  FORGET.
                (he opens his eyes for the first time; the screen burns white)
 n9   HARU      I was back home. On my arm, in my handwriting: "Don't go back. This is the ninth time."
                (sand pouring from her shoes; her arm, the message, eight tally marks)
-n10  HARU      Tonight I walked again. He wasn't there.
-               (the desert, empty; only the gate, wide open; a garden behind it, an apple tree)
-n11  HARU      [whispers] The gate is open. And something is coming out.
+n10  HARU      Tonight I walked again. Past one kilometre. Nobody stopped me.
+               (the Guardian on his knees, wings torn, the flaming sword snapped in the sand, his eyes dark)
+n11  HARU      He was never keeping us out. He was keeping them in.
+               (behind him the gate stands wide open; a garden, an apple tree; something moving between the trees)
+n12  HARU      [whispers] That's what the founder had to prepare for.
                (shapes of light riding out of the gate towards her; black; RULE 001: NEVER LOOK FOR THE GATE; loop to frame 0)
