@@ -77,6 +77,12 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   twist, DON'T BLINK card loops to frame 0; dontblink/ (art/sets.py, art/anim.py, post.py, thumb.py); SEO title
   "It Can Only Move When I Blink | SCP-173 #shorts #horror", 28 tags; https://www.youtube.com/watch?v=RAOcaQ0oDVQ): posted 2026-12-02. First of a planned SCP run
   (next: Shy Guy SCP-096). Pitch from searchable names (see research/COMPETITORS.md), not obscure legends.
+- Don't Look at Its Face (Haru #17, 9:16, 51.1 s, paper cut-out; after SCP-096 "The Shy Guy" by Dr Dan, SCP Wiki,
+  CC BY-SA 3.0, credited in the description; our own creature; Haru only (Samara X 1.1-1.35x); beach photo with a red circle,
+  zoom into pixels, one-frame face flash on "face", distant screams growing each night, TV wreck line, delete dialog, hand on
+  the glass, jaw tears open into the scream and loops to frame 0; shyguy/ (art/sets.py imports dontblink/art helpers,
+  art/anim.py, post.py, thumb.py); title "Don't Look at Its Face (SCP-096) #scp #horror #shorts", 13 tags;
+  https://www.youtube.com/watch?v=ytQ2jhp6gjc): posted 2026-12-02. Second of the SCP run.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
