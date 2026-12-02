@@ -73,15 +73,36 @@ def statue_body(lay, cx, foot, h=900):
 
 
 def haru_head(lay, cx, top, s=1.0, body=True):
+    """Haru from the chest up: long black hair with a side-swept fringe. The back of the hair sits behind her neck and
+    shoulders, two locks fall in front of her shoulders, and every edge ends in pointed strands so it reads as hair."""
     def X(x): return cx + x * s
     def Y(y): return top + y * s
+    def P(pts): return [(X(x), Y(y)) for x, y in pts]
+    # the back of the hair, behind everything, ending in uneven strand points below the shoulders
+    lay.fill(P([(-112, 120), (-128, 220), (-142, 340), (-160, 470), (-150, 520), (-128, 488), (-112, 540), (-92, 470),
+                (92, 470), (112, 540), (128, 488), (150, 520), (160, 470), (142, 340), (128, 220), (112, 120)]), HAIR)
     if body:
         lay.fill([(X(-230), 1960), (X(-220), Y(470)), (X(-120), Y(400)), (X(120), Y(400)), (X(220), Y(470)), (X(230), 1960)], YEL)
-        lay.fill([(X(-40), Y(330)), (X(40), Y(330)), (X(46), Y(420)), (X(-46), Y(420))], SKIN, smooth=False)
-    lay.oval(X(0), Y(170), 120 * s, 150 * s, HAIR)
-    lay.fill([(X(-120), Y(170)), (X(120), Y(170)), (X(150), Y(520)), (X(-150), Y(520))], HAIR)
+        lay.fill(P([(-40, 300), (40, 300), (46, 420), (-46, 420)]), SKIN, smooth=False)
     lay.oval(X(0), Y(210), 96 * s, 124 * s, SKIN)
-    lay.fill([(X(-100), Y(140)), (X(0), Y(100)), (X(100), Y(140)), (X(96), Y(190)), (X(0), Y(170)), (X(-96), Y(190))], HAIR)
+    for k in (-1, 1):                                                  # ears peeking out
+        lay.oval(X(k * 96), Y(214), 12 * s, 22 * s, SKIN)
+    lay.fill(P([(-120, 196), (-124, 110), (-96, 48), (-40, 20), (40, 20), (96, 48), (124, 110), (120, 196),
+                (102, 192), (100, 116), (0, 104), (-100, 116), (-102, 192)]), HAIR)   # the crown, open over her face
+    for k in (-1, 1):                                                  # two locks over the shoulders, tips split in two
+        lay.fill(P([(k * 118, 160), (k * 124, 260), (k * 132, 380), (k * 146, 500), (k * 128, 470), (k * 120, 520),
+                    (k * 104, 440), (k * 96, 330), (k * 94, 220), (k * 98, 170)]), HAIR)
+    # the fringe: swept to her right, pointed strands that stop above the eyebrows
+    tips = [(-104, 196), (-96, 150), (-80, 168), (-66, 128), (-46, 162), (-28, 120), (-6, 156), (16, 116), (40, 150),
+            (60, 112), (82, 142), (100, 122), (106, 186)]
+    lay.fill(P([(-112, 110), (-60, 70), (20, 64), (100, 84), (118, 120)] + tips[::-1]), HAIR, smooth=False)
+    sheen = (58, 54, 66)                                               # strand lines and the shine on the crown
+    lay.stroke(P([(-70, 62), (-20, 44), (40, 46), (80, 64)]), 5 * s, sheen)
+    for x0, x1 in ((-40, -58), (-6, -20), (30, 24), (64, 70)):
+        lay.stroke(P([(x0 + 6, 74), (x1, 128)]), 2.2 * s, sheen)
+    for k in (-1, 1):
+        lay.stroke(P([(k * 110, 200), (k * 118, 330), (k * 132, 470)]), 2.2 * s, sheen)
+        lay.stroke(P([(k * 102, 240), (k * 106, 360), (k * 116, 450)]), 1.8 * s, sheen)
 
 
 def haru_face(lay, cx, top, expr, s=1.0):
