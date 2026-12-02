@@ -16,13 +16,13 @@ n1   HARU      Something appeared in the desert. Everyone in my town started wal
                (frame 0: the Guardian on the horizon, wings spread, sword burning point-down, the small gate at his feet; walkers on the sand; Haru from behind)
 n2   HARU      The SCP Foundation can't contain him. Nobody can. They just watch, from ten kilometres away.
                (the SCP-001 file stamped CONTAINMENT: IMPOSSIBLE; a far watchtower with one searchlight)
-n3   HARU      They only exist because of him. Their founder got close once, and heard one word.
-               (an old photo: a man alone in the desert, the light on the horizon)
+n3   HARU      In all of history, he's only ever said two words. The first one, to the whole world:
+               (old photos down the centuries, the same light on the horizon in each)
 n4   GUARDIAN  PREPARE.
 n5   HARU      A man ran ahead of me.
                (a 1 KM marker in the sand; he passes it; the sword sweeps once; white flash; a man-shaped scorch)
 n6   HARU      One kilometre. Nobody gets closer.
-n7   HARU      Then he spoke inside my head. And you can't disobey that voice.
+n7   HARU      Then I heard the second word. Inside my head. And you can't disobey that voice.
 n8   GUARDIAN  FORGET.
                (he opens his eyes for the first time; the screen burns white)
 n9   HARU      I was back home. On my arm, in my handwriting: "Don't go back. This is the ninth time."
@@ -31,5 +31,5 @@ n10  HARU      Tonight I walked again. Past one kilometre. Nobody stopped me.
                (the Guardian on his knees, wings torn, the flaming sword snapped in the sand, his eyes dark)
 n11  HARU      He was never keeping us out. He was keeping them in.
                (behind him the gate stands wide open; a garden, an apple tree; something moving between the trees)
-n12  HARU      [whispers] That's what the founder had to prepare for.
-               (shapes of light riding out of the gate towards her; black; RULE 001: NEVER LOOK FOR THE GATE; loop to frame 0)
+n12  HARU      [whispers] He told us to prepare. Nobody did.
+               (shapes of light ride out of the gate and surround her; one reaches for her face; black; RULE 001: NEVER LOOK FOR THE GATE; loop to frame 0)
