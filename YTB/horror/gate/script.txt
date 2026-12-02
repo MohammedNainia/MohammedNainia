@@ -4,20 +4,23 @@ Our own design for the Guardian. Target 45 to 52 s. Series end card: RULE 001: N
 
 What the wiki gives the Guardian (shown on screen): about 700 cubits tall, standing near the Tigris and Euphrates, head bowed
 toward a gate, a flaming sword held point-down, 2 to 108 wings of light (usually 4), anything within 1 km destroyed by the sword,
-a voice inside your head that cannot be disobeyed, usually saying FORGET. It cannot be contained; the Foundation only watches it from 10 km.
+a voice inside your head that cannot be disobeyed, usually saying FORGET. It cannot be contained; the Foundation only watches it from more than 10 km away, at Site 0, whose location few know.
 
 ENGLISH (voice/en: Haru Samara X; the Guardian: deep layered voice, pink italic caption)
 n1   HARU      I woke up walking across a desert at night, towards a light taller than a mountain.
-               (frame 0: night desert, the huge bowed figure on the horizon, its sword burning point-down, a tiny gate at its feet; Haru small, from behind)
-n2   HARU      A man made of light. Seven hundred cubits tall. Head bowed, like he's praying to the gate behind him.
-n3   HARU      His sword points at the ground, and it's on fire. His wings keep changing. Two. Four. Then too many to count.
-n4   HARU      Other people were walking with me. Nobody talked. Nobody knew why they came.
-n5   HARU      A man ran ahead. One kilometre from the gate, the sword moved once.
-               (one white flash across the sand)
-n6   HARU      Nothing was left. Not even ash.
+               (frame 0: the Guardian on the horizon, wings spread, sword burning point-down, the small gate at his feet; walkers on the sand; Haru from behind)
+n2   HARU      A man made of light. Seven hundred cubits tall. Head bowed, praying to a small gate.
+n3   HARU      His sword points at the ground, on fire. His wings keep changing. Two. Four. Too many to count.
+               (the wings multiply on each number)
+n4   HARU      Miles back, I'd passed a fence and a sign. "SCP Foundation. Site Zero. Containment impossible."
+               (a wire fence, a sign, a dark watchtower with one searchlight)
+n5   HARU      They don't stop anyone. They just watch, and write down who walks past.
+               (a figure in the tower with binoculars, writing on a clipboard)
+n6   HARU      A man ran ahead. One kilometre from the gate, the sword moved once. Nothing was left. Not even ash.
+               (one white flash across the sand, a man-shaped scorch)
 n7   HARU      Then a voice spoke. Not in my ears. Inside my head.
 n8   GUARDIAN  FORGET.
-               (the screen burns white)
+               (for the first time he opens his eyes; the screen burns white)
 n9   HARU      I woke up in my bed. Sand in my shoes. Writing on my arm, in my own handwriting.
 n10  HARU      "Don't go back. This is the ninth time."
                (her arm: the message, and eight tally marks under it)
