@@ -68,6 +68,15 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   camera clamp), sound/captions snow_woman/post.py, thumbnail snow_woman/thumb.py (YOU PROMISED); SEO title "She Let Me
   Live on One Condition. Last Night I Broke It | Yuki-Onna #shorts #horror", 25 tags; no #roblox; https://www.youtube.com/watch?v=DJF12torbE8): posted 2026-12-01.
   Compare stayed-to-watch and views with the 95 s reels to confirm the length rule.
+- Don't Stop for Her (Haru #15, 9:16, 54.5 s EN / 52.5 s Darija, paper cut-out; the user's own premise after the Moroccan
+  legend of Aicha Kandicha; Haru (Samara X) + Dad (Gravity) + Aicha (Hushed), Darija voiced in VoiceStudio; kandicha/;
+  https://www.youtube.com/watch?v=5bfN35pChfM): EN posted 2026-12-02. The Darija cut (kandicha_ary_1080x1920.mp4) is for the
+  user to post on the Facebook Page by hand.
+- Don't Blink (Haru #16, 9:16, 50.5 s, paper cut-out; after SCP-173 by Moto42, SCP Wiki, CC BY-SA 3.0, credited in the
+  description; our own statue; Haru only (Samara X 1.1-1.3x); black frames on every blink, stone scrape, phone battery
+  twist, DON'T BLINK card loops to frame 0; dontblink/ (art/sets.py, art/anim.py, post.py, thumb.py); SEO title
+  "It Can Only Move When I Blink | SCP-173 #shorts #horror", 28 tags; https://www.youtube.com/watch?v=RAOcaQ0oDVQ): posted 2026-12-02. First of a planned SCP run
+  (next: Shy Guy SCP-096). Pitch from searchable names (see research/COMPETITORS.md), not obscure legends.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
