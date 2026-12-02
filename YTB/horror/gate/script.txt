@@ -6,25 +6,28 @@ What the wiki gives the Guardian (shown on screen): about 700 cubits tall, stand
 toward a gate, a flaming sword held point-down, 2 to 108 wings of light (usually 4), anything within 1 km destroyed by the sword,
 a voice inside your head that cannot be disobeyed, usually saying FORGET. It cannot be contained; the Foundation only watches it from more than 10 km away, at Site 0, whose location few know.
 
+Lore used (from the article): he can't be contained; the Foundation watches from 10+ km; anything within 1 km is destroyed;
+his voice can't be disobeyed and usually says FORGET; the Founder heard PREPARE and founded the Foundation; behind the gate is
+a garden with an apple tree (Eden, implied); the Addendum: "The Gate is Open. They are riding forth."
+
 ENGLISH (voice/en: Haru Samara X; the Guardian: deep layered voice, pink italic caption)
 Rule: the narration never describes what the picture already shows. The pictures carry the Guardian's look, the sword, the wings.
-n1   HARU      Something appeared in the desert last night. Everyone in my town started walking to it. Me too.
+n1   HARU      Something appeared in the desert. Everyone in my town started walking to it. Me too.
                (frame 0: the Guardian on the horizon, wings spread, sword burning point-down, the small gate at his feet; walkers on the sand; Haru from behind)
-n2   HARU      Nobody talked. Nobody knew why. My legs just kept going.
-               (closer: his bowed face; the wings multiply, two, four, too many to count)
-n3   HARU      The SCP Foundation knows about him. He can't be contained. Nobody can.
-               (a Foundation file, SCP-001, stamped CONTAINMENT: IMPOSSIBLE)
-n4   HARU      So they just watch from ten kilometres away, and write down everyone who walks past.
-               (a far watchtower with one searchlight; a hand writing names on a list)
-n5   HARU      A man ran ahead.
-               (a marker in the sand: 1 KM; he passes it; the sword sweeps once; white flash; a man-shaped scorch)
-n6   HARU      One kilometre. That's as close as anyone gets.
-n7   HARU      Then he spoke inside my head. You can't disobey that voice.
+n2   HARU      The SCP Foundation can't contain him. Nobody can. They just watch, from ten kilometres away.
+               (the SCP-001 file stamped CONTAINMENT: IMPOSSIBLE; a far watchtower with one searchlight)
+n3   HARU      They only exist because of him. Their founder got close once, and heard one word.
+               (an old photo: a man alone in the desert, the light on the horizon)
+n4   GUARDIAN  PREPARE.
+n5   HARU      A man ran ahead of me.
+               (a 1 KM marker in the sand; he passes it; the sword sweeps once; white flash; a man-shaped scorch)
+n6   HARU      One kilometre. Nobody gets closer.
+n7   HARU      Then he spoke inside my head. And you can't disobey that voice.
 n8   GUARDIAN  FORGET.
-               (for the first time he opens his eyes; the screen burns white)
-n9   HARU      I was back home. I don't remember the way back.
-               (her bedroom, sand pouring out of her shoes)
-n10  HARU      But my arm says, "Don't go back. This is the ninth time."
-               (her arm: the message in her handwriting, eight tally marks under it)
-n11  HARU      [whispers] And my feet are already walking.
-               (her bare feet on sand, the light rising on the horizon; RULE 001 card; loop to frame 0)
+               (he opens his eyes for the first time; the screen burns white)
+n9   HARU      I was back home. On my arm, in my handwriting: "Don't go back. This is the ninth time."
+               (sand pouring from her shoes; her arm, the message, eight tally marks)
+n10  HARU      Tonight I walked again. He wasn't there.
+               (the desert, empty; only the gate, wide open; a garden behind it, an apple tree)
+n11  HARU      [whispers] The gate is open. And something is coming out.
+               (shapes of light riding out of the gate towards her; black; RULE 001: NEVER LOOK FOR THE GATE; loop to frame 0)
