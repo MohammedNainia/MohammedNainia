@@ -7,9 +7,9 @@ toward a gate, a flaming sword held point-down, 2 to 108 wings of light (usually
 a voice inside your head that cannot be disobeyed, usually saying FORGET. It cannot be contained; the Foundation only watches it from more than 10 km away, at Site 0, whose location few know.
 
 ENGLISH (voice/en: Haru Samara X; the Guardian: deep layered voice, pink italic caption)
-n1   HARU      I woke up walking across a desert at night, towards a light taller than a mountain.
+n1   HARU      A man made of light appeared in the desert, taller than a mountain. Everyone started walking to him. Me too.
                (frame 0: the Guardian on the horizon, wings spread, sword burning point-down, the small gate at his feet; walkers on the sand; Haru from behind)
-n2   HARU      A man made of light. Seven hundred cubits tall. Head bowed, praying to a small gate.
+n2   HARU      Seven hundred cubits tall. Head bowed, praying to a small gate.
 n3   HARU      His sword points at the ground, on fire. His wings keep changing. Two. Four. Too many to count.
                (the wings multiply on each number)
 n4   HARU      Later I found out the SCP Foundation knows about him. He can't be contained. Nobody can.
@@ -21,7 +21,7 @@ n6   HARU      A man ran ahead. One kilometre from the gate, the sword moved onc
 n7   HARU      Then a voice spoke. Not in my ears. Inside my head.
 n8   GUARDIAN  FORGET.
                (for the first time he opens his eyes; the screen burns white)
-n9   HARU      I woke up in my bed. Sand in my shoes. Writing on my arm, in my own handwriting.
+n9   HARU      I was back in my bed. Sand in my shoes. Writing on my arm, in my own handwriting.
 n10  HARU      "Don't go back. This is the ninth time."
                (her arm: the message, and eight tally marks under it)
 n11  HARU      [whispers] And my feet are already walking.
