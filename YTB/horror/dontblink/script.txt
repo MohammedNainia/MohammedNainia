@@ -1,0 +1,20 @@
+DON'T BLINK (Haru #16), adapted from SCP-173 ("The Sculpture"), SCP Foundation wiki, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-173 by Moto42, SCP Wiki (scp-wiki.wikidot.com/scp-173), CC BY-SA 3.0."
+Our own design for the statue. Target 42 to 48 s. DRAFT, waiting for the user's approval.
+
+ENGLISH (voice/en: Haru Samara X)
+n1   HARU  There's a statue at the end of my bed. It can only move when I blink.
+n2   HARU  Last night it stood in the hallway. Concrete. A face painted on, like a child did it.
+n3   HARU  Now it's in my room.
+n4   HARU  My eyes are burning. Don't blink. Don't blink.
+           (scrape of stone on wood, one frame of black)
+n5   HARU  I blinked. It's at the foot of my bed.
+n6   HARU  Tears running down my face. I blink again. Its hand is on my blanket.
+n7   HARU  So I propped my phone up, camera pointed at it. If something's watching it, I can close my eyes.
+n8   HARU  It worked. It didn't move. I fell asleep.
+n9   HARU  I woke up to one sound.
+           (phone: two low beeps; screen shows BATTERY 1%)
+n10  HARU  Then the screen went black.
+           (scrape, close; silence)
+n11  HARU  Something cold and rough closed around my neck.
+           (crack; cut to black; white text DON'T BLINK; loop back to the statue at the end of the bed)
