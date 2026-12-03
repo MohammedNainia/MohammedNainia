@@ -25,6 +25,9 @@ def rot(v, a):
 def add(a, b): return (a[0] + b[0], a[1] + b[1])
 
 
+def mix_(c0, c1, k): return tuple(int(a + (b - a) * k) for a, b in zip(c0, c1))
+
+
 def limb(lay, a, b, w0, w1, rgb, bulge=0.0, at=0.35, cap0=True, cap1=True, n=12):
     """a tapered limb card shape from a to b: half-widths w0 -> w1, a muscle bulge at 'at', rounded ends"""
     (x0, y0), (x1, y1) = a, b; L = math.hypot(x1 - x0, y1 - y0) or 1; ux, uy = (x1 - x0) / L, (y1 - y0) / L; nx, ny = -uy, ux
@@ -52,10 +55,11 @@ POSES = {
 FLEN = (0.92, 1.0, 0.94, 0.74); SEG = (0.46, 0.31, 0.23)
 
 
-def hand(lay, wrist, ang, pose='relaxed', s=1.0, rgb=SKIN, side=1, glove=False, nails=True, nail_rgb=NAIL, chips=False, fat=1.0):
+def hand(lay, wrist, ang, pose='relaxed', s=1.0, rgb=SKIN, side=1, glove=False, nails=True, nail_rgb=NAIL, chips=False, fat=1.0, view='back'):
     """one hand card. wrist = (x, y); ang = direction the hand points, degrees from straight down, positive turns it
     toward screen right; side = +1 if the thumb is on screen-left of the pointing direction (her right hand facing us),
-    -1 for the other. s = scale (1.0: palm 56 long). Returns the fingertip points."""
+    -1 for the other. s = scale (1.0: palm 56 long). view: 'back' (nails, knuckles, tendons) or 'palm' (palm lines, finger pads,
+    no nails: nails are only ever on the back). Returns the fingertip points."""
     P = POSES[pose]; a = math.radians(ang); W = (lambda v: add(wrist, rot((v[0] * s, v[1] * s), a)))
     dark = GLOVE_D if glove else SKIN_D; g = 4 * fat if glove else 0
     sf = 1.0 * fat
@@ -81,7 +85,7 @@ def hand(lay, wrist, ang, pose='relaxed', s=1.0, rgb=SKIN, side=1, glove=False, 
                 lay.stroke([(c[0] - kk[0], c[1] - kk[1]), (c[0] + kk[0], c[1] + kk[1])], 1.3 * s, dark, taper=False)
             pos = nxt
         tips.append(W(pos))
-        if nails and not glove:                                                               # the nail at the tip
+        if nails and not glove and view == 'back':                                           # the nail, on the back of the finger
             th = d + math.radians(sum(bends)) * side * 0.18
             if sum(bends) > 150: continue                                                     # a nail tucked into a fist is hidden
             c = W(add(pos, rot((0, -L * SEG[2] * 0.45 * max(0.22, math.cos(math.radians(sum(bends)) * 0.75))), th))); tv = rot((0, L * SEG[2] * 0.5 * s), a + th)
@@ -97,12 +101,17 @@ def hand(lay, wrist, ang, pose='relaxed', s=1.0, rgb=SKIN, side=1, glove=False, 
     m = add(base, rot((0, 24), d0)); limb(lay, W(base), W(m), (11 * sf + g * 0.5) * s, (9.5 * sf + g * 0.5) * s, rgb)
     p1 = add(m, rot((0, 20), d0 - math.radians(b1) * side)); limb(lay, W(m), W(p1), (9 * sf + g * 0.5) * s, (8 * sf + g * 0.5) * s, rgb)
     p2 = add(p1, rot((0, 17), d0 - math.radians(b1 + b2) * side)); limb(lay, W(p1), W(p2), (8 * sf + g * 0.5) * s, (6.5 * sf + g * 0.5) * s, rgb)
-    if nails and not glove:
+    if nails and not glove and view == 'back':
         c = W(add(p2, rot((0, -6), d0 - math.radians(b1 + b2) * side))); lay.oval(c[0], c[1], 5 * s, 6 * s, (40, 44, 40) if chips else nail_rgb)
     tips.insert(0, W(p2))
-    # palm lines and knuckles
-    lay.stroke([W((side * -26, 30)), W((side * -6, 22)), W((side * 22, 26))], 1.3 * s, dark)
-    lay.stroke([W((side * -14, 44)), W((side * 6, 38)), W((side * 26, 40))], 1.2 * s, dark)
+    if view == 'palm':                                                                        # palm lines
+        lay.stroke([W((side * -26, 30)), W((side * -6, 22)), W((side * 22, 26))], 1.3 * s, dark)
+        lay.stroke([W((side * -14, 44)), W((side * 6, 38)), W((side * 26, 40))], 1.2 * s, dark)
+        lay.stroke([W((side * -12, 50)), W((side * -18, 34)), W((side * -16, 10))], 1.1 * s, dark)     # the life line round the thumb
+    elif not glove:                                                                           # the back: knuckle bumps and tendons
+        for bx in (-18, -6, 6, 18):
+            lay.stroke([W((bx * side - 5, 50)), W((bx * side, 47)), W((bx * side + 5, 50))], 1.2 * s, dark)
+            lay.stroke([W((bx * side * 0.4, 6)), W((bx * side * 0.85, 30)), W((bx * side, 44))], 0.8 * s, mix_(rgb, dark, 0.5))
     lay.shade([W((side * 28, 0)), W((side * 30, 56)), W((side * 10, 56)), W((side * 10, 0))], k=(0.84, 0.8, 0.8), blur=8 * s)
     lay.light(oval=(*W((side * -6, 26)), 18 * s, 18 * s), k=(1.12, 1.08, 1.04), blur=10 * s)
     if glove:                                                                                 # the ribbed cuff
@@ -164,7 +173,7 @@ class Haru:
     def __init__(s, x=540, y=430, scale=1.0, **pose):
         s.x, s.y, s.k = x, y, scale
         s.p = dict(head=0, sh_r=-12, el_r=-6, sh_l=12, el_l=6, hip_r=-3, kn_r=0, hip_l=3, kn_l=0, hand_r='relaxed', hand_l='relaxed',
-                   glove_r=True, glove_l=True, face='wide', chips=False, torso=0)
+                   glove_r=True, glove_l=True, face='wide', chips=False, torso=0, view_r='back', view_l='back')
         s.p.update(pose)
 
     def joints(s):
@@ -246,7 +255,7 @@ class Haru:
             pin(fa, J['el_' + sd], k); out.append(fa)
             h = L(); ang = p['sh_' + sd] + p['el_' + sd]
             gl = p['glove_' + sd]
-            hand(h, J['wr_' + sd], -ang, p['hand_' + sd], 1.42 * k, GLOVE if gl else SKIN, side=side, glove=gl, chips=p['chips'] and sd == 'r')
+            hand(h, J['wr_' + sd], -ang, p['hand_' + sd], 1.42 * k, GLOVE if gl else SKIN, side=side, glove=gl, chips=p['chips'] and sd == 'r', view=p['view_' + sd])
             pin(h, J['wr_' + sd], k); out.append(h)
         return out
 
