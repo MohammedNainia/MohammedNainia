@@ -197,7 +197,7 @@ class Haru:
             for q in range(3): sh.stroke([add(J['an_' + sd], (-18 * k, (16 + q * 14) * k)), add(J['an_' + sd], (18 * k, (12 + q * 14) * k))], 1.6 * k, (90, 86, 80), taper=False)   # laces
             sh.stroke([add(J['an_' + sd], (-24 * k, 86 * k)), add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 96 * k))], 3 * k, (16, 14, 14), taper=False)   # sole
             out.append(sh)
-        hk = 0.98 * k; hd = L(); top = s.y - 404 * hk
+        hk = 0.98 * k; hd = L(); top = s.y - 372 * hk
         neck = [(s.x - 21 * k, top + 290 * hk), (s.x + 21 * k, top + 290 * hk), (s.x + 19 * k, s.y + 40 * k), (s.x - 19 * k, s.y + 40 * k)]
         haru_head(_NeckAfterBack(hd, neck), s.x, top, hk, body=False)                         # the neck sits between her back hair and her face
         hd.shade([(s.x - 22 * k, top + 332 * hk), (s.x + 22 * k, top + 332 * hk), (s.x + 22 * k, top + 364 * hk), (s.x - 22 * k, top + 364 * hk)], k=(0.72, 0.68, 0.68), blur=8 * k)   # shadow under the chin
