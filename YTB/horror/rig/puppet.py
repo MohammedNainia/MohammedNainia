@@ -1,5 +1,5 @@
 """Haru as a real paper cut-out puppet, shared by every reel (after Lotte Reiniger and Yami Shibai).
-Every body part is its own card joined at brass split-pins; a pose is only joint angles, so she stays the same in every reel.
+Every body part is its own card, pinned from behind so the pins don't show; a pose is only joint angles, so she stays the same in every reel.
 Hands come from one anatomical skeleton (palm, three segments per finger, knuckle creases, nails, a thumb from the palm)
 with a library of poses; gloves and monster hands use the same skeleton. Paper: fibre grain, uneven cut edges, card thickness.
     py puppet.py            -> out/haru_rig.png (standing, reaching), out/hands.png (the hand library)
@@ -151,7 +151,7 @@ def card(lay, **kw):
 
 
 def pin(lay, p, s=1.0):
-    """a brass split-pin at a joint"""
+    """a brass split-pin at a joint (Haru's pins sit at the back of her cards, out of sight; this is for props and close-ups)"""
     lay.oval(p[0], p[1], 7 * s, 7 * s, BRASS); lay.dot(p[0] - 2 * s, p[1] - 2 * s, 2.2 * s, (240, 220, 150)); lay.dot(p[0] + 1.5 * s, p[1] + 1.5 * s, 1.6 * s, (120, 90, 40))
 
 
@@ -198,7 +198,7 @@ class Haru:
             th.stroke([J['hip_' + sd], J['kn_' + sd]], 1.6 * k, COVER_D)                          # seam
             th.stroke([add(J['kn_' + sd], (-30 * k, -40 * k)), add(J['kn_' + sd], (10 * k, -20 * k))], 2 * k, COVER_D)   # knee crease
             th.shade([add(J['hip_' + sd], (nx * 52 * k, 0)), add(J['kn_' + sd], (nx * 36 * k, 0)), J['kn_' + sd], J['hip_' + sd]], k=(0.82, 0.82, 0.86), blur=18 * k)
-            pin(th, J['kn_' + sd], k); out.append(th)
+            out.append(th)
             sh = L(); limb(sh, J['kn_' + sd], J['an_' + sd], 30 * k, 19 * k, COVER, bulge=6 * k, at=0.3)
             ux, uy, nx, ny, _ = limb(sh, J['an_' + sd], add(J['an_' + sd], (0, 64 * k)), 24 * k, 24 * k, BOOT)   # the boot
             sh.fill([add(J['an_' + sd], (-24 * k, 36 * k)), add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 70 * k)),
@@ -243,20 +243,19 @@ class Haru:
         t.stroke([P(112, 146)] + [P(112 + 8 * math.sin(q * 1.3), 160 + q * 16) for q in range(10)], 2 * k, (26, 26, 28))
         t.shade([P(60, 0), P(150, 40), P(118, 600), P(40, 600)], k=(0.8, 0.8, 0.86), blur=40 * k)
         t.light(oval=(*P(-70, 220), 70 * k, 120 * k), k=(1.1, 1.08, 1.06), blur=40 * k)
-        for sd in ('r', 'l'): pin(t, J['hip_' + sd], k)
         out.append(t)
         for sd, side in (('r', 1), ('l', -1)):                                               # arms, front
             ua = L(); limb(ua, J['sh_' + sd], J['el_' + sd], 33 * k, 25 * k, COVER, bulge=3 * k, at=0.25)
             ua.stroke([add(J['sh_' + sd], (0, 20 * k)), J['el_' + sd]], 1.4 * k, COVER_D)
             ua.stroke([add(J['el_' + sd], (-24 * k, -20 * k)), add(J['el_' + sd], (18 * k, -8 * k))], 1.8 * k, COVER_D)
-            pin(ua, J['sh_' + sd], k); out.append(ua)
+            out.append(ua)
             fa = L(); limb(fa, J['el_' + sd], J['wr_' + sd], 25 * k, 17 * k, COVER, bulge=3 * k, at=0.3)
             fa.stroke([add(J['wr_' + sd], (-22 * k, -16 * k)), add(J['wr_' + sd], (22 * k, -16 * k))], 3 * k, COVER_D, taper=False)   # the cuff
-            pin(fa, J['el_' + sd], k); out.append(fa)
+            out.append(fa)
             h = L(); ang = p['sh_' + sd] + p['el_' + sd]
             gl = p['glove_' + sd]
             hand(h, J['wr_' + sd], -ang, p['hand_' + sd], 1.42 * k, GLOVE if gl else SKIN, side=side, glove=gl, chips=p['chips'] and sd == 'r', view=p['view_' + sd])
-            pin(h, J['wr_' + sd], k); out.append(h)
+            out.append(h)
         return out
 
     def render(s, cv):
