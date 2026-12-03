@@ -97,6 +97,14 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   badge sewn into the cushion, slot 8 filled; RULE 002: NEVER LET GO OF THE HAND. Haru Samara X, the partner Mark (warped, pink);
   livingroom/ (art/sets.py, art/anim.py, post.py, thumb.py, voice/build.py); title "DON'T LET GO (Haru #19) #shorts #scp #horror",
   11 tags; https://www.youtube.com/watch?v=U74eimwcKq4): posted 2026-12-03.
+- Never Let It Get Cold (Haru #20, 9:16, 53.7 s, paper cut-out; after SCP-003 "Biological Motherboard" by Xian, rewritten by
+  thedeadlymoose, SCP Wiki, CC BY-SA 3.0, credited in the description). First reel with the jointed Haru puppet (rig/puppet.py:
+  woman's proportions, hidden pins, anatomical hands with palm/back views). Narration: scary first-person POV of a Foundation
+  researcher with the object class and facts inside (rule in .claude/skills/haru-director). Written after studying the SCP
+  Explained and TheVolgun explainers: the doctor's line "she didn't have time to finish analysing us" pays off as "It finished";
+  the copy of Haru lures a guard to open the door. RULE 003: NEVER LET IT GET COLD. motherboard/ (art/sets.py, art/anim.py,
+  post.py, thumb.py, voice/build.py); title "NEVER LET IT GET COLD (Haru #20) #shorts #scp #horror", 11 tags;
+  https://www.youtube.com/watch?v=u87axFEi1Cw): posted 2026-12-03. vidIQ is out of credits; uploads and drafts still work.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
