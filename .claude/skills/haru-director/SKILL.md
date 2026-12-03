@@ -183,8 +183,8 @@ Then check:
 - **Show the fate, don't imply it.** The ending must let the viewer SEE what happened to the victim, on screen, slowly
   enough to watch (a transformation in held steps, over several seconds), ending on an image that proves it (e.g. her
   badge sewn into the new armchair). A cut-away, a hint or a line of narration is not enough. (User, 2026-12-03.)
-- **In SCP reels Haru works for the Foundation, and she tells it as a narrative account.** Flowing first-person
-  sentences, like a researcher recounting an incident, that carry the report's facts (the containment rule, the incident
-  number, the procedure) inside the story. Not choppy log headings. Calm at first, cracking when it happens to her; a flat
-  report-style line at the end can contradict the picture for the payoff (e.g. "In my report, I wrote that I came back
-  unharmed" over her changed hand). (User, 2026-12-03.)
+- **In SCP reels the narration is a scary first-person POV.** Haru is a Foundation researcher; we hear what she thinks
+  and feels about the monster (fear, disgust, the thing she won't let herself think about), and inside that the report's
+  facts: the object class (Safe/Euclid/Keter and what it means), the containment rule, an incident, the procedure. Flowing
+  sentences, not log headings; sound in her words ("Clicking. Like fingernails"). A flat line at the very end can
+  contradict the picture for the payoff. (User, 2026-12-03.)

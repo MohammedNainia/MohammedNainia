@@ -1,6 +1,6 @@
 IF IT GROWS, TOUCH IT (Haru #20, SCP series reel 3), adapted from SCP-003 "Biological Motherboard", SCP Wiki, by Xian, rewritten by thedeadlymoose, CC BY-SA 3.0.
 Credit in the description: "Based on SCP-003 by Xian, rewritten by thedeadlymoose, SCP Wiki (scp-wiki.wikidot.com/scp-003), CC BY-SA 3.0."
-Our own design for the board. Target 45 to 52 s. Series end card: RULE 003: IF IT GROWS, TOUCH IT. DRAFT 3 (Haru, a Foundation researcher, tells it as a narrative account), waiting for the user's approval.
+Our own design for the board. Target 45 to 52 s. Series end card: RULE 003: IF IT GROWS, TOUCH IT. DRAFT 4 (scary first-person POV: what she thinks and feels about it, with its class and facts), waiting for the user's approval.
 Made with the haru-director skill: the board is the star, Haru is only the eyes; detailed art; the fate shown on screen.
 
 Lore used (from the article): SCP-003-1 is a sentient structure like a motherboard, made of chitin, hair and nails, sitting on
@@ -12,9 +12,10 @@ speak; a witness says it ripped three researchers apart and put them back togeth
 
 ONE IDEA: the only way to stop it is the thing you'd never do: touch it.
 ENDING FEELING: she survived, and she isn't only herself any more; the log calls it 'unharmed' (as the real incident report does).
-VOICE: Haru works for the Foundation and tells it as a narrative account, the way a researcher would recount an incident:
-flowing first-person sentences carrying the facts (the containment rule, the incident number, the procedure), calm at first,
-cracking as it happens to her, flat again at the end ('In my report, I wrote that I came back unharmed') while the picture shows the truth.
+VOICE: a scary first-person POV. Haru is a Foundation researcher and we hear what she thinks and feels about the thing
+(she hates that it's alive, she won't think about whose nails those are, the procedure she never wanted to read), carrying its
+object class (Euclid, and what that means), the containment rule, the incident and the procedure. Sound comes into her words
+(the clicking in the dark). Flat again at the very end, over the truth.
 THE BOMB: the heat rule (n2) and the touch rule (n5), both stated before the generator stops.
 WHAT THE VIEWER KNOWS THAT HARU DOESN'T: during n8 the viewer sees the giant woman of chitin rising behind her, with Haru's face.
 MONSTER: suggested (the board twitching, its traces pulsing, arms spreading across the floor) until the one full reveal: the 3 m copy, n9 to n10.
@@ -37,23 +38,23 @@ back with loose strands. At the end: her right hand, her fingernails replaced by
 of her palm and wrist, one green light blinking under the skin.
 
 ENGLISH (voice/en: Haru Samara X; the copy: Haru's own take, pitched and layered, pink italic caption)
-n1   HARU      I work for the Foundation. My assignment is SCP-003: a circuit board made of hair, chitin and human fingernails. And it's alive.
+n1   HARU      SCP-003. Object class: Euclid. We can contain it. We just don't understand it.
                (frame 0: the SCP file, "SCP-003 / BIOLOGICAL MOTHERBOARD / CLASS: EUCLID", a photo of the board clipped on; a stamp slams:
                KEEP ABOVE 35°C; push into the photo until it comes alive: the traces twitch, the processor's light pulses)
-n2   HARU      It has to be kept above thirty-five degrees. When it cools down, it starts to grow.
-               (the tablet and its runes glowing; the generator's dial at 40°C; ECU details: painted nails as chips, hair traces)
-n3   HARU      In incident 003-04, it grew fifteen metres in nine minutes, and took nine researchers in its arms.
-               (an old incident photo: arms of chitin across a lab, up the walls; nine silhouettes held off the floor; "003-04" in marker)
-n4   HARU      Then it built a woman out of itself, three metres tall, and tried to speak to them.
-               (a redacted page; one blurred photo: a tall shape, only its outline; black bars)
-n5   HARU      So the procedure says: if it ever grows, you touch it. Bare skin. And you don't stop.
+n2   HARU      A circuit board, grown from hair, chitin and human fingernails. I try not to think whose.
+               (ECU details: painted nails as chips, a chipped red polish, hair traces)
+n3   HARU      It must stay above thirty-five degrees. Colder, and it grows.
+               (the tablet and its runes glowing; the generator's dial at 40°C)
+n4   HARU      Once, it filled a lab in nine minutes, and built a woman out of itself to talk to the people it caught.
+               (an incident photo: arms of chitin across a lab, up the walls, people held off the floor; then a redacted page and a blurred tall outline; "003-04" in marker)
+n5   HARU      And the procedure is the one thing I never wanted to read: if it grows, touch it.
                (a second stamp slams: SKIN CONTACT REQUIRED; Haru's gloved hand hovering over the board, then pulled back)
-n6   HARU      At three in the morning, the generator stopped.
+n6   HARU      At three in the morning, the generator died.
                (the fan slows and stops; the runes fade; the dial needle falls 40, 37, 35; silence, then a single click from the board)
-n7   HARU      [shaky] When it hit thirty-four degrees, I took my glove off.
-               (sound first: clicking spreading across the room in the dark; HOLD on her face lit by the processor's light; her glove drops)
-n8   HARU      The moment I touched it, it slowed down. And then it started learning me.
-               (her bare hand on the processor; hair traces crawl up her wrist; the arms on the floor stop; behind her, the viewer sees a tall shape rising, she doesn't)
+n7   HARU      [shaky] In the dark, I heard it. Clicking. Like fingernails, all over the floor.
+               (sound first: clicking spreading across the room in the dark; HOLD on her face, lit only by the processor's light)
+n8   HARU      [whispers] I took my glove off and touched it. Warm. It slowed down... then it started learning me.
+               (her glove drops; her bare hand on the processor; hair traces crawl up her wrist; the arms on the floor stop; behind her, the viewer sees a tall shape rising, she doesn't)
 n9   HARU      [whispers] It wanted to see how I work.
                (the one full reveal: the 3 m woman of chitin and hair, her own face made of nails; Haru taken apart in its arms, her pieces held apart by hair cables, still alive, eyes open)
 n10  COPY      Haru.
