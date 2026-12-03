@@ -171,3 +171,12 @@ Then check:
 - **SCP reels open on the SCP file** (number, name, class), with the monster's photo on it, so the viewer knows at once
   which SCP this is. Push into the photo until it comes alive: the file is frame 0, the monster follows within about 1 s.
   (User, 2026-12-03, on SCP-002.)
+- **The monster is the star; Haru is only the gateway.** Nobody watches for Haru. She is the eyes that lead the viewer
+  into the horror, not the subject. No Haru backstory, no relationships, no "two years together" beats. Spend the
+  lines on the monster: where it came from, what it does, its rules, real lore details, what happened to others.
+  Haru appears where the viewer needs a pair of eyes in the scene, and the horror may or may not end on her.
+  (User, 2026-12-03.) This replaces the older "Haru always leads and the scary thing happens to her".
+- **Always give the monster and Haru real visual detail.** No flat shapes: the monster gets textures, surface
+  details, small specific features (rivets, veins, wet folds, stains, scratches, signs of its history); Haru gets a
+  detailed, consistent look (clothes, gloves, badge, hair, expressions). List these details in the script before
+  building the art. (User, 2026-12-03.)

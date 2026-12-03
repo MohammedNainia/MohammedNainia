@@ -1,64 +1,88 @@
 DON'T LET GO (Haru #19, SCP series reel 2), adapted from SCP-002 "The Living Room", SCP Wiki, author unknown, CC BY-SA 3.0.
 Credit in the description: "Based on SCP-002 'The Living Room' (author unknown), SCP Wiki (scp-wiki.wikidot.com/scp-002), CC BY-SA 3.0."
-Our own design for the room. Target 45 to 52 s. Series end card: RULE 002: NEVER LET GO OF THE HAND. DRAFT 2 (director's pass), waiting for the user's approval.
+Our own design for the room. Target 45 to 52 s. Series end card: RULE 002: NEVER LET GO OF THE HAND. DRAFT 3, waiting for the user's approval.
+Draft 3: the room is the star; Haru is only the eyes that lead us in (user correction). No Haru backstory, no named partner.
 
-Lore used (from the article): a fleshy growth with an iron valve hatch; inside, a cheap little apartment; staff near it must work
-in pairs and keep physical contact at all times; seven people have disappeared; its furniture (lamps, rug, TV, radio, beanbag,
-toys) is made of bone, hair and human tissue; one wall has a window that can't be seen from outside; it only takes living people.
+Lore used (from the article): found in northern Portugal; three men vanished on the first entry; General Mulhausen ordered
+about a third of the village terminated; a fleshy growth about 60 cubic metres with an iron valve hatch; inside, a low-rent
+apartment; seven people have disappeared; furniture (two lamps, a rug, a TV, a radio, a beanbag, books in an unknown
+language, children's toys, a potted plant) made of bone, hair and human tissue; it ignores animals and corpses, only living
+people; staff must work in pairs and keep physical contact at all times; it must stay plugged into power; a window inside
+that can't be seen from outside.
 
 ONE IDEA: the room can only take you when you're alone; touch is the only protection.
-ENDING FEELING: helplessness, then the chill of "she's the next hand".
-THE BOMB: the rule, stated in the first 3 s. The countdown: the power cut, the lost hand, the wrong hand.
-WHAT THE VIEWER KNOWS THAT HARU DOESN'T: the hand that finds her in the dark is not Ben's (n7).
-MONSTER: suggested (hatch, flesh edge, breathing, its radio) until the one full reveal: the room's inside, n9.
+ENDING FEELING: the room just got one new thing.
+THE BOMB: the rule (never alone, always touching) stated in the first 3 s, repeated as procedure in n6; then the power dies.
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: the hand that finds her in the dark is not her partner's (n8).
+MONSTER: suggested (hatch, flesh, breathing, its radio, details of its furniture) until the one full reveal: the inside, n10.
 SOUND SIGNATURE: slow wet breathing plus a faint old radio song playing inside the flesh. It keeps playing when the power dies.
 
-ENGLISH (voice/en: Haru Samara X; the room using Ben's voice: one male take, slightly wrong, pink italic caption)
-n1   HARU      One rule down here. Never let go of your partner's hand. Not for a second.
-               (frame 0: the SCP file, "SCP-002 / THE LIVING ROOM / CLASS: EUCLID", a photo of the iron hatch clipped to it; a stamp slams: STAFF MUST KEEP PHYSICAL CONTACT; push into the photo until it comes alive: the hatch set in breathing flesh swells once; pull back: two gloved hands clasped low in frame, the lump towering into darkness above)
-n2   HARU      Seven people broke that rule. We never found them.
-               (the hatch from the side, a thin line of warm lamplight leaking round its rim; radio song faintly)
-n3   HARU      But every time, the room got one new thing.
-               (a pinboard of seven inventory photos: details only, a bone lamp stand, a hair rug's weave, a toy with teeth; an eighth slot, empty, labelled 8)
-n4   HARU      Ben has held my hand for two years. Never once let go.
-               (calm: medium two-shot, Ben squeezes her hand, she almost smiles; cool steady light)
-n5   HARU      [whispers] Ben?
-               (the hum cuts; BLACK; the radio inside keeps playing; red emergency light pulses on)
-n6   HARU      I couldn't feel him anymore.
-               (red flicker: ECU her empty hand, open, in the bottom of a black frame)
-n7   HARU      Then his hand found mine again. Thank god.
-               (the viewer sees what she can't: in the red flicker, a hand of woven hair comes down out of the dark above and closes round hers)
-n8   BEN       Come on. This way.
-               (HOLD on her face, eyes shut, relieved, being led; we never see where; the radio grows close and warm)
-n9   HARU      The lights came back. It smelled like someone's home.
-               (her face first, frozen in lamplight; then the one full reveal: the little living room, every piece of it human; she is sitting in the beanbag)
-n10  HARU      There's a window in here. You can't see it from outside.
-               (through the window: Ben outside, pounding the hatch, shouting without sound, his hand still held out to nobody)
-n11  HARU      [whispers] I'm so cold. I just want to hold his hand.
-               (silence: the radio stops; ECU: her hand on the beanbag's arm, now woven hair, reaching for the hatch. Black. RULE 002: NEVER LET GO OF THE HAND)
+DESIGN DETAIL (build the art from this list)
+The room, outside: a lump of skin-coloured flesh the size of a shed, sagging in folds; blue veins under thin skin; a few
+coarse hairs; old stitch scars and a healed burn (the army tried); a pinkish wet shine; it rises and falls slowly, breathing.
+The hatch: an iron ship's door with a valve wheel, rust bleeding into the flesh around its rim, rivets, a dented army stencil
+"002"; warm yellow lamplight leaks round the seal. A thick black power cable is plugged straight into the flesh, the skin
+puckered round the plug, a green charge light blinking. Concrete floor, yellow and black hazard lines, a strobe rig on the
+ceiling (UV and X-ray lamps), a red emergency bulb in a cage.
+The room, inside: a cheap 1970s flat: floral wallpaper with damp stains, one window with net curtains. Two lamps (stand of
+stacked vertebrae, shade of thin stretched skin glowing warm), a throw rug of tight braided hair, an old TV in a wood
+cabinet with a fingernail-ridged dial, a radio with a cloth grille that looks like a cheek, a beanbag of soft sewn skin with
+a belly-button seam, toys with real teeth, three books in a script nobody can read, a potted plant whose leaves are
+earlobes. Everything a little too warm-toned, a little too soft.
+The hair hand: a hand braided from long dark hair, fingers too long, warm, no arm behind it, fading into the dark.
+Haru: grey Foundation coverall, sleeves rolled once, a laminated badge "LEVEL 3 / SITE-19" clipped at the chest, thick
+orange work gloves, hair tied back with loose strands, a radio clipped to her shoulder; her expressions: alert, wide, shut.
+Her partner: only ever a gloved hand and a sleeve (no face, no name).
+
+ENGLISH (voice/en: Haru Samara X; the partner's voice, used by the room: one male take, slightly wrong, pink italic caption)
+n1   HARU      SCP-002. A room that eats people. But only if they're ever alone with it.
+               (frame 0: the SCP file, "SCP-002 / THE LIVING ROOM / CLASS: EUCLID", a photo of the hatch clipped to it; a stamp slams:
+               STAFF MUST KEEP PHYSICAL CONTACT; push into the photo until it comes alive: the hatch in breathing flesh swells once)
+n2   HARU      It was found in a village in Portugal. Three men opened the hatch. Nobody came out.
+               (an old sepia photo: a field, stone houses, the lump among the crops, three figures by it; next photo: only the lump)
+n3   HARU      The army's answer: wipe out a third of the village. Then take the room home.
+               (a typed order, "MULHAUSEN", a signature; the lump under a tarp on a truck at night, the tarp breathing)
+n4   HARU      Inside is a cheap little flat. Seven people went in since. And seven new things appeared.
+               (the hatch from the side, warm light leaking round the seal, the radio song faint)
+n5   HARU      Every one of them is made of bone, skin and hair.
+               (inventory photos, details only: vertebrae of a lamp stand, the weave of a hair rug, a toy's real teeth; an eighth slot, empty, labelled 8)
+n6   HARU      It ignores animals. It ignores the dead. So: never be alone. Always touching someone. And keep the power on.
+               (a chimp in a cage beside the hatch, untouched; a body bag, untouched; then two orange gloves gripping wrists; the cable in the flesh, green light)
+n7   HARU      Tonight, the power died.
+               (the green light goes out; the hum dies; BLACK; the radio inside keeps playing; the red bulb pulses on)
+n8   HARU      In the dark, my partner's hand slipped away. Then another one found mine.
+               (red flicker: her glove, alone, open; the viewer sees a hand of braided hair come down out of the dark above and close round it)
+n9   PARTNER   This way.
+               (HOLD on Haru's face, eyes shut, relieved, being led; we never see where; the radio grows close and warm)
+n10  HARU      The lights came back.
+               (her face first, frozen in warm lamplight; then the one full reveal: the little living room, every piece of it human; she is sitting in the beanbag)
+n11  HARU      [whispers] There's a window in here. I can see them looking for me. They can't see me.
+               (through the net curtain: two staff with torches searching the containment room, passing right by. Silence: the radio stops.
+               Last image: the inventory board, slot 8 no longer empty. Black. RULE 002: NEVER LET GO OF THE HAND)
 
 DIRECTOR'S PASS
 | Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
-| n1  | what it is (SCP-002, the file), the rule; there's a living thing behind that hatch | unease, curiosity | the file title, the stamp, the photo coming alive, then the joined hands | file insert, push into the photo, pull back to tall wide, hands low, dark above | paper, stamp thud, then wet breathing and faint radio |
-| n2  | 7 broke it and vanished | dread | the light leaking round the hatch | side medium, static | radio a touch louder |
-| n3  | the room turns people into things; slot 8 is waiting | disgust, the clock starts | the empty slot 8 (end of eye trace) | inserts, push in on slot 8 | radio, a click of the pin |
-| n4  | Ben is her protection | warmth (the calm before) | their hands, her face | medium two-shot, still | room tone only |
-| n5  | the power is out, and the room doesn't need power | jolt (the early scare) | black, then the red pulse | hard cut to black, red flicker | hum dies, radio continues, her breath |
-| n6  | contact is broken: the rule is broken | panic | her empty hand in negative space | ECU, slight handheld shake | heartbeat starts |
-| n7  | the hand is NOT Ben's (she doesn't know) | suspense: "don't take it!" | the hair hand entering from the dark top | ECU, still, hand enters frame edge | soft wet creak, radio closer |
-| n8  | she's being led in | helpless dread | her face only, never the destination | CU hold, slow push in | Ben's voice, slightly wrong; radio warm, close |
-| n9  | she's inside; this is the room | horror (the one full reveal) | her frozen face, then the room | CU hold, cut to the wide interior | silence, then the radio, cosy and loud |
-| n10 | Ben can't see her; nobody is coming | grief, helplessness | Ben through the window, his empty hand | window frames him, push in | his pounding muffled, almost silent |
-| n11 | she's becoming the next hand | the payoff chill | her hair hand reaching for the hatch | ECU, still; cut to black | SILENCE before; radio stops; one soft creak |
+| n1  | what it is; the rule | unease, curiosity | file title, stamp, photo coming alive | file insert, push into photo | paper, stamp thud, then breathing and faint radio |
+| n2  | it has taken people from day one | dread | the three figures, then their absence | two still photos, hard cut | wind, distant church bell, breathing |
+| n3  | it's so bad the army killed a village to hide it | shock | the order, the breathing tarp | insert, then wide night | typewriter, truck engine, breathing under it |
+| n4  | it's a flat inside; 7 victims = 7 things | dread | the light round the seal | side medium, slow push | radio a touch louder |
+| n5  | the things ARE the people; slot 8 waits | disgust, the clock starts | empty slot 8 (end of eye trace) | inserts, push in on slot 8 | radio, a pin click |
+| n6  | how to survive it | false calm, procedure | the untouched chimp, the gloves, the cable | cut on each clause, cable last | steady hum, beeping charge light |
+| n7  | the protection is gone; the room doesn't need power | jolt (early scare) | the light going out, the red pulse | hard cut to black | hum dies, radio continues |
+| n8  | contact is broken; the new hand is NOT her partner's | suspense: "don't take it!" | the hair hand entering from the dark top | ECU, slight shake, hand enters frame edge | heartbeat, a soft wet creak |
+| n9  | she's being led in | helpless dread | her face only | CU hold, slow push in | the partner's voice, slightly wrong; radio close |
+| n10 | she's inside | horror (the one full reveal) | her frozen face, then the room | CU hold, cut to wide interior | silence, then the radio, cosy and loud |
+| n11 | nobody can see her; she's the 8th thing | the payoff chill | the searchers passing, then slot 8 filled | window frame, push; insert on the board; black | radio stops; silence; one soft creak |
 
 CHECKLIST
-- Monster in frame 0 (the breathing hatch); rule stated by 3 s.                       yes
-- The bomb (the rule) known before the power cut.                                       yes, n1
-- One early jolt (n5 blackout), one payoff (n11), dread between; no fake scares.        yes
-- Monster suggested until one full reveal (n9 interior).                                yes
-- Shot sizes tighten with fear: wide n1, medium n2 to n4, ECU and CU from n6.          yes
-- Reaction shot / hold on her face, not what she sees: n8 and n9.                       yes
-- Sound before the scares (hum dies before the red light, radio grows before the reveal); silence before the payoff (n11). yes
-- No line describes the picture (n7 says "his hand", the picture contradicts it).        yes
-- Ending clear without outside lore: she lost contact, the room took her, now she's the hand that lures. Set up by n3 (one new thing) and n7 (the hair hand). yes
-- Under 55 s: about 46 to 50 s estimated.                                               yes
+- Monster in the opening second (the file photo comes alive); rule stated by 3 s.           yes
+- The bomb (the rule) known before the power cut.                                             yes, n1 and n6
+- One early jolt (n7 blackout), one payoff (n11), dread between; no fake scares.              yes
+- Monster suggested until one full reveal (n10 interior).                                     yes
+- Shot sizes tighten with fear: photos and wides n2 to n4, inserts n5 to n6, ECU and CU from n8.  yes
+- Reaction shot / hold on her face, not what she sees: n9 and n10.                            yes
+- Sound before the scares; silence before the payoff.                                         yes
+- No line describes the picture (n8 says "another hand", the picture shows what it is).       yes
+- Ending clear without outside lore: lost contact, the room took her, slot 8 is filled. Set up by n4, n5 and n6.  yes
+- The room is the star: 7 of 11 lines are about the room; Haru has no backstory.              yes
+- Under 55 s: about 127 words, close to the Gate's 126 at 53.5 s; trim n3 if long.           check after voicing
