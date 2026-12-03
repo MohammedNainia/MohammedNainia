@@ -1,25 +1,29 @@
-IF IT GROWS, TOUCH IT (Haru #20, SCP series reel 3), adapted from SCP-003 "Biological Motherboard", SCP Wiki, by Xian, rewritten by thedeadlymoose, CC BY-SA 3.0.
+NEVER LET IT GET COLD (Haru #20, SCP series reel 3), adapted from SCP-003 "Biological Motherboard", SCP Wiki, by Xian, rewritten by thedeadlymoose, CC BY-SA 3.0.
 Credit in the description: "Based on SCP-003 by Xian, rewritten by thedeadlymoose, SCP Wiki (scp-wiki.wikidot.com/scp-003), CC BY-SA 3.0."
-Our own design for the board. Target 45 to 52 s. Series end card: RULE 003: IF IT GROWS, TOUCH IT. DRAFT 4 (scary first-person POV: what she thinks and feels about it, with its class and facts), waiting for the user's approval.
+Our own design for the board. Target 45 to 52 s. Series end card: RULE 003: NEVER LET IT GET COLD. DRAFT 5 (after studying the SCP Explained and TheVolgun videos), waiting for the user's approval.
 Made with the haru-director skill: the board is the star, Haru is only the eyes; detailed art; the fate shown on screen.
 
-Lore used (from the article): SCP-003-1 is a sentient structure like a motherboard, made of chitin, hair and nails, sitting on
-SCP-003-2, a stone tablet carved with runes with a computer inside, powered by Generator 003-IX; it must be kept at no less than
-35°C; below that it grows exponentially, into a brittle-star shape about 15 m across with a 3 m central processor; in a total power
-failure, staff must keep skin contact with it; contact with a living thing slows its growth and makes it "template" itself on that
-creature and try to communicate; incident 003-04: it took nine researchers in its arms, formed a 3 m female humanoid and tried to
-speak; a witness says it ripped three researchers apart and put them back together "unharmed".
+Lore used (from the article, and the SCP Explained / TheVolgun explainers): SCP-003-1 is a sentient circuit board of chitin, hair
+and nails, thousands of years older than any circuit board, sitting on SCP-003-2, a rune-carved stone tablet that was probably
+built to contain it and has been losing power for centuries; it must be kept above 35°C; below that it grows, turning what it
+touches into skin, hair, enamel and nails, up to a 15 m brittle star; in a power failure staff must hold it skin to skin, their
+body heat keeping it warm, and while it touches a living thing it slows down because it spends its power analysing that creature;
+it copies ("templates") the creature and uses the copy to lure others to it; incident 003-04: it caught nine researchers and built
+a 3 m woman out of itself to talk; their lead, Dr Tilda Moose: "She didn't have time to finish analysing us. I don't know what
+would have happened if she had."
 
-ONE IDEA: the only way to stop it is the thing you'd never do: touch it.
-ENDING FEELING: she survived, and she isn't only herself any more; the log calls it 'unharmed' (as the real incident report does).
-VOICE: a scary first-person POV. Haru is a Foundation researcher and we hear what she thinks and feels about the thing
-(she hates that it's alive, she won't think about whose nails those are, the procedure she never wanted to read), carrying its
-object class (Euclid, and what that means), the containment rule, the incident and the procedure. Sound comes into her words
-(the clicking in the dark). Flat again at the very end, over the truth.
-THE BOMB: the heat rule (n2) and the touch rule (n5), both stated before the generator stops.
-WHAT THE VIEWER KNOWS THAT HARU DOESN'T: during n8 the viewer sees the giant woman of chitin rising behind her, with Haru's face.
-MONSTER: suggested (the board twitching, its traces pulsing, arms spreading across the floor) until the one full reveal: the 3 m copy, n9 to n10.
-SOUND SIGNATURE: a fast dry clicking, like thousands of fingernails tapping, and a computer's hum with a heartbeat inside it.
+STUDY NOTES (what the explainers do well, used here): explain WHY a rule exists (body heat; it gets busy studying you), give the
+creepiest concrete facts plainly (skin and nails from metal; it lures with copies), and end on an open question from the file (the
+doctor's line), which this reel answers on screen.
+
+ONE IDEA: it learns you while you hold it; if it finishes, it can be you.
+ENDING FEELING: the doctor wondered what would happen if it finished. Now we know, and someone is about to open the door.
+VOICE: a scary first-person POV: a Foundation researcher's thoughts and fear, with the class, the rule, the incident, the doctor's
+words and the procedure inside them; flowing sentences; sound in her words.
+THE BOMB: the cold rule (n2), the doctor's unfinished sentence (n3), the procedure (n4); then the power dies and stays dead.
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: in n8 a tall shape rises behind her. In n10 the viewer knows the "Haru" at the door is the copy.
+MONSTER: suggested (the board twitching, clicking in the dark, arms spreading) until the one full reveal: the copy of Haru, n10.
+SOUND SIGNATURE: a fast dry clicking, like thousands of fingernails tapping, and a hum with a heartbeat inside it.
 
 DESIGN DETAIL (build the art from this list)
 The board (SCP-003-1): the size of a coffee table, shaped like a motherboard. Its base is pale yellow chitin, shiny like a beetle's
@@ -31,62 +35,61 @@ The tablet (SCP-003-2): dark grey stone, cracked at one corner, carved all round
 working; thick cables run from a slot in its side to the generator. Generator 003-IX: an olive-green industrial box with a
 dial thermometer (needle at 40°C), a red stencilled "003-IX", vents, a fan behind a grille.
 Grown: the board spreads into a brittle star, five long arms of chitin and hair across the floor and up the walls, nail-scaled,
-ending in thin finger-like tips. The copy: a 3 m woman built of chitin plates and hair cables, fingernail scales for skin, long
-black hair made of real hair traces; her face is assembled from nails into Haru's face, too smooth, eyes two chips with a light.
+ending in thin finger-like tips. The shape (glimpsed, n8): a 3 m woman of chitin plates and hair cables, only an outline in the dark. The copy (n10): a perfect Haru,
+same coverall, same badge, same face; only her nails are chips and her eyes catch the light like glass.
 Haru: grey Foundation coverall, LEVEL 3 badge, shoulder radio with coiled cord, orange work gloves (one comes off), hair tied
-back with loose strands. At the end: her right hand, her fingernails replaced by tiny chips, hair-thin traces under the skin
-of her palm and wrist, one green light blinking under the skin.
+back with loose strands. At the end: the real Haru woven into one of the board's arms against the wall, hair traces over her mouth, eyes open and moving.
+The containment door: heavy steel, a small wired-glass window, a red keypad light, '003' stencilled.
 
-ENGLISH (voice/en: Haru Samara X; the copy: Haru's own take, pitched and layered, pink italic caption)
-n1   HARU      SCP-003. Object class: Euclid. We can contain it. We just don't understand it.
-               (frame 0: the SCP file, "SCP-003 / BIOLOGICAL MOTHERBOARD / CLASS: EUCLID", a photo of the board clipped on; a stamp slams:
-               KEEP ABOVE 35°C; push into the photo until it comes alive: the traces twitch, the processor's light pulses)
-n2   HARU      A circuit board, grown from hair, chitin and human fingernails. I try not to think whose.
-               (ECU details: painted nails as chips, a chipped red polish, hair traces)
-n3   HARU      It must stay above thirty-five degrees. Colder, and it grows.
-               (the tablet and its runes glowing; the generator's dial at 40°C)
-n4   HARU      Once, it filled a lab in nine minutes, and built a woman out of itself to talk to the people it caught.
-               (an incident photo: arms of chitin across a lab, up the walls, people held off the floor; then a redacted page and a blurred tall outline; "003-04" in marker)
-n5   HARU      And the procedure is the one thing I never wanted to read: if it grows, touch it.
-               (a second stamp slams: SKIN CONTACT REQUIRED; Haru's gloved hand hovering over the board, then pulled back)
-n6   HARU      At three in the morning, the generator died.
-               (the fan slows and stops; the runes fade; the dial needle falls 40, 37, 35; silence, then a single click from the board)
-n7   HARU      [shaky] In the dark, I heard it. Clicking. Like fingernails, all over the floor.
-               (sound first: clicking spreading across the room in the dark; HOLD on her face, lit only by the processor's light)
-n8   HARU      [whispers] I took my glove off and touched it. Warm. It slowed down... then it started learning me.
-               (her glove drops; her bare hand on the processor; hair traces crawl up her wrist; the arms on the floor stop; behind her, the viewer sees a tall shape rising, she doesn't)
-n9   HARU      [whispers] It wanted to see how I work.
-               (the one full reveal: the 3 m woman of chitin and hair, her own face made of nails; Haru taken apart in its arms, her pieces held apart by hair cables, still alive, eyes open)
-n10  COPY      Haru.
-               (the copy's mouth of nails opens; her name in her own voice, wrong)
-n11  HARU      [flat] In my report, I wrote that I came back unharmed.
-               (white flicker; Haru whole again on the floor, the board small and quiet on its tablet, runes glowing; push in on her right hand:
-               fingernails now tiny chips, hair traces under the skin of her palm, a green light blinking under her wrist. Black.
-               RULE 003: IF IT GROWS, TOUCH IT)
+ENGLISH (voice/en: Haru Samara X; the copy: Haru's own voice, a hair too clean, pink italic caption)
+n1   HARU      SCP-003. Object class: Euclid. A circuit board grown from hair, chitin and human fingernails. And it's alive.
+               (frame 0: the SCP file, "SCP-003 / BIOLOGICAL MOTHERBOARD / CLASS: EUCLID", the board's photo clipped on; a stamp slams:
+               KEEP ABOVE 35°C; push into the photo until it comes alive: traces twitch, the processor's light pulses; ECU: a painted nail as a chip)
+n2   HARU      Colder than thirty-five degrees, and it grows.
+               (the tablet's runes glowing; the generator dial at 40°C; one hair trace twitches toward the camera)
+n3   HARU      Once, it caught nine researchers and built a woman out of them to talk. Their doctor said: she didn't have time to finish analysing us.
+               (incident photo: arms of chitin up a lab wall, people held off the floor; a typed interview page, the last sentence underlined in red)
+n4   HARU      So when it grows, the procedure is: hold it. Your body heat keeps it warm. And it gets busy studying you.
+               (a second stamp: SKIN CONTACT REQUIRED; diagram on the page: two hands on the board)
+n5   HARU      At three in the morning, the generator died.
+               (the fan stops; the runes fade; the needle falls 40, 37, 35; silence; one click)
+n6   HARU      [shaky] In the dark, I heard it. Clicking. Like fingernails, all over the floor.
+               (BLACK, only sound; then her face, lit by the processor's light; HOLD on her face)
+n7   HARU      [whispers] I took my glove off and held it. It was warm.
+               (her glove drops; her bare hand on the processor; hair traces crawl up her wrist; the arms on the floor slow)
+n8   HARU      [whispers] And this time, nobody turned the power back on.
+               (pull back: behind her, the tall shape rising out of the board, she doesn't see it; the clock on the wall: 3:40, 4:10, 4:50)
+n9   HARU      [whispers] It finished.
+               (the one full reveal: a perfect Haru stands up from the board, her coverall, her badge; the real Haru woven into an arm on the wall behind)
+n10  COPY      Help! Please, open the door!
+               (the copy at the steel door, hammering the small window, her face, her voice; a guard's torch beam outside)
+n11  HARU      [whispers] Don't open the door.
+               (ECU: the real Haru's eyes above the hair over her mouth; the keypad light turns green; the lock clicks. Black.
+               RULE 003: NEVER LET IT GET COLD)
 
 DIRECTOR'S PASS
 | Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
-| n1  | what it is | disgust, curiosity | file, stamp, the photo coming alive | file insert, push into photo | paper, stamp thud, then clicking and the hum |
-| n2  | the heat rule (bomb 1) | unease | the dial at 40, the nail chips | inserts, slow push | generator hum, fan, clicking |
-| n3  | what it did last time | dread | the arms up the walls, the held silhouettes | still photo, slow zoom | camera shutter, low drone |
-| n4  | it copies people | creeping dread | the blurred tall outline | redacted page, push on the photo | paper, a distorted breath |
-| n5  | the touch rule (bomb 2), the opposite of instinct | "you'd never" | the stamp, her hand pulling back | stamp slam, medium | stamp thud |
-| n6  | the heat is going | the clock starts: the jolt | the needle falling | ECU on the dial, hard cuts per number | fan winds down, hum dies, silence, one click |
-| n7  | it's growing in the dark; she chooses | fear | her face only | CU hold, slight shake | clicking spreading all round, her breath |
-| n8  | it works, but the thing is copying her | suspense: "behind you!" | her hand, then the shape behind her | CU on the hand, pull back to medium | clicking slows; a low choir of tapping |
-| n9  | it took her apart (the one full reveal) | horror | the copy, her held-apart pieces | wide up from the floor, tilt to the face | wet hair-cable creaks, silence under it |
-| n10 | it has learned her | chill | the nail mouth | CU on the copy's face | her own voice, wrong |
-| n11 | the report says unharmed; the picture says otherwise | the payoff: the lie in the log | her hand: chips, traces, the light | white flicker; medium, then slow push to ECU on the hand; black | silence; a soft fingernail click; one beep |
+| n1  | what it is, its class | disgust, curiosity | file, stamp, the photo coming alive, the painted nail | file insert, push into photo, ECU | paper, stamp thud, then clicking and the hum |
+| n2  | the cold rule (bomb 1) | unease | the 40° dial, a trace twitching | inserts | generator hum, fan, one click |
+| n3  | what happened; the doctor's unfinished worry (bomb 2) | dread | the held people, the underlined sentence | still photo, push to the underline | camera shutter, low drone |
+| n4  | why you hold it: heat, and it gets distracted by you | "you'd never" | the stamp, the diagram of hands | stamp slam | stamp thud |
+| n5  | the heat is going | the jolt | the needle falling | ECU, hard cuts per number | fan winds down, hum dies, silence, one click |
+| n6  | it's growing in the dark | fear | nothing, then her face | black, then CU hold | clicking spreading all round, her breath |
+| n7  | she's doing the procedure | dread | her bare hand on it | ECU on the hand | clicking slows; a soft warm hum |
+| n8  | the power never came back; it has hours | suspense: "behind you" | the shape behind her, the clock | pull back to medium; clock inserts | clicking stops; silence; a deep hum |
+| n9  | it finished learning her | horror (the one full reveal) | the second Haru standing; the real one in the wall | wide, slow | wet creak, then her own footsteps |
+| n10 | the "Haru" at the door is the copy | the payoff of the lure | the copy's face at the window | medium at the door | hammering, her voice, the guard outside |
+| n11 | the real Haru can only whisper; the door is opening | the chill | her eyes; the keypad going green | ECU, then insert on the keypad; black | silence; one beep; the lock clicks |
 
 CHECKLIST
-- Monster in the opening second (the file photo comes alive); danger stated by 3 s.                     yes
-- Both rules known before the generator stops.                                                          yes, n2 and n5
-- One early jolt (n6 needle and silence), one payoff (n11 the hand), dread between; no fake scares.     yes
-- Monster suggested until one full reveal (n9 the copy).                                                yes
-- Shot sizes tighten with fear: file and photos wide, inserts, CU from n7, ECU at the end.              yes
-- Reaction shot / hold on her face, not what she sees: n7.                                              yes
-- Sound before the scares (clicking spreads in the dark before we see the arms); silence before the payoff.  yes
-- No line describes the picture (n8 and n11 explain, the picture shows what "learning" and "almost right" mean).  yes
-- Ending clear without outside lore: she obeyed the rule, it took her apart, put her back, and we SEE her hand is partly it.  yes
-- The board is the star: 7 of 11 lines are about it and its lore; Haru has no backstory.               yes
-- Under 55 s: about 105 words, leaves room for the reassembly and the hand.                             check after voicing
+- Monster in the opening second (the file photo comes alive); danger stated by 3 s.                       yes
+- The rules (cold, hold it) and the doctor's unfinished worry known before the generator dies.            yes, n2 to n4
+- One early jolt (n5 needle and silence), one payoff (n10 to n11), dread between; no fake scares.         yes
+- Monster suggested until one full reveal (n9 the copy).                                                  yes
+- Shot sizes tighten with fear: file and photos, inserts, CU from n6, ECU at the end.                     yes
+- Hold on her face, not what she hears: n6.                                                               yes
+- Sound before the scares (clicking in the black before the picture); silence before the payoff.         yes
+- No line describes the picture (n9 "It finished" answers the doctor; the picture shows what that means). yes
+- Ending clear without outside lore: it learned her, it made a perfect copy, the copy is luring the guard, and the door opens.  yes
+- The board is the star; Haru has no backstory.                                                           yes
+- Under 55 s: about 125 words; speed up n1 to n4 if long.                                                 check after voicing
