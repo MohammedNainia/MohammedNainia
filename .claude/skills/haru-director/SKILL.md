@@ -183,3 +183,7 @@ Then check:
 - **Show the fate, don't imply it.** The ending must let the viewer SEE what happened to the victim, on screen, slowly
   enough to watch (a transformation in held steps, over several seconds), ending on an image that proves it (e.g. her
   badge sewn into the new armchair). A cut-away, a hint or a line of narration is not enough. (User, 2026-12-03.)
+- **In SCP reels Haru works for the Foundation, and she talks like a report.** Her lines are log entries and procedure
+  ("Log one", "Containment:", "Incident 003-04:", "Emergency procedure:") that still tell the story of what the monster
+  can do. Clinical at first, cracking when it happens to her; a flat report line at the end can contradict the picture
+  for the payoff (e.g. "returned unharmed" over her changed hand). (User, 2026-12-03.)
