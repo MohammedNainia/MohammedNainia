@@ -105,6 +105,13 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   the copy of Haru lures a guard to open the door. RULE 003: NEVER LET IT GET COLD. motherboard/ (art/sets.py, art/anim.py,
   post.py, thumb.py, voice/build.py); title "NEVER LET IT GET COLD (Haru #20) #shorts #scp #horror", 11 tags;
   https://www.youtube.com/watch?v=u87axFEi1Cw): posted 2026-12-03. vidIQ is out of credits; uploads and drafts still work.
+- Never Let Your Light Go Out (Haru #21, 9:16, 50.4 s, paper cut-out; after SCP-004 "The 12 Rusty Keys and the Door" by
+  deusprogrammer, SCP Wiki, CC BY-SA 3.0, credited in the description). Studied the SCP Explained animation first. Key 7 is safe;
+  the door slams, her torch dies, a huge breath beside her (one green-skin flicker), she can't read the tags and picks key 12:
+  the end shows her strapped in the same chair as the key-12 man from n3. RULE 004: NEVER LET YOUR LIGHT GO OUT. Artlist
+  stock SFX can't be downloaded on this plan: breaths and screams were performed by Artlist voices (keys/sfx), doors/locks from
+  the free packs. keys/ (art/sets.py, art/anim.py, post.py, thumb.py, voice/build.py); title "NEVER LET YOUR LIGHT GO OUT
+  (Haru #21) #shorts #scp #horror", 11 tags; https://www.youtube.com/watch?v=f3mWcvdbZ2c): posted 2026-12-03.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
