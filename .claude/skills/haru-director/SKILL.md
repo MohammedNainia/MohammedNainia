@@ -167,3 +167,7 @@ Then check:
 ## User corrections
 
 (Add the user's own rules and corrections here; they override everything above.)
+
+- **SCP reels open on the SCP file** (number, name, class), with the monster's photo on it, so the viewer knows at once
+  which SCP this is. Push into the photo until it comes alive: the file is frame 0, the monster follows within about 1 s.
+  (User, 2026-12-03, on SCP-002.)

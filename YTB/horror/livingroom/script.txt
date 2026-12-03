@@ -15,7 +15,7 @@ SOUND SIGNATURE: slow wet breathing plus a faint old radio song playing inside t
 
 ENGLISH (voice/en: Haru Samara X; the room using Ben's voice: one male take, slightly wrong, pink italic caption)
 n1   HARU      One rule down here. Never let go of your partner's hand. Not for a second.
-               (frame 0: ECU of an iron hatch set in breathing flesh, it swells once; pull back: two gloved hands clasped low in frame, the lump towering into darkness above)
+               (frame 0: the SCP file, "SCP-002 / THE LIVING ROOM / CLASS: EUCLID", a photo of the iron hatch clipped to it; a stamp slams: STAFF MUST KEEP PHYSICAL CONTACT; push into the photo until it comes alive: the hatch set in breathing flesh swells once; pull back: two gloved hands clasped low in frame, the lump towering into darkness above)
 n2   HARU      Seven people broke that rule. We never found them.
                (the hatch from the side, a thin line of warm lamplight leaking round its rim; radio song faintly)
 n3   HARU      But every time, the room got one new thing.
@@ -39,7 +39,7 @@ n11  HARU      [whispers] I'm so cold. I just want to hold his hand.
 
 DIRECTOR'S PASS
 | Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
-| n1  | the rule; there's a living thing behind that hatch | unease, curiosity | the hatch swelling, then the joined hands | ECU, slow pull back to tall wide, hands low, dark above | wet breathing, faint radio |
+| n1  | what it is (SCP-002, the file), the rule; there's a living thing behind that hatch | unease, curiosity | the file title, the stamp, the photo coming alive, then the joined hands | file insert, push into the photo, pull back to tall wide, hands low, dark above | paper, stamp thud, then wet breathing and faint radio |
 | n2  | 7 broke it and vanished | dread | the light leaking round the hatch | side medium, static | radio a touch louder |
 | n3  | the room turns people into things; slot 8 is waiting | disgust, the clock starts | the empty slot 8 (end of eye trace) | inserts, push in on slot 8 | radio, a click of the pin |
 | n4  | Ben is her protection | warmth (the calm before) | their hands, her face | medium two-shot, still | room tone only |
