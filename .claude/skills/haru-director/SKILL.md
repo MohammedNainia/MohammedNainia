@@ -180,3 +180,6 @@ Then check:
   details, small specific features (rivets, veins, wet folds, stains, scratches, signs of its history); Haru gets a
   detailed, consistent look (clothes, gloves, badge, hair, expressions). List these details in the script before
   building the art. (User, 2026-12-03.)
+- **Show the fate, don't imply it.** The ending must let the viewer SEE what happened to the victim, on screen, slowly
+  enough to watch (a transformation in held steps, over several seconds), ending on an image that proves it (e.g. her
+  badge sewn into the new armchair). A cut-away, a hint or a line of narration is not enough. (User, 2026-12-03.)

@@ -55,10 +55,16 @@ n8   HARU      In the dark, my partner's hand slipped away. Then another one fou
 n9   PARTNER   This way.
                (HOLD on Haru's face, eyes shut, relieved, being led; we never see where; the radio grows close and warm)
 n10  HARU      The lights came back.
-               (her face first, frozen in warm lamplight; then the one full reveal: the little living room, every piece of it human; she is sitting in the beanbag)
+               (her face first, frozen in warm lamplight; then the one full reveal: the little living room, every piece of it human; she is sitting in an empty armchair, the only plain thing in the room)
 n11  HARU      [whispers] There's a window in here. I can see them looking for me. They can't see me.
-               (through the net curtain: two staff with torches searching the containment room, passing right by. Silence: the radio stops.
-               Last image: the inventory board, slot 8 no longer empty. Black. RULE 002: NEVER LET GO OF THE HAND)
+               (through the net curtain: two staff with torches searching the containment room, passing right by.
+               Then the transformation, slow, in held steps, over the line and a silent tail of about 4 s:
+               her orange gloves sink into the armrests and the fabric closes over them; her coverall softens and stretches into upholstery;
+               her loose hair strands spread down the chair back into braided hair fringe; her legs fold into the chair's legs;
+               last, her face sinks into the headrest until only its shape remains, pressed into the cushion like a face under a sheet.
+               The radio stops. Silence.
+               Final image: a new armchair stands in the room. Her LEVEL 3 badge is sewn into the cushion. A camera flash:
+               the inventory board, slot 8 now holds a photo of the armchair. Black. RULE 002: NEVER LET GO OF THE HAND)
 
 DIRECTOR'S PASS
 | Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
@@ -71,8 +77,8 @@ DIRECTOR'S PASS
 | n7  | the protection is gone; the room doesn't need power | jolt (early scare) | the light going out, the red pulse | hard cut to black | hum dies, radio continues |
 | n8  | contact is broken; the new hand is NOT her partner's | suspense: "don't take it!" | the hair hand entering from the dark top | ECU, slight shake, hand enters frame edge | heartbeat, a soft wet creak |
 | n9  | she's being led in | helpless dread | her face only | CU hold, slow push in | the partner's voice, slightly wrong; radio close |
-| n10 | she's inside | horror (the one full reveal) | her frozen face, then the room | CU hold, cut to wide interior | silence, then the radio, cosy and loud |
-| n11 | nobody can see her; she's the 8th thing | the payoff chill | the searchers passing, then slot 8 filled | window frame, push; insert on the board; black | radio stops; silence; one soft creak |
+| n10 | she's inside, in the one plain chair | horror (the one full reveal) | her frozen face, then the room | CU hold, cut to wide interior | silence, then the radio, cosy and loud |
+| n11 | nobody can see her; she is becoming the 8th thing | the payoff: watching it happen | searchers passing, then her hands, hair, face sinking into the chair | window frame; then locked-off medium on the chair, slow push in to the face in the headrest; badge insert; flash on slot 8; black | radio stops; fabric stretching, soft creaks of stuffing; silence; camera flash click |
 
 CHECKLIST
 - Monster in the opening second (the file photo comes alive); rule stated by 3 s.           yes
@@ -83,6 +89,6 @@ CHECKLIST
 - Reaction shot / hold on her face, not what she sees: n9 and n10.                            yes
 - Sound before the scares; silence before the payoff.                                         yes
 - No line describes the picture (n8 says "another hand", the picture shows what it is).       yes
-- Ending clear without outside lore: lost contact, the room took her, slot 8 is filled. Set up by n4, n5 and n6.  yes
+- Ending clear without outside lore: lost contact, the room took her, and we WATCH her turn into the armchair, badge sewn in, slot 8 filled. Set up by n4, n5 and n6.  yes
 - The room is the star: 7 of 11 lines are about the room; Haru has no backstory.              yes
 - Under 55 s: about 127 words, close to the Gate's 126 at 53.5 s; trim n3 if long.           check after voicing
