@@ -146,6 +146,16 @@ def pin(lay, p, s=1.0):
     lay.oval(p[0], p[1], 7 * s, 7 * s, BRASS); lay.dot(p[0] - 2 * s, p[1] - 2 * s, 2.2 * s, (240, 220, 150)); lay.dot(p[0] + 1.5 * s, p[1] + 1.5 * s, 1.6 * s, (120, 90, 40))
 
 
+class _NeckAfterBack:
+    """passes haru_head's drawing to a layer, slipping her neck in right after the first shape (the hair behind her)"""
+    def __init__(s, lay, neck): s.l, s.neck, s.done = lay, neck, False
+    def fill(s, pts, rgb, smooth=True, n=10):
+        s.l.fill(pts, rgb, smooth)
+        if not s.done: s.done = True; s.l.fill(s.neck, SKIN, smooth=False)
+    def oval(s, *a): s.l.oval(*a)
+    def stroke(s, *a, **kw): s.l.stroke(*a, **kw)
+
+
 # ================================================================ Haru, jointed
 class Haru:
     """front view. pose: dict of joint angles in degrees from straight down (positive = toward screen right):
@@ -187,7 +197,12 @@ class Haru:
             for q in range(3): sh.stroke([add(J['an_' + sd], (-18 * k, (16 + q * 14) * k)), add(J['an_' + sd], (18 * k, (12 + q * 14) * k))], 1.6 * k, (90, 86, 80), taper=False)   # laces
             sh.stroke([add(J['an_' + sd], (-24 * k, 86 * k)), add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 96 * k))], 3 * k, (16, 14, 14), taper=False)   # sole
             out.append(sh)
-        hk = 0.98 * k; hd = L(); haru_head(hd, s.x, s.y - 410 * hk, hk, body=False); haru_face(hd, s.x, s.y - 410 * hk, p['face'], hk)
+        hk = 0.98 * k; hd = L(); top = s.y - 404 * hk
+        neck = [(s.x - 21 * k, top + 290 * hk), (s.x + 21 * k, top + 290 * hk), (s.x + 19 * k, s.y + 40 * k), (s.x - 19 * k, s.y + 40 * k)]
+        haru_head(_NeckAfterBack(hd, neck), s.x, top, hk, body=False)                         # the neck sits between her back hair and her face
+        hd.shade([(s.x - 22 * k, top + 332 * hk), (s.x + 22 * k, top + 332 * hk), (s.x + 22 * k, top + 364 * hk), (s.x - 22 * k, top + 364 * hk)], k=(0.72, 0.68, 0.68), blur=8 * k)   # shadow under the chin
+        hd.stroke([(s.x - 12 * k, s.y - 6 * k), (s.x, s.y + 8 * k), (s.x + 12 * k, s.y - 6 * k)], 1.4 * k, SKIN_D)   # the dip at the collarbone
+        haru_face(hd, s.x, top, p['face'], hk)
         out.append(hd)
         t = L()                                                                              # torso: the coverall
         X, Y = s.x, s.y
