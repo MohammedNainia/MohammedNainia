@@ -1,0 +1,93 @@
+NEVER LET YOUR LIGHT GO OUT (Haru #21, SCP series reel 4), adapted from SCP-004 "The 12 Rusty Keys and the Door", SCP Wiki, by deusprogrammer, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-004 by deusprogrammer, SCP Wiki (scp-wiki.wikidot.com/scp-004), CC BY-SA 3.0."
+Our own design. Target 45 to 52 s. Series end card: RULE 004: NEVER LET YOUR LIGHT GO OUT. DRAFT 1, waiting for the user's approval.
+Made with the haru-director skill (file opening, the monster is the star, Haru is the eyes, scary first-person POV with the class and
+facts, detailed art, the fate shown on screen) and the jointed Haru puppet (rig/puppet.py).
+
+Lore used (from the article and the SCP Explained animation): an old wooden barn door, the entrance to an abandoned factory, found in
+July 1949 by teenagers with a lockbox of twelve rusty keys; one teen opened it and vanished, his hand found 8 km away, other parts
+32 km away; twelve D-class each tried a key: ten were torn apart; key 12 brought its subject back unharmed but catatonic, trying to
+gouge out his eyes (later he spoke of a "massive green creature"); only key 7 is safe: a room impossibly bigger than the building,
+where light barely reaches anything; fifty years later, bodies reappeared outside the door, still fresh; time goes wrong inside
+(people stay weeks and think it was days), so Site-62's staff live on site and their families are told they died; in the 2003
+blackout, 53 minutes of dark, staff felt surrounded by things that shouldn't exist: light seems to keep them away.
+
+STUDY NOTES (SCP Explained, 12:45, the top video): it opens cold on the 1949 teenagers and the lockbox, asks "would these keys open
+the door?", then pays off with one concrete horror (the hand found 8 km away). Its scariest facts: bodies coming back fresh fifty
+years later, time going wrong, the families told the staff are dead, and the blackout ("surrounded by things that shouldn't exist").
+Used here: the hand, the fresh bodies, time going wrong, the blackout, and the families/memorial as the payoff.
+
+ONE IDEA: only one key is safe, and even that one costs you time.
+ENDING FEELING: she survived the room, and lost everything outside it: the world went on without her.
+VOICE: scary first-person POV: a Site-62 researcher's fear, with the class and the facts inside it; sound in her words.
+THE BOMB: n4 "No light reaches the walls" and n5 "time goes wrong in there", both before she goes in.
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: in n7 the torch's last flicker shows a vast green skin right beside her face; she only hears it.
+MONSTER: the door and what's behind it: suggested (the keys, the black room, the breathing) until the one glimpse: the green giant, n7.
+SOUND SIGNATURE: the rusty key turning in the lock, a deep hollow room tone, and a slow, huge breath in the dark.
+
+DESIGN DETAIL (build the art from this list)
+The door (SCP-004-1): a tall old barn door of grey weathered planks, two black iron straps with hand-forged rivets, rust stains
+running down from them, flaking dark red paint in patches, a heavy iron lock plate with a keyhole worn bright at the edges, a crack
+of black where the boards meet; set in a brick factory wall with broken windows above and a faded stencil "SITE 62 - KEEP OUT".
+The keys (SCP-004-2 to 13): twelve long rusted skeleton keys on an iron ring, each with a paper tag on string, numbered in pencil;
+tag 7 has a green dot, tag 12 a red cross; inside an iron lockbox with a broken hasp.
+The hand: a pale human hand in tall grass beside a fence post, a road sign far behind: "8 km".
+Key 12's subject: an orange D-class jumpsuit, restrained in a chair, both hands pressed over his eyes, straps across the chest.
+The room: pure black; the floor only where the torch touches it; a torch beam that thins into nothing; the door behind her a tall
+lit rectangle getting smaller.
+The glimpse: in the torch's last flicker, a surface of vast green skin, pores like craters, one wet fold, right next to her cheek.
+Outside, after: the same factory in ruins: roof gone, trees growing through, the fence collapsed, the stencil faded to almost nothing,
+the door hanging off one hinge; a memorial wall of black stone: "SITE 62 PERSONNEL. LOST IN THE LINE OF DUTY", names and years;
+near the bottom, newly cut: "HARU . 2026"; a newer name below hers dated 2071.
+Haru: the jointed puppet: grey coverall, LEVEL 3 badge, shoulder radio, orange gloves, a heavy torch in her right hand, the key ring
+on her belt.
+
+ENGLISH (voice/en: Haru Samara X)
+n1   HARU      SCP-004. Object class: Euclid. An old barn door, and twelve rusty keys.
+               (frame 0: the SCP file, "SCP-004 / THE 12 RUSTY KEYS AND THE DOOR / CLASS: EUCLID", a photo of the door clipped on; a stamp:
+               KEY 7 ONLY; push into the photo until it comes alive: the door shudders, dust falls; the lockbox opens on the keys)
+n2   HARU      Ten keys tear you apart. Pieces of you turn up miles away. Some, fifty years later. Still fresh.
+               (the hand in the grass, the "8 km" sign far behind; then a body bag on the gravel by the door, a tag: 1949, found 1999)
+n3   HARU      Key twelve brings you back screaming, clawing at your own eyes.
+               (the D-class in the chair, hands over his eyes, straining at the straps; tag 12 with its red cross)
+n4   HARU      Only key seven is safe. Behind it, a room bigger than the building. No light reaches the walls.
+               (key 7 turning in the lock; the door opening on pure black; a torch beam that thins into nothing)
+n5   HARU      And time goes wrong in there.
+               (a wall clock outside the door spinning; the date on a desk calendar flipping)
+n6   HARU      [whispers] Tonight, I went in with key seven. Then my torch died.
+               (Haru in the black, her torch beam, the lit doorway behind her getting smaller; the beam flickers and dies: BLACK)
+n7   HARU      [shaky] I wasn't alone. Something huge was breathing, right next to me.
+               (black; the breath first; one last flicker of the torch: green skin, pores like craters, inches from her cheek; black)
+n8   HARU      [whispers] I ran for the door.
+               (the lit rectangle far away; she runs toward it in held steps; it grows)
+n9   HARU      [shaky] Outside, the factory was a ruin. Trees through the roof.
+               (the one full reveal of what it did: the factory in ruins, trees through the roof, the door hanging off one hinge; Haru standing
+               in the doorway, unchanged, her torch dead in her hand)
+n10  HARU      [whispers] And on the memorial wall... my own name.
+               (the memorial wall, push in down the names to "HARU . 2026", a newer name below dated 2071; her gloved hand touches the letters.
+               Black. RULE 004: NEVER LET YOUR LIGHT GO OUT)
+
+DIRECTOR'S PASS
+| Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
+| n1  | what it is, its class | curiosity | file, stamp, the door alive, the keys | file insert, push into photo, ECU on keys | paper, stamp, a lock clunk, keys jingling |
+| n2  | what the keys do; time is broken | shock | the hand, the "8 km" sign, the fresh body bag | still wide, insert on the tag | wind in grass, a crow, a zip |
+| n3  | the other way to lose | dread | his hands over his eyes | medium, slight shake | a scream under the voice, straps creaking |
+| n4  | the safe key, the room, no light (bomb 1) | awe, unease | the key turning, the black doorway | ECU on the lock, push into the black | the key grinding, a hollow boom of space |
+| n5  | time breaks inside (bomb 2) | the clock starts | the spinning clock | insert, fast | ticking racing |
+| n6  | she's inside; the light dies | the jolt | the beam shrinking, then black | wide, dolly back; hard cut to black | her steps echoing, the torch fizzing, silence |
+| n7  | something is there (the one glimpse) | terror | the green skin in the flicker | black, then a 2-frame flash, black | a huge slow breath, very close |
+| n8  | she's getting out | hope (false) | the lit door growing | wide, held steps | her running, her breath |
+| n9  | time passed outside (the payoff begins) | wrongness | the ruins, the trees, her unchanged | wide reveal, slow push | birds, wind, no machines |
+| n10 | she was declared dead years ago | the chill | her name on the wall | slow push to ECU on the name; black | silence; one bird; a single low note |
+
+CHECKLIST
+- Monster in the opening second (the file photo comes alive); danger stated by 3 s.                         yes
+- The bombs (no light; time goes wrong) known before she goes in.                                          yes, n4 and n5
+- One early jolt (n6 the torch dies), one payoff (n10 her name), dread between; no fake scares.            yes
+- Monster suggested until one glimpse (n7 the green skin).                                                  yes
+- Shot sizes tighten with fear, then open for the reveal outside.                                           yes
+- Sound before the scare (the breath before the flicker); silence before the payoff.                       yes
+- No line describes the picture (n9 is her first impression; the picture adds the door off its hinge and her unchanged; n10's name and dates add 2071).  yes
+- Ending clear without outside lore: time went wrong (n5), she lost decades, and we SEE her name on the memorial wall.  yes
+- The door and the keys are the star; Haru has no backstory.                                               yes
+- Under 55 s: about 110 words.                                                                              check after voicing
