@@ -161,8 +161,8 @@ class Haru:
         k, p = s.k, s.p; X, Y = s.x, s.y
         def go(o, ang, L): return add(o, rot((0, L * k), -math.radians(ang)))
         J = dict(neck=(X, Y))
-        J['sh_r'] = (X - 140 * k, Y + 66 * k); J['sh_l'] = (X + 140 * k, Y + 66 * k)
-        J['hip_r'] = (X - 76 * k, Y + 540 * k); J['hip_l'] = (X + 76 * k, Y + 540 * k)
+        J['sh_r'] = (X - 112 * k, Y + 74 * k); J['sh_l'] = (X + 112 * k, Y + 74 * k)          # narrower, sloped shoulders
+        J['hip_r'] = (X - 72 * k, Y + 540 * k); J['hip_l'] = (X + 72 * k, Y + 540 * k)
         J['el_r'] = go(J['sh_r'], p['sh_r'], 300); J['wr_r'] = go(J['el_r'], p['sh_r'] + p['el_r'], 270)
         J['el_l'] = go(J['sh_l'], p['sh_l'], 300); J['wr_l'] = go(J['el_l'], p['sh_l'] + p['el_l'], 270)
         J['kn_r'] = go(J['hip_r'], p['hip_r'], 370); J['an_r'] = go(J['kn_r'], p['hip_r'] + p['kn_r'], 340)
@@ -175,26 +175,30 @@ class Haru:
         def L():
             seed[0] += 1; return Layer(seed[0])
         for sd in ('l', 'r'):                                                                # legs
-            th = L(); ux, uy, nx, ny, _ = limb(th, J['hip_' + sd], J['kn_' + sd], 60 * k, 40 * k, COVER, bulge=8 * k, at=0.3)
+            th = L(); ux, uy, nx, ny, _ = limb(th, J['hip_' + sd], J['kn_' + sd], 56 * k, 30 * k, COVER, bulge=6 * k, at=0.2)
             th.stroke([J['hip_' + sd], J['kn_' + sd]], 1.6 * k, COVER_D)                          # seam
             th.stroke([add(J['kn_' + sd], (-30 * k, -40 * k)), add(J['kn_' + sd], (10 * k, -20 * k))], 2 * k, COVER_D)   # knee crease
             th.shade([add(J['hip_' + sd], (nx * 52 * k, 0)), add(J['kn_' + sd], (nx * 36 * k, 0)), J['kn_' + sd], J['hip_' + sd]], k=(0.82, 0.82, 0.86), blur=18 * k)
             pin(th, J['kn_' + sd], k); out.append(th)
-            sh = L(); limb(sh, J['kn_' + sd], J['an_' + sd], 40 * k, 30 * k, COVER, bulge=6 * k, at=0.28)
-            ux, uy, nx, ny, _ = limb(sh, J['an_' + sd], add(J['an_' + sd], (0, 70 * k)), 30 * k, 30 * k, BOOT)   # the boot
-            sh.fill([add(J['an_' + sd], (-30 * k, 40 * k)), add(J['an_' + sd], ((70 if sd == 'l' else -70) * k, 70 * k)),
-                     add(J['an_' + sd], ((70 if sd == 'l' else -70) * k, 100 * k)), add(J['an_' + sd], (-30 * k, 100 * k))], BOOT)
+            sh = L(); limb(sh, J['kn_' + sd], J['an_' + sd], 30 * k, 19 * k, COVER, bulge=6 * k, at=0.3)
+            ux, uy, nx, ny, _ = limb(sh, J['an_' + sd], add(J['an_' + sd], (0, 64 * k)), 24 * k, 24 * k, BOOT)   # the boot
+            sh.fill([add(J['an_' + sd], (-24 * k, 36 * k)), add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 70 * k)),
+                     add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 90 * k)), add(J['an_' + sd], (-24 * k, 90 * k))], BOOT)
             for q in range(3): sh.stroke([add(J['an_' + sd], (-18 * k, (16 + q * 14) * k)), add(J['an_' + sd], (18 * k, (12 + q * 14) * k))], 1.6 * k, (90, 86, 80), taper=False)   # laces
-            sh.stroke([add(J['an_' + sd], (-30 * k, 96 * k)), add(J['an_' + sd], ((70 if sd == 'l' else -70) * k, 96 * k))], 3 * k, (16, 14, 14), taper=False)   # sole
+            sh.stroke([add(J['an_' + sd], (-24 * k, 86 * k)), add(J['an_' + sd], ((58 if sd == 'l' else -58) * k, 96 * k))], 3 * k, (16, 14, 14), taper=False)   # sole
             out.append(sh)
         hk = 0.98 * k; hd = L(); haru_head(hd, s.x, s.y - 410 * hk, hk, body=False); haru_face(hd, s.x, s.y - 410 * hk, p['face'], hk)
         out.append(hd)
         t = L()                                                                              # torso: the coverall
         X, Y = s.x, s.y
         P = lambda dx, dy: (X + dx * k, Y + dy * k)
-        t.fill([P(-160, 70), P(-118, 22), P(-40, 6), P(40, 6), P(118, 22), P(160, 70), P(146, 230), P(112, 390), P(132, 520), P(126, 590), P(-126, 590), P(-132, 520), P(-112, 390), P(-146, 230)], COVER)
+        t.fill([P(-132, 84), P(-100, 34), P(-34, 10), P(34, 10), P(100, 34), P(132, 84), P(128, 200), P(118, 270), P(88, 360), P(116, 450), P(134, 530), P(128, 596), P(-128, 596), P(-134, 530), P(-116, 450), P(-88, 360), P(-118, 270), P(-128, 200)], COVER)
+        for sx in (-1, 1):                                                                  # a soft bust: shading under it, a fold line
+            t.shade([P(sx * 20, 250), P(sx * 118, 250), P(sx * 110, 290), P(sx * 26, 292)], k=(0.82, 0.82, 0.88), blur=14 * k)
+            t.stroke([P(sx * 24, 262), P(sx * 62, 274), P(sx * 104, 262)], 1.8 * k, COVER_D)
+            t.light(oval=(*P(sx * 64, 210), 40 * k, 34 * k), k=(1.08, 1.07, 1.06), blur=20 * k)
         t.fill([P(-60, 6), P(-14, 10), P(0, 110), P(-40, 140), P(-96, 50)], COVER_D); t.fill([P(60, 6), P(14, 10), P(0, 110), P(40, 140), P(96, 50)], COVER_D)   # collar
-        t.fill([P(-24, 0), P(24, 0), P(16, 70), P(-16, 70)], SKIN, smooth=False)
+        t.fill([P(-17, 0), P(17, 0), P(13, 70), P(-13, 70)], SKIN, smooth=False)
         t.stroke([P(0, 110), P(2, 600)], 4 * k, (60, 62, 70), taper=False)                         # the zip and its teeth
         for q in range(26): t.stroke([P(-5, 120 + q * 18), P(7, 120 + q * 18)], 1.6 * k, (150, 150, 156), taper=False)
         t.fill([P(-120, 170), P(-30, 170), P(-30, 280), P(-120, 280)], (96, 100, 108), smooth=False)   # chest pocket
@@ -203,11 +207,12 @@ class Haru:
         t.fill([P(-108, 120), P(-44, 120), P(-44, 136), P(-108, 136)], (176, 30, 34), smooth=False)
         t.fill([P(-102, 144), P(-78, 144), P(-78, 174), P(-102, 174)], (90, 96, 110), smooth=False); t.oval(*P(-90, 154), 6 * k, 7 * k, (200, 170, 150))
         for q in range(3): t.stroke([P(-72, 150 + q * 10), P(-50, 150 + q * 10)], 1.4 * k, (60, 60, 64), taper=False)
-        t.fill([P(-150, 470), P(150, 470), P(146, 510), P(-146, 510)], COVER_D, smooth=False)       # the belt
-        t.fill([P(-20, 466), P(20, 466), P(20, 514), P(-20, 514)], (150, 150, 156), smooth=False)
+        t.fill([P(-96, 344), P(96, 344), P(98, 378), P(-98, 378)], COVER_D, smooth=False)            # the belt, cinched at the waist
+        t.fill([P(-16, 340), P(16, 340), P(16, 382), P(-16, 382)], (150, 150, 156), smooth=False)
         for q in range(4):                                                                   # folds at the waist and chest
-            t.stroke([P(-130 + q * 8, 300 + q * 30), P(-70 + q * 6, 360 + q * 30)], 1.8 * k, COVER_D)
-            t.stroke([P(130 - q * 8, 300 + q * 30), P(70 - q * 6, 360 + q * 30)], 1.8 * k, COVER_D)
+            t.stroke([P(-104 + q * 6, 296 + q * 10), P(-64 + q * 8, 340)], 1.6 * k, COVER_D)          # gathered into the belt
+            t.stroke([P(104 - q * 6, 296 + q * 10), P(64 - q * 8, 340)], 1.6 * k, COVER_D)
+            t.stroke([P(-80 + q * 10, 382), P(-110 + q * 6, 440 + q * 12)], 1.6 * k, COVER_D)
         t.fill([P(84, 40), P(130, 30), P(140, 140), P(96, 150)], (36, 36, 40), smooth=False)        # the radio at her shoulder
         t.fill([P(92, 52), P(126, 46), P(130, 74), P(96, 80)], (70, 90, 70), smooth=False)
         t.stroke([P(120, 32), P(126, -40)], 4 * k, (28, 28, 30), taper=False)
@@ -217,16 +222,16 @@ class Haru:
         for sd in ('r', 'l'): pin(t, J['hip_' + sd], k)
         out.append(t)
         for sd, side in (('r', 1), ('l', -1)):                                               # arms, front
-            ua = L(); limb(ua, J['sh_' + sd], J['el_' + sd], 42 * k, 33 * k, COVER, bulge=6 * k, at=0.25)
+            ua = L(); limb(ua, J['sh_' + sd], J['el_' + sd], 33 * k, 25 * k, COVER, bulge=3 * k, at=0.25)
             ua.stroke([add(J['sh_' + sd], (0, 20 * k)), J['el_' + sd]], 1.4 * k, COVER_D)
             ua.stroke([add(J['el_' + sd], (-24 * k, -20 * k)), add(J['el_' + sd], (18 * k, -8 * k))], 1.8 * k, COVER_D)
             pin(ua, J['sh_' + sd], k); out.append(ua)
-            fa = L(); limb(fa, J['el_' + sd], J['wr_' + sd], 33 * k, 25 * k, COVER, bulge=4 * k, at=0.3)
+            fa = L(); limb(fa, J['el_' + sd], J['wr_' + sd], 25 * k, 17 * k, COVER, bulge=3 * k, at=0.3)
             fa.stroke([add(J['wr_' + sd], (-22 * k, -16 * k)), add(J['wr_' + sd], (22 * k, -16 * k))], 3 * k, COVER_D, taper=False)   # the cuff
             pin(fa, J['el_' + sd], k); out.append(fa)
             h = L(); ang = p['sh_' + sd] + p['el_' + sd]
             gl = p['glove_' + sd]
-            hand(h, J['wr_' + sd], -ang, p['hand_' + sd], 1.7 * k, GLOVE if gl else SKIN, side=side, glove=gl, chips=p['chips'] and sd == 'r')
+            hand(h, J['wr_' + sd], -ang, p['hand_' + sd], 1.42 * k, GLOVE if gl else SKIN, side=side, glove=gl, chips=p['chips'] and sd == 'r')
             pin(h, J['wr_' + sd], k); out.append(h)
         return out
 
