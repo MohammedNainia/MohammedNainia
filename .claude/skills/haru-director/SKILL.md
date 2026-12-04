@@ -188,3 +188,9 @@ Then check:
   facts: the object class (Safe/Euclid/Keter and what it means), the containment rule, an incident, the procedure. Flowing
   sentences, not log headings; sound in her words ("Clicking. Like fingernails"). A flat line at the very end can
   contradict the picture for the payoff. (User, 2026-12-03.)
+- **Thumbnails never show Haru.** The thumbnail sells the SCP, not her. Build it around the monster's single most
+  striking detail, drawn big and close (the keys with the red-cross tag, the nail-chip processor, a wet green eye), one
+  focal point on a dark, high-contrast background, the SCP number large and readable at phone size, and at most 2 to 3
+  words of bold text that tease the danger or the rule ("WRONG KEY", "DON'T LET IT COOL"). It should make someone who
+  has never heard of this SCP stop scrolling. Make it a separate composition, not a frame from the reel.
+  (User, 2026-12-04.)
