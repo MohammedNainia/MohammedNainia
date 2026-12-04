@@ -456,6 +456,37 @@ def thumb():
     return cv, pcs
 
 
+# ================================================================ thumbnail 2: the glowing spring; a dead leaf in it, half brought back to life; fire creeping in
+TH_C = (540, 1080)
+
+
+@piece_set
+def thumb2():
+    cv = background((4, 10, 8), (0, 0, 0), 131)
+    pcs = {}
+    b = Layer(132); b.fill([(-20, -20), (1100, -20), (1100, 1960), (-20, 1960)], (6, 14, 10), smooth=False)
+    spring_art(b, *TH_C, 1.55, R(133))
+    pcs['ground'] = (b, dict(cut=False))
+    leaves = {}
+    for nm, rgb, vein in (('dead', (78, 44, 20), (36, 20, 8)), ('green', (60, 200, 60), (20, 110, 20))):
+        L = Layer(134); leaf_art(L, TH_C[0], TH_C[1] + 20, 4.2, rgb, vein); leaves[nm] = sprite(L, rim_rgb=(200, 200, 160))
+    (dim, doff), (gim, goff) = leaves['dead'], leaves['green']
+    a = np.asarray(gim).copy(); xx = np.arange(a.shape[1])[None, :] + goff[0]
+    edge = TH_C[0] * SS + 14 * SS * np.sin(np.arange(a.shape[0])[:, None] / 18.0)              # a ragged line where life is coming back
+    a[..., 3] = np.where(xx < edge, 0, a[..., 3]).astype(np.uint8)
+    pcs['leaf_dead'] = ('img', dim, doff); pcs['leaf_green'] = ('img', Image.fromarray(a), goff)
+    f = Layer(135)                                                                              # flames licking in from the bottom corners
+    for x0, sd in ((0, 1), (1080, -1)):
+        for q in range(7):
+            x = x0 + sd * (q * 60); h = 520 - q * 60
+            f.stroke([(x, 1960), (x + sd * 50, 1960 - h * 0.5), (x + sd * 10, 1960 - h * 1.2)], 90 - q * 8, (200, 40 + q * 8, 10))
+            f.stroke([(x, 1960), (x + sd * 40, 1960 - h * 0.6)], 50 - q * 4, (255, 120 + q * 10, 20))
+            f.stroke([(x, 1960), (x + sd * 30, 1960 - h * 0.35)], 22, (255, 230, 140))
+    pcs['fire'] = (f, dict(cut=False, wash=0, pool=0))
+    for i, (x, y, r) in enumerate(((620, 820, 18), (500, 700, 12), (590, 560, 9))): pcs['bub%d' % i] = ('img', bubble_img(r), (int((x - r) * SS), int((y - r) * SS)))
+    return cv, pcs
+
+
 if __name__ == '__main__':
     for k in (sys.argv[1:] or list(SETS)):
         print(k); cv, pcs = SETS[k](); save(k, cv, pcs)
