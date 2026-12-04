@@ -112,6 +112,16 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   stock SFX can't be downloaded on this plan: breaths and screams were performed by Artlist voices (keys/sfx), doors/locks from
   the free packs. keys/ (art/sets.py, art/anim.py, post.py, thumb.py, voice/build.py); title "NEVER LET YOUR LIGHT GO OUT
   (Haru #21) #shorts #scp #horror", 11 tags; https://www.youtube.com/watch?v=f3mWcvdbZ2c): posted 2026-12-03.
+- Never Think of a Lock (Haru #22, 9:16, 54.8 s, paper cut-out; after SCP-005 "Skeleton Key", author unknown, SCP Wiki,
+  CC BY-SA 3.0, credited in the description; the article's photo is copyrighted, so the key is our own design). Hook J from a
+  hook audit: "SCP-005 can't be locked away. Object class: Safe. It opens any lock, and it decides where it goes." The key reads
+  the holder; in the test she thinks of the door behind her, every door to the outside clicks green, her fist won't open, it
+  walks her over the SITE-19 BOUNDARY line: three laser dots, black, one far shot, the key turning in the grass.
+  RULE 005: NEVER THINK OF A LOCK. First thumbnail without Haru (rule in .claude/skills/haru-director): the key sunk in a green
+  keypad, "IT CHOOSES"; SCP-004's thumbnail was redone the same way and swapped by the user. New shared sound library
+  YTB/horror/sfxkit: 29 CC0 sounds from SFX Kit by Wyzowl (github.com/wyzowl/sfx-kit), with sync points in sounds.json.
+  skeleton/ (art/sets.py, art/anim.py, post.py, thumb.py, voice/build.py); title "NEVER THINK OF A LOCK (Haru #22) #shorts
+  #scp #horror", 11 tags; https://www.youtube.com/watch?v=4QQuSjATjls): posted 2026-12-04.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
