@@ -338,6 +338,65 @@ def inside():
     return cv, pcs
 
 
+@piece_set
+def thumb():
+    """thumbnail (no Haru): the door open a crack, a huge green eye in the black, green fingers curled round the door's edge,
+    and key 12 hanging in the lock with its red-cross tag"""
+    cv = background((10, 10, 12), (2, 2, 3), 111)
+    pcs = {}
+    j = Layer(112)                                                                             # the door frame on the left
+    j.fill([(-20, -20), (96, -20), (96, 1960), (-20, 1960)], mix(PLANK_D, (10, 10, 10), 0.4), smooth=False)
+    for y in range(0, 1920, 90): j.stroke([(20, y), (24, y + 60)], 1.4, (40, 38, 34), taper=False)
+    j.stroke([(96, -20), (96, 1960)], 5, (20, 18, 16), smooth=False, taper=False)
+    pcs['jamb'] = (j, dict(cut=False, wash=0.04, pool=0))
+    e = Layer(113); r = R(114); cx, cy = 280, 900                                              # the eye in the gap
+    e.oval(cx, cy, 250, 230, (54, 74, 44))
+    for k in range(160):
+        a, dd = r.uniform(0, 6.283), r.uniform(150, 250)
+        e.oval(cx + math.cos(a) * dd, cy + math.sin(a) * dd * 0.9, r.uniform(3, 9), r.uniform(2, 7), (30, 44, 24))
+    for k in range(7): yy = cy - 150 - k * 14; e.stroke([(cx - 200 + k * 8, yy + 40), (cx, yy), (cx + 220 - k * 8, yy + 50)], 2.2, (34, 48, 28))   # brow folds
+    for k in range(5): yy = cy + 130 + k * 16; e.stroke([(cx - 190, yy - 30), (cx, yy), (cx + 210, yy - 40)], 2.0, (34, 48, 28))
+    alm = [(cx - 190, cy + 10), (cx - 90, cy - 105), (cx + 40, cy - 120), (cx + 200, cy - 20), (cx + 100, cy + 90), (cx - 60, cy + 95)]
+    e.fill(alm, (196, 186, 104))                                                               # yellowed white
+    for k in range(9):                                                                         # veins
+        a = r.uniform(0, 6.283); x0, y0 = cx + math.cos(a) * 180, cy + math.sin(a) * 90
+        e.stroke([(x0, y0), (x0 + (cx - x0) * 0.35 + r.uniform(-14, 14), y0 + (cy - y0) * 0.35), (x0 + (cx - x0) * 0.55, y0 + (cy - y0) * 0.55)], 2.0, (150, 40, 30))
+    e.oval(cx + 6, cy - 10, 96, 96, (70, 96, 20)); e.oval(cx + 6, cy - 10, 84, 84, (170, 196, 40))   # the iris
+    for k in range(28):
+        a = k / 28 * 6.283; e.stroke([(cx + 6 + math.cos(a) * 30, cy - 10 + math.sin(a) * 30), (cx + 6 + math.cos(a) * 82, cy - 10 + math.sin(a) * 82)], 2.2, (110, 140, 20))
+    e.fill([(cx + 6, cy - 96), (cx + 30, cy - 10), (cx + 6, cy + 76), (cx - 18, cy - 10)], (6, 6, 4))   # the slit
+    e.stroke(alm[:4], 14, (26, 34, 20), taper=False); e.stroke(alm[3:] + [alm[0]], 9, (26, 34, 20), taper=False)   # lids
+    e.shade([(cx - 190, cy - 120), (cx + 200, cy - 120), (cx + 200, cy - 50), (cx - 190, cy - 30)], k=(0.55, 0.55, 0.5), blur=24)
+    e.dot(cx - 34, cy - 52, 16, (250, 252, 236)); e.dot(cx + 44, cy + 26, 6, (240, 244, 226))  # wet highlights
+    e.light([(cx - 150, cy + 60), (cx + 160, cy + 50), (cx + 100, cy + 96), (cx - 60, cy + 100)], k=(1.4, 1.4, 1.2), blur=10)
+    pcs['eye'] = (e, dict(rim_rgb=(80, 100, 60), shadow_k=0.2))
+    d = Layer(115); T = TL(d, 1.2, 440, 1000, 280, 1000); door_art(T, top=200, h=1600)          # the door, its edge at x=440
+    T.shade([(280, 200), (420, 200), (420, 1800), (280, 1800)], k=(0.5, 0.52, 0.56), blur=40)  # its edge falls into shadow
+    pcs['door'] = (d, dict(rim_rgb=(150, 140, 120)))
+    f = Layer(116)                                                                             # its fingers round the edge
+    for fy, ln in ((520, 150), (600, 175), (684, 160), (760, 120)):
+        x1 = 440 + ln; f.capsule((380, fy), (x1, fy + 6), 30, 26, (64, 88, 50))
+        for q in range(3): f.stroke([(440 + q * 40, fy - 22), (446 + q * 40, fy + 26)], 2.4, (36, 52, 28))   # knuckle creases
+        f.fill([(x1 + 8, fy - 14), (x1 + 52, fy + 14), (x1 + 6, fy + 26)], (40, 34, 24))      # a thick dark claw
+        f.stroke([(x1 + 10, fy - 12), (x1 + 46, fy + 12)], 2.0, (110, 100, 70), taper=False)
+        f.shade([(380, fy + 6), (x1, fy + 10), (x1, fy + 30), (380, fy + 30)], k=(0.6, 0.62, 0.6), blur=10)
+        for q in range(8): f.dot(r.uniform(400, x1 - 10), fy + r.uniform(-18, 18), r.uniform(1.5, 3.5), (36, 52, 28))
+    f.shade([(300, 460), (430, 460), (430, 820), (300, 820)], k=(0.15, 0.17, 0.15), blur=30)                  # the knuckles sink back into the black
+    pcs['fingers'] = (f, dict(rim_rgb=(90, 110, 70)))
+    kx, ky = 440 + (710 - 280) * 1.2, 1000 - 12                                                # key 12 in the keyhole, its tag hanging
+    k = Layer(117); col = (120, 74, 40)
+    k.stroke([(kx, ky), (kx, ky + 150)], 20, col, taper=False)
+    k.oval(kx, ky + 200, 52, 48, col); k.oval(kx, ky + 200, 24, 20, (8, 6, 6))
+    for q in range(10): k.dot(kx + r.uniform(-40, 40), ky + r.uniform(20, 230), r.uniform(2, 5), (160, 86, 36))
+    k.stroke([(kx - 20, ky + 240), (kx - 70, ky + 330), (kx - 80, ky + 380)], 2.4, (210, 200, 176))
+    tg = [(kx - 200, ky + 370), (kx + 20, ky + 384), (kx + 10, ky + 540), (kx - 210, ky + 526)]
+    k.fill(tg, (232, 222, 194), smooth=False); k.dot(kx - 82, ky + 386, 8, (120, 110, 90))
+    k.stroke([(kx - 120, ky + 410), (kx - 16, ky + 516)], 14, (200, 16, 16), taper=False); k.stroke([(kx - 20, ky + 406), (kx - 116, ky + 520)], 14, (200, 16, 16), taper=False)
+    k.light(tg, k=(1.1, 1.08, 1.04), blur=8)
+    pcs['key'] = (k, dict(rim_rgb=(160, 130, 100)), lambda im, off: text_on(im, off, kx - 162, ky + 440, '12', FONT_H, 60, (40, 40, 40), rot=-4))
+    return cv, pcs
+
+
 if __name__ == '__main__':
     for k in (sys.argv[1:] or list(SETS)):
         print(k); cv, pcs = SETS[k](); save(k, cv, pcs)
