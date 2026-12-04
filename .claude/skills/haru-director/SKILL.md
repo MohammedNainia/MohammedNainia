@@ -194,3 +194,7 @@ Then check:
   words of bold text that tease the danger or the rule ("WRONG KEY", "DON'T LET IT COOL"). It should make someone who
   has never heard of this SCP stop scrolling. Make it a separate composition, not a frame from the reel.
   (User, 2026-12-04.)
+- **The heads of the Foundation (O5 Council) are shadows.** Whenever a line talks about the top of the Foundation, cut to
+  them: a row of flat black silhouettes with no faces, only glowing white slit eyes and white grins, in a grey boardroom,
+  greedy and pleased with themselves, holding up the anomaly they keep for themselves. Our own drawing in this style, not a
+  copy of any video's frame. (User, 2026-12-04, from an SCP Explained frame.)

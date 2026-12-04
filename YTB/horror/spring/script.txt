@@ -1,0 +1,107 @@
+ONE BUBBLE (Haru #23, SCP series reel 6), adapted from SCP-006 "Fountain of Youth", SCP Wiki, by an unknown author, rewritten by
+Epic Phail Spy and Proxtown, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-006 (unknown author, rewritten by Epic Phail Spy and Proxtown), SCP Wiki
+(scp-wiki.wikidot.com/scp-006), CC BY-SA 3.0."
+The article's photo (by CityToast, from a Wikimedia stream photo, CC BY-SA 4.0) is not reused: our spring is our own drawing.
+Target 45 to 52 s. Series end card: RULE 006: NEVER LET IT TOUCH YOU. DRAFT 5 (full rewrite: water = poison lie, burn = the Foundation only), waiting for the user's approval.
+Made with the haru-director skill (file opening, the monster is the star, Haru is the eyes, scary first-person POV with the class
+and facts, detailed art, the fate shown on screen, no Haru on the thumbnail) and the jointed Haru puppet (rig/puppet.py).
+
+Lore used (from the article): Safe; a very small spring 60 km west of Astrakhan; known since the 19th century, secured in 1991;
+hidden under a fake chemical factory; the water heals: it repairs DNA and damaged tissue and makes the immune system frighteningly
+strong. The containment is there to HIDE the effect from the staff who handle it: they wear sealed Class VI suits, tested by
+sinking them in a pool (any bubble means a leak); they get a false briefing (the true one is O5 only); on contact a code they
+believe means "high toxicity" is called; anyone who touches the water is confined, studied, then incinerated. Samples leave in a
+Quad-Sealant Container under armed guard.
+
+STUDY NOTES: SCP Explained "SCP-006 Fountain of Youth" (1.3M views) tells it as a mission: a team is briefed that the water is the
+most toxic thing on Earth, tests suits underwater, fills a sealed container; one bubble rises from a young operative's leg; he is
+dragged to a room with an ash-caked grate floor and, as the incinerator fires, feels the healthiest he has in years; the sample goes
+to an old O5 who drinks it and grows young. What we take: the single bubble is the scariest image (tiny, silent, final), the ash
+under the grate, and the irony of feeling healthy at the moment you die. What we leave: the O5 reveal (outside lore) and the
+"he's actually alive" fan twist (not in the article).
+
+ONE IDEA: it isn't poison. It heals you. That's why they burn you.
+ENDING FEELING: she learns the truth at the exact moment it kills her; the class "Safe" was true all along, for the water.
+VOICE: scary first-person POV: a containment diver who believes she handles poison, with the class and the facts inside it.
+THE BOMB: n3 (touch it and they burn you) and n4 (one bubble means a leak), both before the dive.
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: n1 says the class is Safe and asks why they burn people; the viewer suspects the briefing
+is a lie long before she does. In n7 the viewer sees the burner nozzles in the walls before she looks down.
+MONSTER: the spring: shown alive in n1 (a dead leaf touches the water and turns green again), then only as water: the pool, the
+container, the bubble, the glow on her healed hand; one last full look at the end: the spring alone, calm, one bubble rising.
+SOUND SIGNATURE: a single soft bubble "plip" rising through water, then a deep pilot-light click and the whump of gas.
+
+DESIGN DETAIL (build the art from this list)
+The spring (SCP-006): a small pool in a ring of wet black rock, water impossibly clear with a faint blue-green glow from below;
+fresh emerald grass and moss crowding it, too green, with tiny white flowers; a thin trickle spilling from a crack in the rock;
+the light ripples on the rock above.
+The cover: a grey Soviet-era chemical plant at dusk, rusted chimney, a sign in Cyrillic, chain-link and floodlights.
+The suit: a bulky white Class VI suit, round visor, yellow hazard tape on the arms, a hose to the back, black rubber gloves, a
+site badge "006 / CONTAINMENT"; the test pool: tiled, green-lit, a diver hanging motionless underwater.
+The container: a steel cylinder with four clamped seals and a red tag "QUAD-SEALANT / O5 x3".
+The burn room: a small steel cell, a heavy door with a porthole, a floor that is a black grate with grey ash and a few white flecks
+in it, four nozzles in the corners, a red bulb over the door; later a blue pilot flame in each nozzle.
+Haru: the jointed puppet in the suit (visor up in the burn room, hood back), then her bare hand: an old burn scar across the back
+of the hand that fades while we watch.
+
+ENGLISH (voice/en: Haru Samara X)
+n1   HARU      SCP-006 is a spring of water. Object class: Safe. And if it touches you, the Foundation burns you alive.
+               (frame 0: the SCP file, "SCP-006 / CLASS: SAFE", a photo of the spring clipped on; on-screen text ONE DROP?; push into
+               the photo until it comes alive: water ripples, a dead brown leaf drifts in and turns green, the grass leans toward the
+               pool; on "burns you alive" a hard cut: a red stamp CONTACT = INCINERATION)
+n2   HARU      It's hidden under a fake chemical plant in Russia.
+               (the plant at dusk, a slow push; floodlights come on)
+n3   HARU      They told us the water was poison. One drop, and you're dead.
+               (a clipboard: "BRIEFING 006-B: EXTREME TOXICITY"; under it, half hidden, a tab: "006-A: O5 ONLY")
+n4   HARU      So we only went in sealed suits. One bubble meant a leak.
+               (the test pool: Haru in her suit, hanging underwater, perfectly still; the camera searches her suit; nothing rises)
+n5   HARU      On one dive, I was filling a sample for the heads of the Foundation.
+               (the spring at last, in its ring of rock; Haru waist-deep, lowering the steel container tagged "O5"; guards' torches
+               above)
+n6   HARU      [whispers] Then one bubble rose from my glove.
+               (ECU: her glove under the water; silence; one tiny bubble slides out of a seam and climbs; HOLD on her visor)
+n7   HARU      [shaky] They locked me in a steel room to die. The floor was a grate, full of ash.
+               (the burn room; the viewer sees the corner nozzles first; she looks down: ash, white flecks in it)
+n8   HARU      [shaky] I waited for the poison. It never came. My old scar faded. I could breathe again.
+               (ECU: her bare hand; the scar shrinks and vanishes; a slow push on her face, wet eyes, colour coming into her cheeks)
+n9   HARU      [whispers] It was never poison. It heals. The heads of the Foundation drink it, so they never die.
+               (cut away, on "the heads of the Foundation": the O5 Council as in the user's reference: a row of flat black
+               silhouettes, no faces, only glowing white slit eyes and white grins, in a grey boardroom in front of a blue screen;
+               the middle one raises the sealed steel container like a trophy, the others lean in; on the table a purple folder
+               "006-A / FOR US ONLY". Our own drawing, not a copy of the reference frame; on "so they never die" one of them
+               drinks, and its stooped outline straightens)
+n10  HARU      [broken] And anyone who finds out gets terminated.
+               (the fate, slow: back in the room; a guard at the porthole, his hand on a switch; a click; blue pilot flames bloom in
+               the four nozzles; their light climbs her face; she closes her eyes, almost smiling; the room fills orange. Black.
+               Then: the spring alone in the dark, calm, one bubble rising. RULE 006: NEVER LET IT TOUCH YOU)
+
+LOGIC (one word, one meaning): the WATER is only ever called "poison" (the lie) and it heals; BURN only ever means the
+Foundation's incinerator. Touching the water = knowing the secret = being burned. The spring chooses nothing.
+
+DIRECTOR'S PASS
+| Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
+| n1  | what it is, its class, and a contradiction (safe, yet touching it means fire) | "why?" | file, the leaf coming back to life, the stamp | file insert, push into photo, hard cut | paper, water, a bubble, stamp thud |
+| n2  | it's hidden; someone wants it secret | unease | the fake plant | wide, slow push | wind, a far hum, floodlight clunk |
+| n3  | the lie they were told (poison); a hidden O5 page | suspicion | clipboard, the O5 tab | insert | paper, a pen tap |
+| n4  | one bubble means a leak (the bomb) | held breath | her still body underwater | medium, searching move | muffled water, her breath in the suit |
+| n5  | she's in it; the water is for the heads | dread | the spring, the O5 container | wide, then medium | water lapping, seals clamping, radios |
+| n6  | her suit leaked (the jolt) | fear | the single bubble, her visor | ECU, hold on her face | silence, then one "plip" |
+| n7  | they will burn her; others burned before | horror | the nozzles, the ash | medium, tilt down | door slam, bolt, hum of gas pipes |
+| n8  | the water is healing her | confusion, then chill | the scar vanishing | ECU, slow push | her breath, deep and easy |
+| n9  | the truth: it heals; the heads keep it to cheat death | the payoff chill | the grinning shadow council, the raised container | corridor, insert | footsteps, a heavy door, a seal hiss |
+| n10 | why they burn people: the secret; she dies healthy | sick awe | the switch, the flames on her face, the spring | slow push, black, still | pilot clicks, whump, silence, one bubble |
+
+CHECKLIST
+- Monster in the opening second (the photo comes alive: the leaf turns green); danger stated by 3 s.      yes
+- The bombs (contact = incineration; one bubble = leak) known before the dive.                         yes, n3 and n4
+- One early jolt (n6 the bubble), one payoff (n9/n10, the viewer works it out), dread between; no fake scares.                  yes
+- Monster suggested (water, the bubble, her healing hand) until one full look (the spring at the end).  yes
+- Shot sizes tighten with fear (file, wide, medium, ECU), then a slow push for the fate.                yes
+- Hold on her face, not what she hears: n6 and n10.                                                    yes
+- Sound before the scare (the "plip" before we see the bubble); silence before the flames.             yes
+- No line describes the picture (n10 states the rule of the place; the flames show it happening to her).         yes
+- Ending clear without outside lore: n1 and n3 said contact means fire; we SEE the flames start.       yes
+- The spring is the star; Haru has no backstory (the scar is only a detail on her hand).                yes
+- Thumbnail without Haru: a black rubber glove underwater, one bright bubble rising from a split seam, the spring's glow
+  behind; text ONE BUBBLE, red SCP-006.
+- Under 55 s: about 130 words; speed up n1 to n5.                                                                          check after voicing

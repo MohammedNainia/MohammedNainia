@@ -1,0 +1,78 @@
+[
+ {
+  "name": "n1",
+  "start": 0.6,
+  "end": 8.16,
+  "offset": 0.6,
+  "audio": "n1"
+ },
+ {
+  "name": "n2",
+  "start": 8.46,
+  "end": 10.95,
+  "offset": 8.46,
+  "audio": "n2"
+ },
+ {
+  "name": "n3",
+  "start": 11.25,
+  "end": 14.91,
+  "offset": 11.25,
+  "audio": "n3"
+ },
+ {
+  "name": "n4",
+  "start": 15.21,
+  "end": 18.41,
+  "offset": 15.21,
+  "audio": "n4"
+ },
+ {
+  "name": "n5",
+  "start": 18.81,
+  "end": 21.73,
+  "offset": 18.81,
+  "audio": "n5"
+ },
+ {
+  "name": "n6",
+  "start": 22.23,
+  "end": 24.89,
+  "offset": 22.23,
+  "audio": "n6"
+ },
+ {
+  "name": "n7",
+  "start": 25.59,
+  "end": 30.24,
+  "offset": 25.59,
+  "audio": "n7"
+ },
+ {
+  "name": "n8",
+  "start": 30.74,
+  "end": 37.15,
+  "offset": 30.74,
+  "audio": "n8"
+ },
+ {
+  "name": "n9",
+  "start": 37.65,
+  "end": 44.0,
+  "offset": 37.65,
+  "audio": "n9"
+ },
+ {
+  "name": "n10",
+  "start": 45.0,
+  "end": 48.09,
+  "offset": 45.0,
+  "audio": "n10"
+ },
+ {
+  "name": "END",
+  "start": 54.3,
+  "end": 54.3,
+  "offset": 54.3
+ }
+]
