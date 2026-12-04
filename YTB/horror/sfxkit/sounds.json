@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "reverse-whoosh-long-strong",
+  "name": "Reverse whoosh, long and strong",
+  "category": "reverse-whooshes",
+  "file": "sounds/reverse-whooshes/reverse-whoosh-long-strong.wav",
+  "variant": {
+   "length": "long",
+   "intensity": "strong"
+  },
+  "description": "A long strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+  "use_for": [
+   "Something collapsing or shrinking into a point",
+   "The build into a hard cut, a hit or a reveal",
+   "An element pulled back into a button or icon",
+   "A slow pull before a big moment"
+  ],
+  "avoid_for": [
+   "Moments that should land softly (it stops dead)",
+   "Calm, understated films"
+  ],
+  "tags": [
+   "reverse",
+   "whoosh",
+   "suck",
+   "build",
+   "collapse",
+   "air",
+   "long",
+   "strong",
+   "natural"
+  ],
+  "duration": 1.358,
+  "channels": 2,
+  "sync": {
+   "at": 1.165,
+   "meets": "arrival",
+   "how": "Place it so its end (the sync point) lands on the moment of collapse, the cut or the hit: start = that moment \u2212 sync.at."
+  },
+  "timing": {
+   "audible_start": 0.14,
+   "onset": 0.601,
+   "peak": 1.165,
+   "body_end": 1.209,
+   "audible_end": 1.332
+  },
+  "span_seconds": 1.025,
+  "fits_seconds": [
+   0.89,
+   1.21
+  ],
+  "level": {
+   "lufs": -20,
+   "true_peak_dbtp": -12.8,
+   "tier": "strong"
+  },
+  "under_voiceover_db": -5,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.15
+   ],
+   "notes": "For other lengths, pick the nearest one and trim its quiet start rather than changing the rate."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A pull into a hit: the reverse whoosh, its end on the impact's sync point."
+   },
+   {
+    "category": "booms-and-bass",
+    "how": "A big moment: the reverse whoosh into a boom starting on its sync point."
+   },
+   {
+    "category": "pops",
+    "how": "Something sucked into a point and gone: the reverse whoosh with a small pop out at its end, at \u22126 dB."
+   }
+  ],
+  "character": "bright, full pull to a stop",
+  "sha256": "72b515a9753c1d13e7d4ebb2f8d841c2bc4c2f5b16152f8d6e469351b5d7b332"
+ },
+ {
+  "id": "riser-4s-soft",
+  "name": "Riser, 4 s, soft",
+  "category": "risers-and-fallers",
+  "file": "sounds/risers-and-fallers/riser-4s-soft.wav",
+  "variant": {
+   "direction": "rise",
+   "length": "4s",
+   "intensity": "soft"
+  },
+  "description": "A 4-second soft, airy rise that builds to its peak at the end.",
+  "use_for": [
+   "Building up to a reveal: a logo, a product, a big number",
+   "Leading into a new section",
+   "A long build under a title sequence"
+  ],
+  "avoid_for": [
+   "Reveals that land before the rise ends: the peak is at its end",
+   "Big, energetic moments (use strong)"
+  ],
+  "tags": [
+   "riser",
+   "build",
+   "swell",
+   "4s",
+   "soft",
+   "air",
+   "natural"
+  ],
+  "duration": 4.184,
+  "channels": 2,
+  "sync": {
+   "at": 3.945,
+   "meets": "arrival",
+   "how": "Place it so its end (the sync point) lands on the reveal: start = reveal \u2212 sync.at."
+  },
+  "timing": {
+   "audible_start": 0.312,
+   "onset": 1.874,
+   "peak": 3.945,
+   "body_end": 4.077,
+   "audible_end": 4.158
+  },
+  "span_seconds": 3.633,
+  "fits_seconds": [
+   3.3,
+   4.04
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -18.3,
+   "tier": "soft"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.1
+   ],
+   "notes": "For other lengths, change the rate a little (its pitch moves with it), or take the next longer one and trim its quiet start (risers) or its quiet end (fallers)."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A reveal with weight: the rise into an impact on the reveal frame."
+   },
+   {
+    "category": "shimmers",
+    "how": "A bright reveal: the rise into a shimmer starting at its sync point."
+   },
+   {
+    "category": "booms-and-bass",
+    "how": "A big reveal: the rise into a boom on the reveal frame."
+   }
+  ],
+  "character": "soft, airy rise",
+  "sha256": "05222fe093f2c9dcaf6c58dd456d2c6d48949a2c204e69a480fc24aa1886193f"
+ },
+ {
+  "id": "impact-deep-hard",
+  "name": "Impact, deep, on a hard surface",
+  "category": "impacts",
+  "file": "sounds/impacts/impact-deep-hard.wav",
+  "variant": {
+   "weight": "deep",
+   "surface": "hard"
+  },
+  "description": "A deep, hard hit: a crisp crack over a heavy, rumbling low end.",
+  "use_for": [
+   "Big, weighty landings with real bass",
+   "A title or object slamming down",
+   "Moments that need to be felt",
+   "Crisp, confident landings"
+  ],
+  "avoid_for": [
+   "On top of speech: the bass masks it",
+   "Small elements",
+   "Calm, softly spoken films"
+  ],
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "crisp",
+   "deep",
+   "bass",
+   "sub",
+   "cinematic",
+   "natural"
+  ],
+  "duration": 1.205,
+  "channels": 1,
+  "sync": {
+   "at": 0.01,
+   "meets": "instant",
+   "how": "Put the sync point (the moment of contact) exactly where the thing lands: usually the last frame of its move, or the first frame it's at rest."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.01,
+   "body_end": 0.299,
+   "audible_end": 0.846
+  },
+  "level": {
+   "lufs": -19,
+   "true_peak_dbtp": -3.3,
+   "tier": "deep"
+  },
+  "under_voiceover_db": -7,
+  "adapt": {
+   "rate": [
+    0.92,
+    1.1
+   ],
+   "notes": "Small rate changes only: faster sounds lighter and slower heavier, so for a different weight use the next weight instead."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A move into a landing: the whoosh on the move (its sync point at the move's fastest point), the impact on the frame it lands. Use a whoosh one step softer than the impact."
+   },
+   {
+    "category": "pops",
+    "how": "Something landing and appearing: the impact for the weight, a small pop on top at about \u22126 dB."
+   }
+  ],
+  "character": "deep, solid",
+  "sha256": "dea74b82239476a68de92aea35c5609cbb23eaf40434fff315c294daf99036af"
+ },
+ {
+  "id": "cinematic-metal-massive",
+  "name": "Cinematic metal hit, massive",
+  "category": "cinematic-hits",
+  "file": "sounds/cinematic-hits/cinematic-metal-massive.wav",
+  "variant": {
+   "kind": "metal",
+   "intensity": "massive"
+  },
+  "description": "A massive metal hit: a great steel beam struck, its clang ringing into a vast hall.",
+  "use_for": [
+   "Industrial, engineering and tech reveals",
+   "A heavy, hard statement",
+   "Strength, machines and steel",
+   "The biggest moments: a climax or a final reveal"
+  ],
+  "avoid_for": [
+   "On top of speech: the bass masks it",
+   "Calm, understated or friendly films",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "metal",
+   "massive",
+   "natural"
+  ],
+  "duration": 3.22,
+  "channels": 2,
+  "sync": {
+   "at": 0.015,
+   "meets": "instant",
+   "how": "Sync point on the frame of the hit: the title landing, the cut, the reveal. Let the hall ring out."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.015,
+   "body_end": 1.794,
+   "audible_end": 2.591
+  },
+  "level": {
+   "lufs": -17.5,
+   "true_peak_dbtp": -9.8,
+   "tier": "massive"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.15
+   ],
+   "notes": "Slower sounds bigger and deeper; faster tighter. To shorten one, fade its tail over 500 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "reverse-whooshes",
+    "how": "A pull into the hit: the reverse whoosh's stop on the hit's sync point."
+   },
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up hit: a strong riser whose end meets the hit."
+   }
+  ],
+  "character": "massive, steel clang",
+  "sha256": "4d07eb41ec98037dbfd4d05407bef7642c5cfdee6e44feeef55433809de437c1"
+ },
+ {
+  "id": "cinematic-slam-big",
+  "name": "Cinematic slam, big",
+  "category": "cinematic-hits",
+  "file": "sounds/cinematic-hits/cinematic-slam-big.wav",
+  "variant": {
+   "kind": "slam",
+   "intensity": "big"
+  },
+  "description": "A big slam: a heavy wooden door crashing shut in a hall.",
+  "use_for": [
+   "A door closing on a scene, or an ending",
+   "Something final: done, locked, decided",
+   "A hard cut to black",
+   "Big moments: a title, a reveal, a turning point"
+  ],
+  "avoid_for": [
+   "On top of speech: the bass masks it",
+   "Calm, understated or friendly films",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "slam",
+   "big",
+   "natural"
+  ],
+  "duration": 2.225,
+  "channels": 2,
+  "sync": {
+   "at": 0.011,
+   "meets": "instant",
+   "how": "Sync point on the frame of the hit: the title landing, the cut, the reveal. Let the hall ring out."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.011,
+   "body_end": 1.203,
+   "audible_end": 1.728
+  },
+  "level": {
+   "lufs": -20,
+   "true_peak_dbtp": -10.1,
+   "tier": "big"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.15
+   ],
+   "notes": "Slower sounds bigger and deeper; faster tighter. To shorten one, fade its tail over 500 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "reverse-whooshes",
+    "how": "A pull into the hit: the reverse whoosh's stop on the hit's sync point."
+   },
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up hit: a strong riser whose end meets the hit."
+   }
+  ],
+  "character": "big, wooden slam",
+  "sha256": "c408030e25e636a865678c25d0e6eceeee5d74e06f04e65f9353443cec46f8ca"
+ },
+ {
+  "id": "cinematic-thunder-big",
+  "name": "Cinematic thunderclap, big",
+  "category": "cinematic-hits",
+  "file": "sounds/cinematic-hits/cinematic-thunder-big.wav",
+  "variant": {
+   "kind": "thunder",
+   "intensity": "big"
+  },
+  "description": "A thunderclap: a sharp crack and a rolling rumble.",
+  "use_for": [
+   "A shock or a big turn in the story",
+   "A dramatic warning or reveal",
+   "Power, scale and storms",
+   "Big moments: a title, a reveal, a turning point"
+  ],
+  "avoid_for": [
+   "On top of speech: the bass masks it",
+   "Calm, understated or friendly films",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "thunder",
+   "big",
+   "natural"
+  ],
+  "duration": 3.813,
+  "channels": 2,
+  "sync": {
+   "at": 0.011,
+   "meets": "instant",
+   "how": "Sync point on the frame of the hit: the title landing, the cut, the reveal. Let the hall ring out."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.011,
+   "body_end": 1.456,
+   "audible_end": 3.371
+  },
+  "level": {
+   "lufs": -20,
+   "true_peak_dbtp": -8.5,
+   "tier": "big"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.15
+   ],
+   "notes": "Slower sounds bigger and deeper; faster tighter. To shorten one, fade its tail over 500 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "reverse-whooshes",
+    "how": "A pull into the hit: the reverse whoosh's stop on the hit's sync point."
+   },
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up hit: a strong riser whose end meets the hit."
+   }
+  ],
+  "character": "big, crack and roll",
+  "sha256": "b53571436e213d2b612d2be9067f7a95920402a707c218ac29ce3b1e755ee725"
+ },
+ {
+  "id": "bass-rumble-long",
+  "name": "Rumble, long",
+  "category": "booms-and-bass",
+  "file": "sounds/booms-and-bass/bass-rumble-long.wav",
+  "variant": {
+   "bass": "rumble",
+   "length": "long"
+  },
+  "description": "A long, deep rumble: a quake building and settling.",
+  "use_for": [
+   "Tension building under a scene",
+   "Something huge approaching, or the ground shaking",
+   "Under a dramatic reveal"
+  ],
+  "avoid_for": [
+   "On top of speech: its low end masks it",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "rumble",
+   "tension",
+   "long",
+   "cinematic"
+  ],
+  "duration": 4.679,
+  "channels": 2,
+  "sync": {
+   "at": 0.052,
+   "meets": "action-start",
+   "how": "Start it as the tension begins: it swells in and rolls away."
+  },
+  "timing": {
+   "audible_start": 0.052,
+   "onset": 0.279,
+   "peak": 1.656,
+   "body_end": 3.965,
+   "audible_end": 4.58
+  },
+  "span_seconds": 3.913,
+  "fits_seconds": [
+   3.26,
+   4.6
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -12.8,
+   "tier": "rumble"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "For other lengths, pick the nearest and fade its tail out over 300 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "booms-and-bass",
+    "how": "Tension, then release: the rumble building, a boom on the moment it ends."
+   }
+  ],
+  "character": "dark, rolling rumble",
+  "sha256": "62517ce03b158edc42054b8db8263ed5ecc5738ca84a1d9927a37d13a7076cbd"
+ },
+ {
+  "id": "bass-rumble-medium",
+  "name": "Rumble, medium",
+  "category": "booms-and-bass",
+  "file": "sounds/booms-and-bass/bass-rumble-medium.wav",
+  "variant": {
+   "bass": "rumble",
+   "length": "medium"
+  },
+  "description": "A low rumble of about three seconds: distant thunder, the ground shaking.",
+  "use_for": [
+   "Tension building under a scene",
+   "Something huge approaching, or the ground shaking",
+   "Under a dramatic reveal"
+  ],
+  "avoid_for": [
+   "On top of speech: its low end masks it",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "rumble",
+   "tension",
+   "medium",
+   "cinematic"
+  ],
+  "duration": 2.805,
+  "channels": 2,
+  "sync": {
+   "at": 0.017,
+   "meets": "action-start",
+   "how": "Start it as the tension begins: it swells in and rolls away."
+  },
+  "timing": {
+   "audible_start": 0.017,
+   "onset": 0.098,
+   "peak": 0.596,
+   "body_end": 2.18,
+   "audible_end": 2.767
+  },
+  "span_seconds": 2.163,
+  "fits_seconds": [
+   1.8,
+   2.54
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -14.5,
+   "tier": "rumble"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "For other lengths, pick the nearest and fade its tail out over 300 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "booms-and-bass",
+    "how": "Tension, then release: the rumble building, a boom on the moment it ends."
+   }
+  ],
+  "character": "dark, rolling rumble",
+  "sha256": "38ddc6474d57dc706c1a67cd83d4d449fb91b87baf69f0fbfcd24476e509a6b0"
+ },
+ {
+  "id": "bass-sub-drop-long",
+  "name": "Sub drop, long",
+  "category": "booms-and-bass",
+  "file": "sounds/booms-and-bass/bass-sub-drop-long.wav",
+  "variant": {
+   "bass": "sub-drop",
+   "length": "long"
+  },
+  "description": "A long sub drop of about four seconds, sinking slowly away.",
+  "use_for": [
+   "The moment after a build: a reveal, a logo or a big statement",
+   "Scene changes and title cards with weight",
+   "The bottom dropping out"
+  ],
+  "avoid_for": [
+   "On top of speech: its low end masks it",
+   "Small elements and UI"
+  ],
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "sub drop",
+   "drop",
+   "long",
+   "cinematic"
+  ],
+  "duration": 3.909,
+  "channels": 1,
+  "sync": {
+   "at": 0.021,
+   "meets": "instant",
+   "how": "Sync point on the frame of the reveal, the beat or the hit (it's at the very start)."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.021,
+   "body_end": 3.421,
+   "audible_end": 3.825
+  },
+  "level": {
+   "lufs": -21,
+   "true_peak_dbtp": -18.3,
+   "tier": "sub-drop"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "For other lengths, pick the nearest and fade its tail out over 300 ms or more."
+  },
+  "pairs_with": [
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up reveal: the riser's end on the sync point."
+   },
+   {
+    "category": "impacts",
+    "how": "A hit with bass: a heavy or deep impact on the same frame, the bass at \u22123 dB."
+   }
+  ],
+  "character": "deep, falling tone",
+  "sha256": "3b9c4c947aaa53758fc6fd14193c39c8113e4f9bc37ccd0eb833f10037686da1"
+ },
+ {
+  "id": "boom-drop-strong",
+  "name": "Boom drop, strong",
+  "category": "booms-and-bass",
+  "file": "sounds/booms-and-bass/boom-drop-strong.wav",
+  "variant": {
+   "kind": "drop",
+   "intensity": "strong"
+  },
+  "description": "A huge, sinking drop with a rolling rumble: the biggest moment.",
+  "use_for": [
+   "The reveal after a build (a riser or reverse whoosh into it)",
+   "A bold opening or a section opener",
+   "A dramatic pause: the bottom dropping out"
+  ],
+  "avoid_for": [
+   "On top of speech: its low end masks it",
+   "Small elements and UI",
+   "Calm or understated films"
+  ],
+  "tags": [
+   "boom",
+   "drop",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "strong",
+   "natural"
+  ],
+  "duration": 4.293,
+  "channels": 2,
+  "sync": {
+   "at": 0.095,
+   "meets": "instant",
+   "how": "Sync point on the frame of the reveal or the landing (it's at the very start). Leave the tail to ring out: the hall is part of it."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.095,
+   "body_end": 1.705,
+   "audible_end": 4.102
+  },
+  "level": {
+   "lufs": -22,
+   "true_peak_dbtp": -15.4,
+   "tier": "strong"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.1
+   ],
+   "notes": "Slower sounds deeper and longer; faster lighter. For a shorter boom, fade the tail out over 300 ms or more rather than cutting it."
+  },
+  "pairs_with": [
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up reveal: the riser's end on the boom's sync point."
+   },
+   {
+    "category": "reverse-whooshes",
+    "how": "A pull into a big moment: the reverse whoosh's stop on the boom's sync point."
+   },
+   {
+    "category": "shimmers",
+    "how": "A big, bright reveal: the boom with a shimmer starting with it at \u22124 dB."
+   }
+  ],
+  "character": "huge, sinking boom",
+  "sha256": "7abccde8c5688ce083679d1fcb23a531674507ea3da806b95c07c2a718f7b010"
+ },
+ {
+  "id": "boom-hit-strong",
+  "name": "Boom hit, strong",
+  "category": "booms-and-bass",
+  "file": "sounds/booms-and-bass/boom-hit-strong.wav",
+  "variant": {
+   "kind": "hit",
+   "intensity": "strong"
+  },
+  "description": "A big, deep boom that fills the room.",
+  "use_for": [
+   "A title card or logo landing with weight",
+   "A big statement or a key number",
+   "A scene change with impact"
+  ],
+  "avoid_for": [
+   "On top of speech: its low end masks it",
+   "Small elements and UI",
+   "Calm or understated films"
+  ],
+  "tags": [
+   "boom",
+   "hit",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "strong",
+   "natural"
+  ],
+  "duration": 1.693,
+  "channels": 2,
+  "sync": {
+   "at": 0.047,
+   "meets": "instant",
+   "how": "Sync point on the frame of the reveal or the landing (it's at the very start). Leave the tail to ring out: the hall is part of it."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.047,
+   "body_end": 0.744,
+   "audible_end": 1.552
+  },
+  "level": {
+   "lufs": -22,
+   "true_peak_dbtp": -12.3,
+   "tier": "strong"
+  },
+  "under_voiceover_db": -8,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.1
+   ],
+   "notes": "Slower sounds deeper and longer; faster lighter. For a shorter boom, fade the tail out over 300 ms or more rather than cutting it."
+  },
+  "pairs_with": [
+   {
+    "category": "risers-and-fallers",
+    "how": "A built-up reveal: the riser's end on the boom's sync point."
+   },
+   {
+    "category": "reverse-whooshes",
+    "how": "A pull into a big moment: the reverse whoosh's stop on the boom's sync point."
+   },
+   {
+    "category": "shimmers",
+    "how": "A big, bright reveal: the boom with a shimmer starting with it at \u22124 dB."
+   }
+  ],
+  "character": "huge, rounded boom",
+  "sha256": "481f40b8a436d1098869c55e3b8c293d150ffab91c55c4df9d205d2f19b209b6"
+ },
+ {
+  "id": "phone-keypad",
+  "name": "Keypad tones",
+  "category": "phone",
+  "file": "sounds/phone/phone-keypad.wav",
+  "variant": {
+   "item": "keypad"
+  },
+  "description": "Six keys dialled, each with its keypad tone.",
+  "use_for": [
+   "Dialling a number",
+   "Calling support or sales",
+   "Entering a code"
+  ],
+  "avoid_for": [
+   "On top of speech: its tones sit in the voice's range"
+  ],
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "keypad",
+   "dial",
+   "digital"
+  ],
+  "duration": 1.116,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "instant",
+   "how": "Sync point on the frame the phone lights up or rings."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.028,
+   "body_end": 1.109,
+   "audible_end": 1.115
+  },
+  "level": {
+   "lufs": -25,
+   "true_peak_dbtp": -20.7,
+   "tier": "keypad"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    1,
+    1
+   ],
+   "notes": "Keep its rate: the tones are the standard ones. Trim it to the digits you need."
+  },
+  "pairs_with": [
+   {
+    "category": "notifications",
+    "how": "A message on a phone: the vibration, then a message-in tone 100 ms after."
+   }
+  ],
+  "character": "keypad tones",
+  "sha256": "7469c88f67cccbe5ebecabfd757eede14cc05d219b43fd4136cd8d90f082bcf3"
+ },
+ {
+  "id": "mechanical-latch-heavy",
+  "name": "Latch, heavy",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-latch-heavy.wav",
+  "variant": {
+   "mechanism": "latch",
+   "weight": "heavy"
+  },
+  "description": "A door latch catching: a slide and a solid click home.",
+  "use_for": [
+   "A door, lid or panel closing",
+   "Something clicking securely into place",
+   "Locking a card or module in"
+  ],
+  "avoid_for": [
+   "Small, delicate UI (use light)"
+  ],
+  "tags": [
+   "mechanical",
+   "latch",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.191,
+  "channels": 1,
+  "sync": {
+   "at": 0.078,
+   "meets": "instant",
+   "how": "Sync point on the frame it closes."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0.012,
+   "peak": 0.078,
+   "body_end": 0.12,
+   "audible_end": 0.168
+  },
+  "level": {
+   "lufs": -22.5,
+   "true_peak_dbtp": -9.3,
+   "tier": "heavy"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "heavy, click home",
+  "sha256": "11e11c062b5cb8be8079000faeac50934eb56547868c5c9c89130ec63b5ecd53"
+ },
+ {
+  "id": "mechanical-latch-light",
+  "name": "Latch, light",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-latch-light.wav",
+  "variant": {
+   "mechanism": "latch",
+   "weight": "light"
+  },
+  "description": "A small latch clicking shut, like a cabinet door.",
+  "use_for": [
+   "A door, lid or panel closing",
+   "Something clicking securely into place",
+   "Locking a card or module in"
+  ],
+  "avoid_for": [
+   "Big, heavy objects (use heavy)"
+  ],
+  "tags": [
+   "mechanical",
+   "latch",
+   "light",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.112,
+  "channels": 1,
+  "sync": {
+   "at": 0.052,
+   "meets": "instant",
+   "how": "Sync point on the frame it closes."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0.005,
+   "peak": 0.052,
+   "body_end": 0.08,
+   "audible_end": 0.105
+  },
+  "level": {
+   "lufs": -25,
+   "true_peak_dbtp": -12,
+   "tier": "light"
+  },
+  "under_voiceover_db": -2,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "light, click home",
+  "sha256": "6e52e1c07a6d175cc6d5beb6e522621f8296af0274db66a48f5c7f2f49f9d3b2"
+ },
+ {
+  "id": "mechanical-lock-heavy",
+  "name": "Lock, heavy",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-lock-heavy.wav",
+  "variant": {
+   "mechanism": "lock",
+   "weight": "heavy"
+  },
+  "description": "A deadbolt locking: pins turning, then a heavy clunk.",
+  "use_for": [
+   "Security and privacy moments: data locked, account secured",
+   "Unlocking a feature",
+   "A padlock icon closing"
+  ],
+  "avoid_for": [
+   "Small, delicate UI (use light)"
+  ],
+  "tags": [
+   "mechanical",
+   "lock",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.464,
+  "channels": 1,
+  "sync": {
+   "at": 0.331,
+   "meets": "instant",
+   "how": "Sync point (the bolt's clunk) on the frame the lock closes; the pins lead into it."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.331,
+   "body_end": 0.392,
+   "audible_end": 0.445
+  },
+  "level": {
+   "lufs": -22.5,
+   "true_peak_dbtp": -10.5,
+   "tier": "heavy"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "heavy, pins and bolt",
+  "sha256": "4293822c820c270ad4ad0d8e291c195a294881f4533e32ce10d99c742ef11ccb"
+ },
+ {
+  "id": "mechanical-lock-light",
+  "name": "Lock, light",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-lock-light.wav",
+  "variant": {
+   "mechanism": "lock",
+   "weight": "light"
+  },
+  "description": "A small lock turning: pin clicks and a light bolt.",
+  "use_for": [
+   "Security and privacy moments: data locked, account secured",
+   "Unlocking a feature",
+   "A padlock icon closing"
+  ],
+  "avoid_for": [
+   "Big, heavy objects (use heavy)"
+  ],
+  "tags": [
+   "mechanical",
+   "lock",
+   "light",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.293,
+  "channels": 1,
+  "sync": {
+   "at": 0.21,
+   "meets": "instant",
+   "how": "Sync point (the bolt's clunk) on the frame the lock closes; the pins lead into it."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.21,
+   "body_end": 0.248,
+   "audible_end": 0.283
+  },
+  "level": {
+   "lufs": -25,
+   "true_peak_dbtp": -12.5,
+   "tier": "light"
+  },
+  "under_voiceover_db": -2,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "light, pins and bolt",
+  "sha256": "6d66a3f19aa65ae1d3edff5bd936935ebb111fb2d4bfd5a119e8e9b4fbdc3fbe"
+ },
+ {
+  "id": "mechanical-ratchet-heavy",
+  "name": "Ratchet, heavy",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-ratchet-heavy.wav",
+  "variant": {
+   "mechanism": "ratchet",
+   "weight": "heavy"
+  },
+  "description": "A heavier ratchet, slower and deeper clicks.",
+  "use_for": [
+   "A dial or knob being turned",
+   "Values stepping up or down",
+   "Tightening or adjusting something"
+  ],
+  "avoid_for": [
+   "Small, delicate UI (use light)"
+  ],
+  "tags": [
+   "mechanical",
+   "ratchet",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.532,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the turn; trim or fade it to the turn's length."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.419,
+   "body_end": 0.515,
+   "audible_end": 0.525
+  },
+  "span_seconds": 0.515,
+  "fits_seconds": [
+   0.46,
+   0.57
+  ],
+  "level": {
+   "lufs": -22.5,
+   "true_peak_dbtp": -7.7,
+   "tier": "heavy"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "heavy, clicks",
+  "sha256": "7a1fcec1d77e924f6f817a58023118216f72bc4433f26bcf9ac58908a7b76506"
+ },
+ {
+  "id": "mechanical-ratchet-light",
+  "name": "Ratchet, light",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-ratchet-light.wav",
+  "variant": {
+   "mechanism": "ratchet",
+   "weight": "light"
+  },
+  "description": "A small dial or ratchet turning, quick clicks.",
+  "use_for": [
+   "A dial or knob being turned",
+   "Values stepping up or down",
+   "Tightening or adjusting something"
+  ],
+  "avoid_for": [
+   "Big, heavy objects (use heavy)"
+  ],
+  "tags": [
+   "mechanical",
+   "ratchet",
+   "light",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.398,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the turn; trim or fade it to the turn's length."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.148,
+   "body_end": 0.389,
+   "audible_end": 0.396
+  },
+  "span_seconds": 0.389,
+  "fits_seconds": [
+   0.35,
+   0.43
+  ],
+  "level": {
+   "lufs": -25,
+   "true_peak_dbtp": -13.1,
+   "tier": "light"
+  },
+  "under_voiceover_db": -2,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "light, clicks",
+  "sha256": "f29795c9e691320214b33fb0be1952a840569548dab3e43b6d7ebd41d7b599b3"
+ },
+ {
+  "id": "mechanical-switch-heavy",
+  "name": "Switch, heavy",
+  "category": "mechanical",
+  "file": "sounds/mechanical/mechanical-switch-heavy.wav",
+  "variant": {
+   "mechanism": "switch",
+   "weight": "heavy"
+  },
+  "description": "A heavy switch thrown: a deep, solid clack.",
+  "use_for": [
+   "A setting switched on",
+   "Lights or power coming on",
+   "A physical-feeling toggle"
+  ],
+  "avoid_for": [
+   "Small, delicate UI (use light)"
+  ],
+  "tags": [
+   "mechanical",
+   "switch",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration": 0.099,
+  "channels": 1,
+  "sync": {
+   "at": 0.021,
+   "meets": "instant",
+   "how": "Sync point on the frame it switches."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.021,
+   "body_end": 0.046,
+   "audible_end": 0.084
+  },
+  "level": {
+   "lufs": -22.5,
+   "true_peak_dbtp": -6.1,
+   "tier": "heavy"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.12
+   ],
+   "notes": "Faster sounds smaller and lighter, slower bigger: keep changes small."
+  },
+  "pairs_with": [
+   {
+    "category": "impacts",
+    "how": "A heavy door or lid closing: the latch at its sync point with a light or medium impact at \u22126 dB."
+   },
+   {
+    "category": "interface",
+    "how": "A UI control with a physical feel: the click with the mechanism at \u22126 dB."
+   }
+  ],
+  "character": "heavy, snap",
+  "sha256": "8efa3f5ffb984eb05f381f39c21d6588c841f13941673657f0648e6511e81e17"
+ },
+ {
+  "id": "props-drip",
+  "name": "Drips",
+  "category": "everyday-props",
+  "file": "sounds/everyday-props/props-drip.wav",
+  "variant": {
+   "item": "drip"
+  },
+  "description": "Water dripping into a basin: plink, plink.",
+  "use_for": [
+   "A leak, a drip, waste",
+   "Water, plumbing and saving water",
+   "Time passing slowly"
+  ],
+  "avoid_for": [
+   "Abstract ideas better shown with a UI or motion sound"
+  ],
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "drip",
+   "water",
+   "natural"
+  ],
+  "duration": 1.417,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "instant",
+   "how": "Sync point on the frame it happens; for a gesture, start it with the move."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.01,
+   "body_end": 1.167,
+   "audible_end": 1.382
+  },
+  "level": {
+   "lufs": -26,
+   "true_peak_dbtp": -15.5,
+   "tier": "drip"
+  },
+  "under_voiceover_db": -3,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.15
+   ],
+   "notes": "Small rate changes to fit the move."
+  },
+  "pairs_with": [
+   {
+    "category": "foley",
+    "how": "A fuller handling sound: the prop with a foley touch on the same frame at \u22126 dB."
+   }
+  ],
+  "character": "plinks",
+  "sha256": "3e90eecb64acdb60e54f3d7e003086ba337544fa9a2b41cc9cd8b85b5b1e98e2"
+ },
+ {
+  "id": "time-clock",
+  "name": "Clock ticking",
+  "category": "time",
+  "file": "sounds/time/time-clock.wav",
+  "variant": {
+   "item": "clock"
+  },
+  "description": "A clock ticking: tick, tock, once a second.",
+  "use_for": [
+   "Time passing, waiting",
+   "Saving time, deadlines, schedules",
+   "Loop it under a scene"
+  ],
+  "avoid_for": [
+   "Moments that need no sense of time"
+  ],
+  "tags": [
+   "time",
+   "clock",
+   "natural"
+  ],
+  "duration": 3.037,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the scene: it ticks once a second from its very start. Loop it for longer."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.01,
+   "body_end": 3.02,
+   "audible_end": 3.029
+  },
+  "span_seconds": 3.02,
+  "fits_seconds": [
+   2.75,
+   3.36
+  ],
+  "level": {
+   "lufs": -27,
+   "true_peak_dbtp": -9.7,
+   "tier": "clock"
+  },
+  "under_voiceover_db": -1,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.1
+   ],
+   "notes": "Small rate changes only; loop the ticking for longer scenes."
+  },
+  "pairs_with": [
+   {
+    "category": "notifications",
+    "how": "Time's up with a result: the timer, then a success or failure 200 ms after."
+   }
+  ],
+  "character": "tick-tock",
+  "sha256": "164a3bf0324a6914ddebf1593e1d718081ab91feb7ae38a09fe91200a2e0a54e"
+ },
+ {
+  "id": "time-clock-fast",
+  "name": "Fast ticking",
+  "category": "time",
+  "file": "sounds/time/time-clock-fast.wav",
+  "variant": {
+   "item": "clock-fast"
+  },
+  "description": "Fast, urgent ticking: twice a second.",
+  "use_for": [
+   "Time running out, urgency",
+   "A deadline approaching",
+   "Tension before a reveal"
+  ],
+  "avoid_for": [
+   "Moments that need no sense of time"
+  ],
+  "tags": [
+   "time",
+   "clock",
+   "clock fast",
+   "natural"
+  ],
+  "duration": 2.534,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the scene: it ticks twice a second from its very start. Loop it for longer."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 1.01,
+   "body_end": 2.519,
+   "audible_end": 2.527
+  },
+  "span_seconds": 2.519,
+  "fits_seconds": [
+   2.29,
+   2.8
+  ],
+  "level": {
+   "lufs": -25,
+   "true_peak_dbtp": -7.8,
+   "tier": "clock-fast"
+  },
+  "under_voiceover_db": -1,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.1
+   ],
+   "notes": "Small rate changes only; loop the ticking for longer scenes."
+  },
+  "pairs_with": [
+   {
+    "category": "notifications",
+    "how": "Time's up with a result: the timer, then a success or failure 200 ms after."
+   }
+  ],
+  "character": "urgent ticking",
+  "sha256": "a42d4067dd991cc1e841e346657db0b2577440e690d4ae3ed7839e787dd322fa"
+ },
+ {
+  "id": "digital-breach",
+  "name": "Security breach",
+  "category": "digital",
+  "file": "sounds/digital/digital-breach.wav",
+  "variant": {
+   "effect": "breach"
+  },
+  "description": "A security breach: an urgent two-tone alarm, three times.",
+  "use_for": [
+   "A security breach or threat detected",
+   "A system alert or alarm",
+   "Something urgent going wrong"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "breach",
+   "alert",
+   "security",
+   "tech"
+  ],
+  "duration": 0.924,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "instant",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.014,
+   "body_end": 0.919,
+   "audible_end": 0.924
+  },
+  "level": {
+   "lufs": -22,
+   "true_peak_dbtp": -21.5,
+   "tier": "alert"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "two-tone alarm",
+  "sha256": "9405db2d15798495009607d437a3963bb63fde779a3e7142a11f23ec3afb279a"
+ },
+ {
+  "id": "digital-denied",
+  "name": "Access denied",
+  "category": "digital",
+  "file": "sounds/digital/digital-denied.wav",
+  "variant": {
+   "effect": "denied"
+  },
+  "description": "Access denied: two short, low buzzes.",
+  "use_for": [
+   "Access denied, a wrong password, a blocked action",
+   "A security block or firewall",
+   "A rejected payment or login"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "denied",
+   "alert",
+   "security",
+   "tech"
+  ],
+  "duration": 0.35,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "instant",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.022,
+   "body_end": 0.341,
+   "audible_end": 0.346
+  },
+  "level": {
+   "lufs": -22,
+   "true_peak_dbtp": -16,
+   "tier": "alert"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "low buzzes",
+  "sha256": "31a99eb33f58faa4da3987e88d892393fbf5e565a61d8d61ca82007b0134f0d6"
+ },
+ {
+  "id": "digital-glitch-subtle",
+  "name": "Glitch, subtle",
+  "category": "digital",
+  "file": "sounds/digital/digital-glitch-subtle.wav",
+  "variant": {
+   "kind": "glitch",
+   "intensity": "subtle"
+  },
+  "description": "A gentle, clean stutter.",
+  "use_for": [
+   "A digital error or interference",
+   "A screen or text glitching",
+   "Switching between digital states"
+  ],
+  "avoid_for": [
+   "Natural, physical subjects (use foley, impacts or whooshes)",
+   "Moments that must cut through music (use clear)"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "subtle",
+   "tech",
+   "data"
+  ],
+  "duration": 0.164,
+  "channels": 1,
+  "sync": {
+   "at": 0.02,
+   "meets": "instant",
+   "how": "Sync point on the frame it happens."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.02,
+   "body_end": 0.162,
+   "audible_end": 0.164
+  },
+  "level": {
+   "lufs": -26,
+   "true_peak_dbtp": -21.6,
+   "tier": "subtle"
+  },
+  "under_voiceover_db": -2,
+  "adapt": {
+   "rate": [
+    0.9,
+    1.15
+   ],
+   "notes": "Rate changes shift the pitch; small changes are fine."
+  },
+  "pairs_with": [
+   {
+    "category": "notifications",
+    "how": "A process that finishes: the process run, then a success or error notification at its end."
+   },
+   {
+    "category": "whooshes",
+    "how": "A digital transition: a soft whoosh with a glitch at its sync point, \u22126 dB."
+   }
+  ],
+  "character": "subtle, clean digital",
+  "sha256": "0d19e6785f156881ef01366b2677b7ad59b443893c166dc6cc08c9f3686c786c"
+ },
+ {
+  "id": "digital-interference",
+  "name": "Interference",
+  "category": "digital",
+  "file": "sounds/digital/digital-interference.wav",
+  "variant": {
+   "effect": "interference"
+  },
+  "description": "Electrical interference: a buzz stuttering on and off with crackle.",
+  "use_for": [
+   "A signal being disrupted or hacked",
+   "Faulty electronics or a power problem",
+   "Tension in a tech scene"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes",
+   "On top of speech: its noise masks the voice"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "interference",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration": 0.866,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.481,
+   "body_end": 0.865,
+   "audible_end": 0.866
+  },
+  "span_seconds": 0.865,
+  "fits_seconds": [
+   0.72,
+   1.02
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -15.8,
+   "tier": "glitch"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine. For longer static or chatter, loop the middle with a short crossfade."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "stuttering buzz",
+  "sha256": "5117085018eba81ab8659ec43833c9598e513053df3a0c192d9a226588799d66"
+ },
+ {
+  "id": "digital-power-down",
+  "name": "Power down",
+  "category": "digital",
+  "file": "sounds/digital/digital-power-down.wav",
+  "variant": {
+   "effect": "power-down"
+  },
+  "description": "A device powering down: a click, then its hum sinking away.",
+  "use_for": [
+   "A device or screen switching off",
+   "Shutting down, ending a session",
+   "Losing power, running out"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes"
+  ],
+  "tags": [
+   "digital",
+   "power",
+   "device",
+   "power down",
+   "on off",
+   "tech"
+  ],
+  "duration": 0.882,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "instant",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.01,
+   "body_end": 0.528,
+   "audible_end": 0.844
+  },
+  "level": {
+   "lufs": -23,
+   "true_peak_dbtp": -11.8,
+   "tier": "power"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "sinking hum",
+  "sha256": "ff3abf0d8018f8aeb8fca6577c37da0a27a961f24857a6f43dd1ed70178a7b07"
+ },
+ {
+  "id": "digital-signal-drop",
+  "name": "Signal drop",
+  "category": "digital",
+  "file": "sounds/digital/digital-signal-drop.wav",
+  "variant": {
+   "effect": "signal-drop"
+  },
+  "description": "A signal failing: a tone stuttering, sagging and cutting out.",
+  "use_for": [
+   "A connection lost: a call, a stream, a network",
+   "Something switching off or failing",
+   "The moment before a cut to black"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "signal drop",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration": 0.793,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.51,
+   "body_end": 0.624,
+   "audible_end": 0.767
+  },
+  "span_seconds": 0.624,
+  "fits_seconds": [
+   0.52,
+   0.73
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -19.2,
+   "tier": "glitch"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "failing tone",
+  "sha256": "0ecb2e2495c327db6404c4c0c1bef8d084ac5138e09c4ea98dd8a9a1a0b2bca0"
+ },
+ {
+  "id": "digital-static",
+  "name": "TV static",
+  "category": "digital",
+  "file": "sounds/digital/digital-static.wav",
+  "variant": {
+   "effect": "static"
+  },
+  "description": "A burst of TV static: bright snow with a faint buzz in it.",
+  "use_for": [
+   "A screen fuzzing or switching channel",
+   "A glitchy transition between scenes",
+   "Lost signal or old technology"
+  ],
+  "avoid_for": [
+   "Calm, natural or friendly scenes",
+   "On top of speech: its noise masks the voice"
+  ],
+  "tags": [
+   "digital",
+   "glitch",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration": 0.646,
+  "channels": 1,
+  "sync": {
+   "at": 0,
+   "meets": "action-start",
+   "how": "Start it with the glitch or the moment it happens; trim or fade to fit."
+  },
+  "timing": {
+   "audible_start": 0,
+   "onset": 0,
+   "peak": 0.564,
+   "body_end": 0.634,
+   "audible_end": 0.643
+  },
+  "span_seconds": 0.634,
+  "fits_seconds": [
+   0.53,
+   0.75
+  ],
+  "level": {
+   "lufs": -24,
+   "true_peak_dbtp": -12.7,
+   "tier": "glitch"
+  },
+  "under_voiceover_db": -4,
+  "adapt": {
+   "rate": [
+    0.85,
+    1.2
+   ],
+   "notes": "Small rate changes are fine. For longer static or chatter, loop the middle with a short crossfade."
+  },
+  "pairs_with": [
+   {
+    "category": "whooshes",
+    "how": "A glitch transition: a fast whoosh with the glitch at its sync point, \u22124 dB."
+   },
+   {
+    "category": "notifications",
+    "how": "An outcome after: denied with a failure tone, decrypt with a success."
+   }
+  ],
+  "character": "bright snow",
+  "sha256": "85fb1ec4ceb4962e102a57899e0ae54b734811cb636cd105e5cd3d9130a5140a"
+ }
+]

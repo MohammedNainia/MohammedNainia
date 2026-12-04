@@ -11,7 +11,7 @@ ORDER = ['n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8', 'n9', 'n10']
 GUARD = set()
 GAP = dict(n2=0.3, n3=0.3, n4=0.3, n5=0.4, n6=0.5, n7=0.7, n8=0.5, n9=0.5, n10=1.0)
 TEMPO = dict(n1=1.45, n2=1.4, n3=1.35, n4=1.35, n5=1.25, n6=1.05, n7=1.25, n8=1.15, n9=1.05, n10=1.0)
-FIRST, TAIL = 0.6, 5.2      # FIRST: the file; TAIL: the dots, black, the shot, the key in the grass, the RULE card
+FIRST, TAIL = 0.6, 5.9      # FIRST: the file; TAIL: the dots, black, the shot, the key in the grass, the RULE card
 TXT = {}
 for line in open(os.path.join(HERE, '..', 'script.txt'), encoding='utf-8'):
     p = line.split()
