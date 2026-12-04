@@ -1,0 +1,93 @@
+NEVER THINK OF A LOCK (Haru #22, SCP series reel 5), adapted from SCP-005 "Skeleton Key", SCP Wiki, author unknown, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-005 (author unknown), SCP Wiki (scp-wiki.wikidot.com/scp-005), CC BY-SA 3.0."
+The article's photo is copyrighted (Brian Uhreen, used with permission): we don't copy it; the key is our own design.
+Target 45 to 52 s. Series end card: RULE 005: NEVER THINK OF A LOCK. DRAFT 2 (hook J from the hook audit: "it decides where it goes"), waiting for the user's approval.
+Made with the haru-director skill (file opening, the monster is the star, Haru is the eyes, scary first-person POV with the class
+and facts, detailed art, the fate shown on screen, no Haru on the thumbnail) and the jointed Haru puppet (rig/puppet.py).
+
+Lore used (from the article; it is short, with no incident logs): Safe; an ornate key, like a mass-produced 1920s key; it opens
+any lock, mechanical or digital, with ease; nobody knows why; found when a civilian used it to get into a high-security facility;
+Level 4 approval to move it; it may not be used on vending machines, lockers or anyone's spare home key; removing it from the
+compound means immediate termination; it fails about half the time when the holder can't tell that a device is a lock, so it is
+classed as tentatively sentient. The page says it poses no immediate risk "in any direct sense" and never says what the indirect
+risk is. Our story is that risk.
+
+STUDY NOTES: SCP Orientation (173K views, 2:40) just reads the file aloud. The SCP Experience (25 min) tells it as a story: a
+prisoner sees the key sink into a keypad and turn it green, then uses it to escape. What we take: the keypad going green is the
+single best image of its power; and the scariest fact is Appendix A: it only opens what YOU know is a lock, so it reads the holder.
+
+ONE IDEA: the key reads your mind, and it wants out.
+ENDING FEELING: she did exactly what it wanted; the rule she was given in n3 is what kills her.
+VOICE: scary first-person POV: a researcher's dread of a "Safe" object, with the class and the facts inside it.
+THE BOMB: n3 (taking it out of the site means termination) and n4 (it reads you), both before the test.
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: in n9 the viewer sees the sign SITE BOUNDARY ahead of her and the tower's red light.
+MONSTER: the key: suggested by what it does (locks clicking, lights turning green) until the one full look in n10: lying in the
+dirt beyond the line, its bow turning by itself.
+SOUND SIGNATURE: a dry, old click of a lock giving way, then a short double beep; repeated, faster, down a corridor.
+
+DESIGN DETAIL (build the art from this list)
+The key (SCP-005): long ornate 1920s key, brass gone dark brown with green patina in the crevices; the bow is a filigree of three
+looped petals around a hole, with a tiny worn crest; a collar ring below the bow; a long round shank with fine scratches; the bit
+has three uneven teeth worn bright at the edges; a paper evidence tag on red string: "SCP-005 / SAFE".
+Its case: a black velvet tray in a glass box on a steel podium, a keypad lock on the box with a red LED.
+The test room: a white cell behind glass; a steel keypad on a stand; on the wall a framed painting of a field (a disguised lock: a
+tiny keyhole hidden in the frame's corner); a researcher's clipboard.
+The corridor: grey concrete, a long line of heavy steel doors, each with a small wired-glass window, a keypad and an indicator
+light that turns from red to green; yellow-and-black hazard stripes on the floor; ceiling caged lamps.
+The gate: night, a chain-link fence with razor wire, floodlights, a watchtower; a yellow line painted on the ground with stencil
+"SITE-19 BOUNDARY"; beyond it, dark grass.
+Haru: the jointed puppet: grey coverall, LEVEL 3 badge, shoulder radio, orange gloves (the right glove off for the test); her right
+fist clenched shut around the key.
+
+ENGLISH (voice/en: Haru Samara X)
+n1   HARU      SCP-005 can't be locked away. Object class: Safe. It opens any lock, and it decides where it goes.
+               (frame 0: the SCP file, "SCP-005 / SKELETON KEY / CLASS: SAFE", a photo of the key in its locked glass case clipped
+               on; on-screen text IT CHOOSES; push into the photo until it comes alive: a dry click at 0.0, the case's red LED turns
+               green by itself on "locked away", the lid lifts a crack, the bow turns a little; ECU: it sinks into a keypad, green)
+n2   HARU      It was found on a man who walked straight into a high-security facility. Nobody knows where he got it.
+               (a grainy CCTV still: a man in a long coat in a corridor, every door behind him standing open)
+n3   HARU      Taking it out of the site means immediate termination.
+               (a stamp slams on the file: REMOVAL = TERMINATION)
+n4   HARU      And it only fails on locks you don't know are there. It isn't reading the lock. It's reading you.
+               (the test room: a hand with the key passes the painting: nothing; the key touches the keypad: green)
+n5   HARU      Tonight's test was simple. Hold it. Don't think of a lock.
+               (Haru in the test cell, the key in her bare hand, eyes shut; a slow push on her face)
+n6   HARU      [whispers] I tried. Then the door behind me clicked.
+               (HOLD on her face; off screen a click; then behind her the cell door's light goes green and the door swings open)
+n7   HARU      [shaky] Then the next. And the next. Every door between me and the outside.
+               (the corridor: the indicator lights turn green one after another toward the camera, faster; click, beep, click, beep)
+n8   HARU      [shaky] I tried to drop it. My hand wouldn't open.
+               (ECU: her fist, knuckles white, the key's bow sticking out between her fingers; the fingers won't uncurl)
+n9   HARU      [whispers] It wasn't reading me anymore. It was walking me out.
+               (wide, night: Haru walking toward the gate, the floodlights; the viewer sees the painted SITE-19 BOUNDARY line ahead)
+n10  HARU      [broken] I made it out.
+               (the fate, slow: her foot crosses the yellow line; a siren; three red laser dots climb her coverall one by one to
+               her chest; her face; her fist finally opens. Black. One shot, far away. Then: the key lying in the dark grass beyond the
+               line, its bow turning by itself, waiting. RULE 005: NEVER THINK OF A LOCK)
+
+DIRECTOR'S PASS
+| Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
+| n1  | what it is, its class, its power, and that it has a will (sets up the ending) | "a key with a will?" | file, the case unlocking itself, the keypad going green | file insert, push into photo, ECU | paper, the old click, a double beep |
+| n2  | nothing can keep it out | unease | the CCTV man, the open doors | still, slow push | CCTV hum, a far alarm |
+| n3  | the rule: never take it out (bomb 1) | weight | the stamp | stamp slam | stamp thud |
+| n4  | it reads the holder (bomb 2) | creep | the painting that stays shut; the keypad going green | medium, inserts | a click, a beep, a hum |
+| n5  | the test: don't think of a lock | dread | her shut eyes, the key in her hand | CU, slow push | room tone, her breath |
+| n6  | her thoughts are opening doors (the jolt) | fear | her face, the door behind her | hold on her face, then the door | one click, a beep, a door swinging |
+| n7  | it's opening a way out | panic | the lights turning green toward us | corridor wide, faster cuts | clicks and beeps speeding up |
+| n8  | she can't let go | horror | her fist that won't open | ECU | her breath, the key's faint click |
+| n9  | it wants out; she's walking to the line (viewer sees the line) | "stop!" | the gate, the boundary line | wide, night | wind, floodlight buzz, her steps |
+| n10 | she crossed it: termination; the key is free | the payoff chill | the dots, her face, the key in the grass | slow push, black, then still | siren, silence, one far shot, then the click |
+
+CHECKLIST
+- Monster in the opening second (the file photo comes alive); danger stated by 3 s.                       yes
+- The bombs (removal = termination; it reads you) known before the test.                               yes, n3 and n4
+- One early jolt (n6 the door behind her), one payoff (n10), dread between; no fake scares.             yes
+- Monster suggested (doors, lights, her fist) until one full look (n10, the key in the grass, turning).  yes
+- Shot sizes tighten with fear (file, medium, CU, ECU), then a wide for the walk and a slow push for the fate.  yes
+- Hold on her face, not what she hears: n6.                                                             yes
+- Sound before the scare (the click before we see the door); silence before the shot.                   yes
+- No line describes the picture (n10 "I made it out" is contradicted by the picture).                   yes
+- Ending clear without outside lore: n3 said leaving means termination; we SEE her cross the line and the dots. yes
+- The key is the star; Haru has no backstory.                                                           yes
+- Thumbnail without Haru: the key sinking into a keypad gone green, or the key in the grass with red dots on it.
+- Under 55 s: about 125 words; speed up n1 to n4 if long.                                               check after voicing
