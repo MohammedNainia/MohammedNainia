@@ -276,7 +276,118 @@ def guardian():
     return cv
 
 
-CONCEPTS = {'1': ('seraph', seraph), '2': ('statue', statue), '3': ('light', light), '4': ('guardian', guardian)}
+# ---------------------------------------------------------------- 5 WATCHER (the Seraph, made frightening)
+ASH, ASH_D, BONE = (196, 186, 166), (92, 84, 78), (226, 216, 194)
+
+
+def feather(l, x, y, ang, ln, wd, col, line):
+    """one ragged feather: a long pointed blade with a shaft and a notched edge"""
+    ca, sa = math.cos(ang), math.sin(ang); P = lambda u, v: (x + u * ca - v * sa, y + u * sa + v * ca)
+    l.fill([P(0, -wd * 0.5), P(ln * 0.35, -wd * 0.62), P(ln * 0.7, -wd * 0.45), P(ln * 0.82, -wd * 0.2), P(ln, 0),
+            P(ln * 0.86, wd * 0.18), P(ln * 0.88, wd * 0.34), P(ln * 0.6, wd * 0.5), P(ln * 0.3, wd * 0.56), P(0, wd * 0.5)], col)
+    l.stroke([P(2, 0), P(ln * 0.92, 0)], max(1.0, wd * 0.07), line)
+
+
+def dark_wing(l, root, tip, k, drop, r, rows=((1.0, ASH_D), (0.7, ASH), (0.42, BONE))):
+    """a wing built from separate ragged feathers in three rows: long dark primaries, then lighter coverts over them"""
+    def arm(t): return (root[0] + (tip[0] - root[0]) * t, root[1] + (tip[1] - root[1]) * t - math.sin(t * math.pi) * 50)
+    n = 30
+    for scale, col in rows:
+        for i in range(n):
+            t = i / (n - 1) + r.uniform(-0.01, 0.01); x, y = arm(t)
+            ang = math.pi / 2 - k * (0.15 + 0.55 * t) + r.uniform(-0.08, 0.08)
+            ln = drop * scale * (0.5 + 0.7 * t) * r.uniform(0.8, 1.12)
+            m = r.uniform(0.84, 1.06); c = tuple(int(v * m) for v in col)
+            feather(l, x, y, ang, ln, 26 * (0.7 + scale * 0.5), c, (40, 34, 32))
+    l.stroke([arm(i / 20) for i in range(21)], 7, (60, 52, 48))
+
+
+def evil_eye(l, x, y, s=1.0, ang=0.0, look=(0.0, 0.0), open_=1.0):
+    """a bloodshot eye with a yellow iris and a goat slit, its lids heavy; look shifts the iris (-1..1)"""
+    ca, sa = math.cos(ang), math.sin(ang); P = lambda u, v: (x + (u * ca - v * sa) * s, y + (u * sa + v * ca) * s)
+    h = 9 * open_
+    l.fill([P(-17, 0), P(-8, -h), P(8, -h), P(17, 0), P(8, h * 0.9), P(-8, h * 0.9)], (232, 220, 196))
+    for vx, vy in ((-15, -1), (-14, 3), (15, -2), (14, 2)):
+        l.stroke([P(vx, vy), P(vx * 0.6, vy * 2.2), P(vx * 0.4, vy * 1.4)], 0.8 * s, (190, 50, 40))
+    ix, iy = look[0] * 6, look[1] * 2.5
+    l.oval(*P(ix, iy), 6.8 * s, min(6.8, h) * s, (226, 176, 40))
+    l.oval(*P(ix, iy), 4.4 * s, min(4.4, h * 0.7) * s, (200, 120, 20))
+    l.fill([P(ix - 1.6, iy - min(6, h)), P(ix + 1.6, iy - min(6, h)), P(ix + 1.6, iy + min(6, h)), P(ix - 1.6, iy + min(6, h))], (8, 4, 4), smooth=False)
+    l.stroke([P(-19, 1), P(-8, -h - 3), P(8, -h - 3), P(19, 1)], 2.4 * s, (40, 26, 24))
+    l.stroke([P(-17, 1), P(-6, h + 2), P(6, h + 2), P(17, 1)], 1.2 * s, (70, 40, 34))
+
+
+def ring(l, cx, cy, rx, ry, tilt, w, col, line):
+    pts = []
+    for i in range(73):
+        a = i / 72 * 2 * math.pi; u, v = rx * math.cos(a), ry * math.sin(a)
+        pts.append((cx + u * math.cos(tilt) - v * math.sin(tilt), cy + u * math.sin(tilt) + v * math.cos(tilt)))
+    l.stroke(pts, w, line, smooth=False, taper=False); l.stroke(pts, w * 0.7, col, smooth=False, taper=False)
+    return pts
+
+
+def watcher(close=False):
+    cv = sky((6, 2, 6), (48, 14, 12), 501, stars=160)
+    gate_behind(cv, 502, glowc=(120, 220, 160))
+    glow(cv, CX, 820, 900, (200, 40, 20), 0.35)                       # the sky over the sword, red
+    desert(cv, 503, lit=(1.2, 0.85, 0.7)); scorch(cv, 504)
+    r = R(505); top = 200; u = (FOOT - top) / 9.5; sh = top + u * 1.2
+    eyes = []                                                         # (x, y, s, ang, look) filled as we go
+    rg = Layer(506)                                                   # the wheels behind its head: two tilted rings, eyes all round
+    for (rx, ry, tilt) in ((300, 120, 0.35), (280, 110, -0.5)):
+        pts = ring(rg, CX, top + u * 0.4, rx, ry, tilt, 22, (150, 112, 58), (40, 28, 20))
+        for p in pts[::6]: eyes.append((p[0], p[1], 0.85, tilt, (r.uniform(-1, 1) * 0.3, 0.6)))
+    put(cv, rg, shadow=None, rim_rgb=(200, 150, 90), wash=0.06)
+    glow(cv, CX, top + u * 0.4, 300, (255, 170, 80), 0.18)
+    w = Layer(507)                                                    # the flying pair: ragged, ash and bone, raised like a threat
+    for k in (-1, 1): dark_wing(w, (CX + k * u * 0.6, sh + 20), (CX + k * 720, 120), k, 300, r)
+    w.vgrad(100, 700, (1.0, 0.96, 0.92), (0.7, 0.62, 0.6))
+    put(cv, w, rim_rgb=(140, 120, 104), shadow=None, wash=0.08, pool=0.25)
+    for k in (-1, 1):                                                 # eyes in the wings, looking every way, some straight at you
+        for i in range(30):
+            t = r.uniform(0.08, 0.95); x = CX + k * (u * 0.6 + (720 - u * 0.6) * t)
+            y = sh + 20 + (120 - sh - 20) * t - math.sin(t * math.pi) * 50 + r.uniform(30, 220) * (0.5 + 0.7 * t)
+            eyes.append((x, y, r.uniform(0.7, 1.5), r.uniform(-0.4, 0.4), (r.uniform(-1, 1), r.uniform(-1, 1)) if r.random() < 0.6 else (0, 0)))
+    b = Layer(508)                                                    # too tall, too thin: a charred robe, long bony arms
+    robe = [(CX - u * 1.0, sh), (CX - u * 1.1, sh + u * 1.2), (CX - u * 0.9, sh + u * 3), (CX - u * 1.05, FOOT - u * 1.2), (CX - u * 1.5, FOOT),
+            (CX - u * 1.5, FOOT), (CX + u * 1.5, FOOT), (CX + u * 1.5, FOOT), (CX + u * 1.05, FOOT - u * 1.2), (CX + u * 0.9, sh + u * 3),
+            (CX + u * 1.1, sh + u * 1.2), (CX + u * 1.0, sh), (CX, sh - u * 0.1)]
+    b.fill(robe, (78, 44, 40))
+    for i in range(10):                                               # the hem torn into strips
+        x = CX - u * 1.4 + i * u * 0.31; b.fill([(x, FOOT - 6), (x + u * 0.3, FOOT - 6), (x + u * 0.18, FOOT + 10 + r.uniform(0, 12))], (78, 44, 40), smooth=False)
+    for dx in (-0.6, -0.2, 0.25, 0.65): b.stroke([(CX + dx * u * 0.8, sh + u * 1.6), (CX + dx * u * 1.5, FOOT - 8)], 2, (30, 16, 16))
+    hilt = sh + u * 2.3
+    for k in (-1, 1):                                                 # arms: long, thin, the elbows too low
+        b.capsule((CX + k * u * 1.0, sh + u * 0.25), (CX + k * u * 1.25, sh + u * 2.0), u * 0.2, u * 0.15, (96, 56, 50))
+        b.capsule((CX + k * u * 1.25, sh + u * 2.0), (CX + k * u * 0.18, hilt), u * 0.15, u * 0.11, (96, 56, 50))
+        b.stroke([(CX + k * u * 1.1, sh + u * 0.3), (CX + k * u * 1.32, sh + u * 2.0), (CX + k * u * 0.3, hilt - u * 0.05)], 2, (190, 110, 80))
+    for j in range(5):                                                # fingers, grey, far too long, wrapped round the grip
+        for k in (-1, 1):
+            y = hilt - u * 0.15 + j * u * 0.09
+            b.stroke([(CX + k * u * 0.2, y), (CX + k * u * 0.02, y - u * 0.05), (CX - k * u * 0.18, y + u * 0.02), (CX - k * u * 0.24, y + u * 0.12)], u * 0.06, (150, 140, 132))
+    b.light(oval=(CX - u * 0.5, 620, u * 0.6, 300), k=(1.5, 1.25, 1.1), blur=40)
+    b.shade(oval=(CX + u * 0.8, 600, u * 0.6, 380), k=(0.6, 0.55, 0.6), blur=50)
+    put(cv, b, rim_rgb=(120, 60, 50), shadow=None, wash=0.1, pool=0.3)
+    for i in range(16):                                               # eyes on the robe too
+        ex = r.uniform(u * 0.3, u * 1.0) * (1 if i % 2 else -1)
+        eyes.append((CX + ex, r.uniform(sh + u * 3, FOOT - 40), r.uniform(0.6, 1.0), r.uniform(-0.3, 0.3), (0, 0.2)))
+    fire_blade(cv, 509, CX, hilt + u * 0.25, FOOT - 4, w=13)
+    c = Layer(510)                                                    # the face pair, crossed tight over its head, feathers ragged
+    for k in (-1, 1):
+        for i in range(16):
+            t = i / 15; x = CX + k * u * 0.8 - k * u * 2.0 * t; y = sh + u * 0.2 - (u * 3.0) * t
+            feather(c, x, y, math.pi / 2 + k * (1.0 - 0.6 * t) + r.uniform(-0.1, 0.1), u * (1.0 + 0.6 * t), u * 0.34, ASH if i % 2 else (150, 140, 126), (40, 34, 32))
+    put(cv, c, rim_rgb=(160, 140, 120), shadow=(4, 8), wash=0.06, pool=0.2)
+    eyes.append((CX, top + u * 0.95, 2.6, 0.0, (0, 0)))               # between the crossed wings, its one face-eye: on you
+    e = Layer(511)
+    for x, y, s, a, lk in eyes: evil_eye(e, x, y, s, a, lk, open_=1.0 if s > 2 else r.uniform(0.55, 1.0))
+    put(cv, e, shadow=None, cut=False, wash=0.02, pool=0)
+    glow(cv, CX, top + u * 0.95, 60, (255, 200, 60), 0.35)
+    scale_cue(cv, 512)
+    return cv
+
+
+CONCEPTS = {'1': ('seraph', seraph), '2': ('statue', statue), '3': ('light', light), '4': ('guardian', guardian), '5': ('watcher', watcher)}
 
 if __name__ == '__main__':
     pick = sys.argv[1:] or list(CONCEPTS)
@@ -285,6 +396,9 @@ if __name__ == '__main__':
         finish(fn(), os.path.join(OUT, f'concept_{k}_{name}.jpg'), vig=0.6, sepia=0.08)
     ims = [Image.open(os.path.join(OUT, f'concept_{k}_{n}.jpg')) for k, (n, _) in CONCEPTS.items()
            if os.path.exists(os.path.join(OUT, f'concept_{k}_{n}.jpg'))]
+    if '5' in pick:
+        im = Image.open(os.path.join(OUT, 'concept_5_watcher.jpg')); im.crop((660, 40, 1260, 640)).resize((1080, 1080), Image.LANCZOS).save(os.path.join(OUT, 'concept_5_watcher_face.jpg'), quality=92)
+    ims = ims[:4]
     if len(ims) == 4:
         S = Image.new('RGB', (1920, 1080))
         for i, im in enumerate(ims): S.paste(im.resize((960, 540)), ((i % 2) * 960, (i // 2) * 540))
