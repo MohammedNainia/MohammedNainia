@@ -1,0 +1,98 @@
+THEY WANT OUT (Haru #24, SCP series reel 7), adapted from SCP-007 "Abdominal Planet", SCP Wiki, unknown author, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-007 (unknown author), SCP Wiki (scp-wiki.wikidot.com/scp-007), CC BY-SA 3.0."
+The page has no image we use; the man and his planet are our own drawing.
+Target 45 to 52 s. Series end card: RULE 007: NEVER GIVE HIM THE INTERNET. DRAFT 2 (the SCP is the story; Haru only watches), approved by the user.
+Made with the haru-director skill (file opening, the monster is the star, Haru is the eyes, scary first-person POV with the class
+and facts, detailed art, the fate shown on screen, no Haru on the thumbnail) and the jointed Haru puppet (rig/puppet.py).
+
+Lore used (from the article): Euclid; a man of about 25 whose abdominal wall and organs are missing; in their place a sphere of
+soil and water about 60 cm across that never touches him; a near-copy of Earth with continents that match no era; its own
+weather; microscopic life; two intelligent species, at about 15th-century technology, checked weekly; no contact made. He
+needs no food; his name, Social Security and licence numbers exist in no record; he "just woke up one day, and there it was";
+he is friendly, never tries to escape, plays a doctor at chess every week (it doubles as his mental check), and keeps asking
+for a computer with internet. OUR STORY (not in the article, built from its open questions): the people on the planet are
+why he wants the internet. Their technology races ahead week by week; one species wipes out the other; the winners want to
+reach us, and when we refuse they find their own way.
+
+STUDY NOTES: Dr Bob "SCP-007 Abdominal Planet" (4.4M views) opens on the planet's own world: an astronomer tortured for heresy
+shows the king his telescope, and up in the sky is a man staring back. What we take: the people on the planet can look up
+and see us. What we flip: in his story we are the giant they see; in ours, being seen is how it starts.
+
+ONE IDEA: the little world inside him is growing up, and it wants out.
+ENDING FEELING: we said no, and it didn't matter; a civilisation smaller than a cell has reached the site.
+VOICE: scary first-person POV: the doctor who checks the planet every week. Haru is only the eyes: no backstory, no fate of
+her own; every line is about SCP-007.
+THE BOMB: n4 (he only ever asks for the internet) and n5 (their technology is racing: swords to electric light).
+WHAT THE VIEWER KNOWS THAT HARU DOESN'T: from n4 the viewer can guess who the internet is really for.
+MONSTER: the planet and its people: shown in n1 (it turns, a storm crosses it), then the whole planet on screen for every
+change (ships, city lights, the war turning half of it dark, the lights signalling), then its full reach at the end: every
+screen on the site. (User: show the planet itself when we talk about the war, the light and the dark.)
+SOUND SIGNATURE: a low wind and far thunder that seem to come from inside a body; then the hum and click of screens waking.
+
+DESIGN DETAIL (build the art from this list)
+The man (SCP-007): pale, about 25, a kind half-smile, messy brown hair, a white Foundation shirt cut away at the middle; where
+his stomach should be, an open hollow ringed by clean skin, and floating in it, touching nothing, a globe 60 cm across: deep
+blue oceans, two strange brown-green continents, white cloud spirals that move, a thin glowing rim of air; on its night side,
+tiny warm lights.
+His room: a comfortable 10 m cell: a bed, a bookshelf, a lamp, a chess table with two chairs, a camera dome in the corner,
+a steel door. No screens in it.
+The microscope: a lab scope on a wheeled arm over his globe; through it (a round frame): a sailing ship; a walled town; later
+a city grid of yellow lights; later half the globe black, burnt; a hill of tiny telescopes tilted up.
+The file: "SCP-007 / ABDOMINAL PLANET / CLASS: EUCLID", a photo of him smiling, his globe glowing; a records printout with
+"NO MATCH" stamped across his name and numbers; a request form "COMPUTER WITH INTERNET ACCESS" stamped "DENIED", many times.
+The site: a dark control room, a wall of monitors; every monitor wakes on its own and shows the same thing: a small blue globe
+and the words WE SEE YOU, in a font that is not ours.
+Haru: the jointed puppet in her grey coverall and LEVEL 3 badge, only at the microscope and lit by the screens.
+
+ENGLISH (voice/en: Haru Samara X)
+n1   HARU      SCP-007 is a man with a living planet where his stomach should be. Object class: Euclid. And it's learning fast.
+               (frame 0: the SCP file, a photo clipped on; push into the photo until it comes alive: the globe in his hollow turns,
+               a white storm crawls across it, tiny lights on its night side)
+n2   HARU      It has oceans, weather, and two intelligent species. Last year, they had swords.
+               (ECU on the globe: an ocean, clouds, a sailing ship's speck, a walled town)
+n3   HARU      He says he woke up one day, and there it was. He exists in no record.
+               (the records printout: his name and numbers, NO MATCH stamped red)
+n4   HARU      He never tries to leave. He only asks for one thing: the internet.
+               (his room: he sits at the chess table smiling; a stack of request forms, DENIED, DENIED, DENIED)
+n5   HARU      Every week I check his planet under a microscope. Last month, their cities had electric light.
+               (Haru at the scope for a beat, then the WHOLE PLANET fills the frame, turning in his hollow: its night side now
+               crowded with yellow city lights where the walled towns were; a lit grid creeping along every coast)
+n6   HARU      [whispers] This week, half the planet was dark. One species was gone.
+               (the WHOLE PLANET again, turning: one continent's lights go out one by one; flashes and smoke spread across it until
+               half the globe is black and burnt; the other half stays lit. Then through the scope: a hill of telescopes tilting up)
+n7   HARU      [shaky] He smiled and said, "They finished their war. Now they want to meet you."
+               (CU on him, kind, the planet in frame below his face: dark half, lit half; he moves his queen; a glint on the planet)
+n8   HARU      [shaky] That's why he wants the internet. It's not for him.
+               (slow push into the planet's lit half: its city lights blink together in a pattern, like a signal)
+n9   HARU      [whispers] We said no. Tonight, every screen on the site turned on by itself.
+               (the dark control room: the monitors wake one by one, faster; Haru's face lit blue; HOLD)
+n10  HARU      [broken] They found their own way out.
+               (the payoff, slow: every monitor shows the same small blue globe and WE SEE YOU; then the camera in his cell: he looks
+               straight into the lens and waves, his planet glowing. Black. RULE 007: NEVER GIVE HIM THE INTERNET)
+
+DIRECTOR'S PASS
+| Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
+| n1  | what it is, its class, and that it is advancing | "a planet in a man?" | file, the globe turning | file insert, push into photo | paper, wind from inside a body |
+| n2  | there are people on it, and they're primitive | wonder | ocean, a ship, a town | ECU, slow drift | far surf, a bell |
+| n3  | he woke up with it; he exists nowhere | unease | NO MATCH | insert, stamp | printer, stamp thud |
+| n4  | he only wants the internet (bomb 1) | suspicion | DENIED forms, his smile | medium | chess clock, a stamp, again |
+| n5  | their tech is racing (bomb 2) | creep | the lit city | POV through scope | a hum, electric buzz |
+| n6  | a war wiped out a species in a week (the jolt) | fear | the burnt half, the telescopes | POV, hold | silence, far thunder |
+| n7  | they want contact with us | dread | his kind face | CU | a piece set down |
+| n8  | the internet is for them | the chill | the blinking lights | slow push | a soft rhythmic pulse |
+| n9  | they got out anyway | horror | screens waking, her face | wide, then hold on her | clicks and hums, faster |
+| n10 | they can see us | the payoff chill | WE SEE YOU, him waving | slow push, black | one tone, silence |
+
+CHECKLIST
+- Monster in the opening second (the photo comes alive: the globe turns); danger stated by 3 s.        yes
+- The bombs (he only wants the internet; their tech is racing) known before the jolt.                  yes, n4 and n5
+- One early jolt (n6 a species gone), one payoff (n9/n10), dread between; no fake scares.              yes
+- Monster suggested (lights, glints, telescopes) until its full reach (n10, every screen).             yes
+- The SCP is the story; Haru only watches: no backstory, no fate of her own.                           yes
+- Hold on her face, not what she sees: n9.                                                             yes
+- Sound before the scare (screens clicking on before we see them).                                     yes
+- No line describes the picture (n10 says what it means; the picture shows how).                      yes
+- Ending clear without outside lore: n4 plants the internet, n8 says who it's for, n9 to n10 show they got out. yes
+- Thumbnail without Haru: a man's torso, a glowing little Earth where his stomach should be, its night side lit; text
+  "IT WANTS OUT", red SCP-007.
+- Under 55 s: about 135 words; speed up n1 to n5.                                                       check after voicing
