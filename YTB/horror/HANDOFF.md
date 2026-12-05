@@ -139,6 +139,15 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   at the user's request to make people ask what SCP-006 is: a dead leaf in the glowing spring, half of it coming back to life,
   fire creeping in, "DON'T TOUCH IT". spring/ (art/sets.py, art/anim.py, post.py, thumb.py, voice/build.py); title "SCP-006:
   The Water Heals You. So They Burn You. #shorts", 13 tags; https://www.youtube.com/watch?v=jrulE8yG5eA): posted 2026-12-05.
+- They Want Out (Haru #24, 9:16, 54.8 s, paper cut-out; after SCP-007 "Abdominal Planet", unknown author, SCP Wiki, CC BY-SA
+  3.0, credited in the description). The SCP is the story, Haru only watches (user: she is the common thread, not the story).
+  Haru is the doctor who checks his planet weekly: last year swords, last month electric light, this week half the planet dark
+  and one species gone; "They finished their war. Now they want to meet you"; that's why he wants the internet; we said no;
+  every screen on the site turned on by itself: WE SEE YOU; his cell camera: he waves. RULE 007: NEVER GIVE HIM THE INTERNET.
+  New: the planet is painted live in code (planet/art/planet.py: turning globe, clouds, day and night, city lights, a war that
+  burns a continent, lights that signal). New director rule: the file shows a Safe / Euclid / Keter danger scale, the class
+  lit with a marker ring on its word. planet/ (art/sets.py, art/planet.py, art/anim.py, post.py, thumb.py, voice/build.py);
+  title "SCP-007: A Whole World Lives Inside This Man. And It Wants Out. #shorts", 13 tags; https://www.youtube.com/watch?v=AurryW45oPE): posted 2026-12-05.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
