@@ -198,3 +198,7 @@ Then check:
   them: a row of flat black silhouettes with no faces, only glowing white slit eyes and white grins, in a grey boardroom,
   greedy and pleased with themselves, holding up the anomaly they keep for themselves. Our own drawing in this style, not a
   copy of any video's frame. (User, 2026-12-04, from an SCP Explained frame.)
+- **The object class is shown on a danger scale.** The SCP file in the opening always carries three boxes under the class
+  line: SAFE (green), EUCLID (amber), KETER (red), all dim. On the word that names the class in n1, that box lights up with a
+  soft glow and a hand-drawn ring (a marker squeak), so viewers learn the scale and see where this SCP sits.
+  (User, 2026-12-05.)

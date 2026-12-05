@@ -46,8 +46,11 @@ Haru: the jointed puppet in her grey coverall and LEVEL 3 badge, only at the mic
 
 ENGLISH (voice/en: Haru Samara X)
 n1   HARU      SCP-007 is a man with a living planet where his stomach should be. Object class: Euclid. And it's learning fast.
-               (frame 0: the SCP file, a photo clipped on; push into the photo until it comes alive: the globe in his hollow turns,
-               a white storm crawls across it, tiny lights on its night side)
+               (frame 0: the SCP file, a photo clipped on, and under the class line a DANGER SCALE of three boxes: SAFE (green),
+               EUCLID (amber), KETER (red), all dim; on the word "Euclid" the EUCLID box lights up amber with a soft glow and a
+               ring is drawn round it (a marker squeak), so the viewer learns the scale and where this one sits; then push into
+               the photo until it comes alive: the globe in his hollow turns, a white storm crawls across it, tiny lights on its
+               night side)
 n2   HARU      It has oceans, weather, and two intelligent species. Last year, they had swords.
                (ECU on the globe: an ocean, clouds, a sailing ship's speck, a walled town)
 n3   HARU      He says he woke up one day, and there it was. He exists in no record.
