@@ -148,6 +148,17 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   burns a continent, lights that signal). New director rule: the file shows a Safe / Euclid / Keter danger scale, the class
   lit with a marker ring on its word. planet/ (art/sets.py, art/planet.py, art/anim.py, post.py, thumb.py, voice/build.py);
   title "SCP-007: A Whole World Lives Inside This Man. And It Wants Out. #shorts", 13 tags; https://www.youtube.com/watch?v=AurryW45oPE): posted 2026-12-05.
+- SCP-001 The Gate Guardian (first LONG-FORM video, 16:9 1920x1080, 9:14, no Haru; after "Dr Clef's Proposal", DrClef,
+  SCP Wiki, CC BY-SA 3.0, credited in the description). Only SCP-001, told in 7 chapters + cold open + ending, RULE 001 card.
+  Narrator: Artlist "Spuds Oxley - Grandpa" (chosen by the user from 14 male tests). The giant is a new design, "the Watcher"
+  (eyed seraph: ragged ash wings full of bloodshot slit eyes, crossed face wings with one big eye, rings of eyes, charred robe,
+  long grey fingers, sword of fire), red sky kept by the user; everything else repainted to match the Shorts (puppet people
+  from art/folk.py, muted palette, the Shorts' finish). Full animation: 62 shots, 104 eyes that blink and look on their own.
+  Sound: user disliked code-made sounds; Artlist plan has no SFX, so 40 real recordings from Pixabay (sfx/SOURCES.md).
+  scp001_long/ (script.txt, shotlist.txt, voice/lines.py + build.py, art/concepts.py, giant.py, folk.py, sets.py, anim.py,
+  render.py, post.py, thumb.py). Thumbnail: Artlist Nano Banana 2 from our Watcher as reference, throne pose after the Solo
+  Leveling statue scene, crowd at its feet, text SAVIOR / OR EXECUTIONER? (user picked E). Title "SCP-001 The Gate Guardian:
+  Savior or Executioner? (SCP Explained)", 20 tags, chapters in the description. https://www.youtube.com/watch?v=B9UxugAhSuc: posted 2026-12-06.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
