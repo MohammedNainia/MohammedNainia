@@ -1,0 +1,82 @@
+SCP-002 THE LIVING ROOM: animated shot list  (16:9, about 6 min, paper cut-out, full animation)
+DRAFT 1. Times come later from the voice (voice/layout_en.json). Sets are in art/sets.py.
+
+Movement rules for this episode (from the retention research, to fix the repetition of episode 1):
+- A new picture for every sentence. Nothing holds longer than about 7 s; scary beats cut every 2-4 s.
+- Never the same camera move twice in a row. Moves: PUSH (slow push-in), PULL (pull-back reveal), TRACK (sideways past
+  foreground pieces, with parallax), TILT (up or down), POV (hand-held, first person), LOCK (locked-off, the world moves),
+  WHIP (fast pan to the next thing), RACK (blur shifts from foreground to background).
+- The room is always alive: the walls breathe, veins pulse, faces push out and sink, lamps and the TV flicker, the bulb
+  swings, the finger-plant curls, curtains stir, the beanbag eye blinks.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (counter, list, stamp, redaction).
+- Big re-hooks at about 0:00 (the room), 3:00 (seven people, fourteen things) and 5:20 (the ship). Silence 2 s before each.
+- The ending is abrupt: last line, RULE card, end screen.
+
+ID   MOVE   SET          PICTURE / ANIMATION
+---- ------ ------------ -----------------------------------------------------------------------------------------------
+COLD OPEN
+a01  LOCK   containment  Black, then the hatch in the flesh. The wheel turns by itself. A line of lamplight at the seal.
+a02  POV    room         Through the hatch: the room, warm, hand-held. Walls breathe. (lamp, rug, TV, chair named as we pass)
+a03  PUSH   room         The window. Slow push. The figure under the street lamp is there.
+a04  PULL   containment  Outside: the growth from the side. No window anywhere. A face pushes out of the skin and sinks.
+a05  GRAPH  file         "7" counter: 1, 2, 3 ... 7 PERSONNEL MISSING, one tick per beat.
+a06  TRACK  room         Track past the armchair and beanbag: everything a little more comfortable. The beanbag eye opens.
+a07  TITLE  file         SCP-002 THE LIVING ROOM, stamped.
+
+CH1 THE CRATER
+b01  TILT   crater       Night hills of northern Portugal, village lights. Tilt up: a streak of fire crosses the sky.
+b02  LOCK   crater       Impact: white flash, shake, dust. The crater smokes.
+b03  PUSH   crater       The cracked rock shell. Inside the crack: flesh, wet, a vein pulses.
+b04  TRACK  crater       The farmer with a lantern comes over the rise, sees it, drops the lantern, runs.
+b05  INSERT inserts      A Geiger counter in a gloved hand: the needle climbs, clicks.
+b06  WHIP   crater       Whip back to the crater: faint green shimmer over it (radiation).
+
+CH2 THE VILLAGE
+c01  PULL   village      Dusk. Soldiers in grey round a huge crate. Pull back to the village behind.
+c02  PUSH   village      General Mulhausen, arms crossed. He nods.
+c03  LOCK   village      A village man walks up the ramp into the crate. The door shuts. Then a second. Then a third.
+c04  INSERT inserts      The crate door's lock: nobody opens it from inside.
+c05  TRACK  village      The village. Lit windows go dark, one after another (a third of them). No people shown.
+c06  RACK   village      Two soldiers by the hatch in the foreground, sharp. A third turns. Blur: they are gone.
+c07  POV    room         Inside: new furniture grows in, piece by piece (fade/scale in). It starts to look like a flat.
+c08  LOCK   ship         Men in hazmat suits loading the crate onto a freight ship at the dock.
+
+CH3 THE ROOM
+d01  PUSH   inserts      The iron hatch, like a submarine's. The wheel turns.
+d02  POV    room         Step in: a cheap little flat. One room.
+d03  PUSH   room         The window, the view. Hold.
+d04  PULL   containment  Outside again: no window. (match cut: window square -> bare skin in the same place)
+d05  INSERT inserts      Match cut: a normal armchair -> the bone armchair.
+d06  TRACK  room         The chair's ribs. The rug: braids in every hair colour.
+d07  INSERT inserts      DNA chart: four lanes, four different people. Lanes keep adding.
+
+CH4 THE FURNITURE
+e01  GRAPH  file         The clipboard. Items tick off as each appears in the room (cut between them):
+e02  ..     room         two lamps (flicker on) / rug / TV (static) / radio (dial turns) / beanbag
+e03  ..     room         three books (one opens: unreadable writing) / four toys (the ball rolls on its own) / plant curls
+e04  GRAPH  file         Seven missing vs fourteen things: the counter and the list side by side. Silence.  (re-hook 3:00)
+e05  LOCK   inserts      A lab rat on the room's floor, sniffing. Unharmed. An ape at the hatch, calm.
+e06  LOCK   inserts      A covered body on a gurney rolled in, rolled out. Nothing.
+e07  PUSH   room         The empty armchair, facing us. The beanbag eye opens. "It wants guests."
+
+CH5 THE RULES
+f01  TRACK  containment  The cables, thick, plugged in. A soft hum. Lights on the plugs pulse slowly.
+f02  INSERT inserts      A power gauge: CHARGING. The bar creeps.
+f03  LOCK   containment  Power cut: black, red alarm light. The blast door slams. Running feet.
+f04  LOCK   containment  Power back: X-ray and UV strobes, white and violet flashes, the growth in silhouette.
+f05  TRACK  containment  Two researchers walk towards it, holding hands.
+f06  INSERT inserts      Gloves gripping gloves. One hand loosens; the other grips harder.
+f07  POV    containment  Their view: the growth drifts, blurs, the hatch seems closer than it is.
+
+CH6 THE MULHAUSEN INCIDENT
+g01  PULL   ship         The ship at night on a black sea. The crate in the hold. Waves in front (parallax).  (re-hook)
+g02  GRAPH  file         The report. Two full black bars type over the text.
+g03  PUSH   file         TERMINATED stamp over Mulhausen's photo.
+g04  LOCK   file         Level 3 / Level 4 badges: two signatures needed.
+g05  PUSH   file         THE MULHAUSEN INCIDENT stamp. Nothing else.
+g06  LOCK   ship         The empty ship drifting. One porthole lit, warm, like a lamp.
+
+ENDING
+h01  LOCK   containment  The hatch, outside. Lamplight through the gap. Faint radio.
+h02  PUSH   room         Last push into the window. The figure is closer to the glass now.
+h03  CARD   file         Black. RULE 002: NEVER ENTER ALONE. NEVER LET GO OF THEIR HAND. End screen.

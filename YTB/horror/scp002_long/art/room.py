@@ -20,6 +20,11 @@ FLESH, FLESH_D, FLESH_L = (156, 98, 92), (104, 58, 60), (196, 140, 124)
 VEIN, VEIN_L = (82, 26, 48), (120, 52, 74)
 BONE, BONE_D, BONE_L = (206, 190, 156), (150, 132, 100), (232, 222, 196)
 HAIRS = [(30, 24, 22), (64, 42, 30), (110, 74, 44), (186, 150, 96), (150, 146, 140), (120, 46, 30)]
+ROOM_LIGHTS = [(560, 350, 260, 1.0, (255, 170, 120)), (1790, 690, 220, 0.85, (255, 170, 120)), (1124, 550, 200, 0.7, (150, 210, 190)), (800, 400, 130, 0.35, (200, 210, 255)),
+               (1110, 200, 160, 0.55, (255, 220, 150)), (1300, 960, 260, 0.35, (255, 170, 140)), (960, 760, 380, 0.25, (255, 180, 150))]
+ROOM_AMB = 0.24
+OUT_LIGHTS = [(1060, 160, 460, 0.55, (255, 240, 230)), (1010, 560, 260, 0.35, (255, 190, 140)), (170, 60, 300, 0.7, (255, 60, 50))]
+OUT_AMB = 0.42
 VP = (960, 470)                                                        # the vanishing point
 BW = (600, 200, 1320, 740)                                             # the back wall
 
@@ -117,18 +122,21 @@ def stitches(lay, pts, w=1.6, col=(40, 24, 24)):
             x, y = x0 + (x1 - x0) * t, y0 + (y1 - y0) * t; lay.stroke([(x - nx, y - ny), (x + nx, y + ny)], w, col, taper=False)
 
 
-def light_map(cv, lights, ambient=0.38):
-    """darken the whole room, then let lamp pools back in (x, y, radius, strength, rgb tint)"""
+def lmap(lights, ambient=0.38):
+    """the light over the whole canvas at 2x: ambient, plus lamp pools (x, y, radius, strength, rgb tint)"""
     yy, xx = np.mgrid[0:HS, 0:WS].astype(np.float32) / SS
     L = np.full((HS, WS, 3), ambient, np.float32)
     for x, y, rad, s, tint in lights:
         g = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * rad ** 2))[..., None] * s
         L += g * np.array(tint, np.float32) / 255
-    cv *= np.clip(L, 0, 1.25)
+    return np.clip(L, 0, 1.25)
+
+
+def light_map(cv, lights, ambient=0.38): cv *= lmap(lights, ambient)
 
 
 # ---------------------------------------------------------------- INSIDE
-def inside():
+def inside(faces=True):
     cv = background((60, 34, 36), (40, 24, 26), 21, blotch=0.1)
     x0, y0, x1, y1 = BW
     left = [(-20, -20), (x0, y0), (x0, y1), (-20, 1100)]; right = [(1940, -20), (x1, y0), (x1, y1), (1940, 1100)]
@@ -154,14 +162,14 @@ def inside():
         veins(w, poly, 26 if poly is not back else 18, seed + 200)
         if poly is left: w.hatch(pts=[(-20, -20), (300, 100), (300, 960), (-20, 1100)], strength=0.18, gap=9); w.shade(pts=[(-20, -20), (200, 60), (200, 1000), (-20, 1100)], k=(0.55, 0.5, 0.55), blur=60)
         if poly is right: w.shade(pts=[(1940, -20), (1720, 60), (1720, 1000), (1940, 1100)], k=(0.55, 0.5, 0.55), blur=60)
-        if poly is back:
+        if poly is back and faces:
             for fx, fy, s, scr in ((700, 640, 0.9, True), (1000, 270, 0.75, False), (1240, 330, 1.0, True), (640, 300, 0.6, False)):
                 face_in_wall(w, fx, fy, s, scr)
-        if poly is ceil: face_in_wall(w, 1180, 96, 1.5, True); face_in_wall(w, 420, 60, 0.9, False); hand_in_wall(w, 760, 110, 1.2, 2.6)
-        if poly is back: hand_in_wall(w, 1180, 300, 0.9, 0.2); face_in_wall(w, 960, 560, 0.7, True)
-        if poly is right:
+        if poly is ceil and faces: face_in_wall(w, 1180, 96, 1.5, True); face_in_wall(w, 420, 60, 0.9, False); hand_in_wall(w, 760, 110, 1.2, 2.6)
+        if poly is back and faces: hand_in_wall(w, 1180, 300, 0.9, 0.2); face_in_wall(w, 960, 560, 0.7, True)
+        if poly is right and faces:
             face_in_wall(w, 1460, 300, 1.25, True); hand_in_wall(w, 1700, 500, 1.4, 0.3); hand_in_wall(w, 1390, 640, 1.0, -0.2)
-        if poly is left: face_in_wall(w, 420, 400, 1.3, True); hand_in_wall(w, 240, 560, 1.5, -0.4)
+        if poly is left and faces: face_in_wall(w, 420, 400, 1.3, True); hand_in_wall(w, 240, 560, 1.5, -0.4)
         put(cv, w, shadow=None, cut=False, wash=0.12, pool=0)
     # the room's corners: soft dark creases, like folds of skin
     cr_ = Layer(44)
@@ -207,9 +215,11 @@ def inside():
     v.fill([(wx0, wy1), (wx0, 430), (740, 430), (740, 410), (790, 380), (840, 410), (840, 440), (wx1, 440), (wx1, wy1)], (50, 48, 58), smooth=False)
     v.fill([(805, 450), (822, 450), (822, 472), (805, 472)], (250, 220, 150), smooth=False)    # one lit window across the street
     v.stroke([(760, wy1), (760, 450)], 2, (40, 38, 46), taper=False); v.oval(760, 448, 5, 5, (255, 236, 180))
-    v.fill([(772, 500), (774, 470), (770, 462), (776, 456), (784, 456), (790, 462), (786, 470), (788, 500)], (18, 16, 20))
-    v.oval(780, 452, 6, 7, (226, 220, 210)); v.dot(778, 451, 0.9, INK); v.dot(783, 451, 0.9, INK)
     put(cv, v, shadow=None, cut=False, wash=0.05, pool=0)
+    fg = Layer(53)                                                      # someone under the street lamp, looking in
+    fg.fill([(772, 500), (774, 470), (770, 462), (776, 456), (784, 456), (790, 462), (786, 470), (788, 500)], (18, 16, 20))
+    fg.oval(780, 452, 6, 7, (226, 220, 210)); fg.dot(778, 451, 0.9, INK); fg.dot(783, 451, 0.9, INK)
+    put(cv, fg, shadow=None, cut=False, wash=0.02, pool=0)
     glow(cv, 760, 448, 18, (255, 220, 160), 0.6)
     fr = Layer(51)
     for (a, b) in (((wx0 - 10, wy0 - 10), (wx1 + 10, wy0 - 10)), ((wx0 - 10, wy1 + 10), (wx1 + 10, wy1 + 10)),
@@ -219,15 +229,16 @@ def inside():
             t0, t1 = i / n, (i + 0.92) / n
             bone_stick(fr, (a[0] + (b[0] - a[0]) * t0, a[1] + (b[1] - a[1]) * t0), (a[0] + (b[0] - a[0]) * t1, a[1] + (b[1] - a[1]) * t1), 4.2)
     put(cv, fr, rim_rgb=(90, 70, 60), shadow=(3, 5), wash=0.05)
-    cu = Layer(52); r = R(52)
-    cu.stroke([(wx0 - 60, wy0 - 30), (wx1 + 60, wy0 - 30)], 5, BONE_D, taper=False)
+    rod = Layer(55); rod.stroke([(wx0 - 60, wy0 - 30), (wx1 + 60, wy0 - 30)], 5, BONE_D, taper=False); put(cv, rod, rim_rgb=(70, 50, 44), shadow=(3, 5))
+    r = R(52)
     for side, xs in ((-1, np.linspace(wx0 - 56, wx0 + 30, 40)), (1, np.linspace(wx1 - 30, wx1 + 56, 40))):
+        cu = Layer(52 if side < 0 else 54)
         for x in xs:
             c = HAIRS[int(r.integers(0, 3))]; pts = [(x, wy0 - 28)]
             for k in range(1, 9): pts.append((x + side * (k * 1.5) + r.normal(0, 2.5), wy0 - 28 + k * 42))
             cu.stroke(pts, r.uniform(2.0, 3.6), c)
         cu.stroke([(xs.mean() - 40, wy0 + 230), (xs.mean() + 40, wy0 + 236)], 5, (150, 40, 40))   # tied back with a red ribbon
-    put(cv, cu, rim_rgb=(70, 50, 44), shadow=(4, 6), wash=0.04)
+        put(cv, cu, rim_rgb=(70, 50, 44), shadow=(4, 6), wash=0.04)
 
     # the TV on a low cabinet of jawbones, the radio on top, three skin books
     tv = Layer(60)
@@ -239,12 +250,13 @@ def inside():
     tv.oval(1206, 520, 7, 7, (90, 70, 60)); tv.oval(1206, 548, 7, 7, (90, 70, 60))
     rr = R(61)
     for _ in range(260): tv.dot(rr.uniform(1062, 1188), rr.uniform(494, 610), 0.9, (120, 140, 128) if rr.random() < 0.5 else (24, 30, 28))
-    tv.oval(1124, 552, 28, 38, (96, 112, 104)); tv.light(oval=(1116, 538, 16, 20), k=(1.15, 1.15, 1.1), blur=6)          # a face pressed to the glass
-    for k in (-1, 1): tv.oval(1124 + k * 10, 542, 7, 7, (10, 12, 12))
-    tv.oval(1124, 572, 7, 11, (16, 20, 18)); tv.stroke([(1120, 556), (1124, 562), (1128, 556)], 1.2, (60, 70, 66))
+    tf = Layer(63)
+    tf.oval(1124, 552, 28, 38, (96, 112, 104)); tf.light(oval=(1116, 538, 16, 20), k=(1.15, 1.15, 1.1), blur=6)          # a face pressed to the glass
+    for k in (-1, 1): tf.oval(1124 + k * 10, 542, 7, 7, (10, 12, 12))
+    tf.oval(1124, 572, 7, 11, (16, 20, 18)); tf.stroke([(1120, 556), (1124, 562), (1128, 556)], 1.2, (60, 70, 66))
     for k in (-1, 1):
-        hx_, hy_ = 1124 + k * 44, 560; tv.oval(hx_, hy_, 10, 12, (96, 112, 104))
-        for f in range(4): tv.capsule((hx_ - 7 + f * 4.5, hy_ - 8), (hx_ - 10 + f * 6.5, hy_ - 26 + abs(f - 1.5) * 3), 2.6, 2.2, (96, 112, 104))
+        hx_, hy_ = 1124 + k * 44, 560; tf.oval(hx_, hy_, 10, 12, (96, 112, 104))
+        for f in range(4): tf.capsule((hx_ - 7 + f * 4.5, hy_ - 8), (hx_ - 10 + f * 6.5, hy_ - 26 + abs(f - 1.5) * 3), 2.6, 2.2, (96, 112, 104))
     tv.shade(oval=(1124, 552, 70, 64), k=(1.25, 1.3, 1.28), blur=18)
     tv.stroke([(1090, 470), (1060, 420)], 2.4, BONE_D); tv.stroke([(1170, 470), (1206, 414)], 2.4, BONE_D)    # rabbit ears: two finger bones
     tv.fill([(1062, 420), (1170, 420), (1172, 470), (1060, 470)], (120, 84, 64), smooth=False)           # the radio, cased in leather
@@ -253,6 +265,7 @@ def inside():
     for i, (c, h) in enumerate((((120, 70, 64), 40), ((150, 104, 86), 34), ((96, 60, 58), 44))):            # three books bound in skin
         bx = 1236 + i * 0; by = 636 - i * 12
     put(cv, tv, rim_rgb=(80, 64, 56), shadow=(5, 8))
+    put(cv, tf, shadow=None, cut=False, wash=0.02, pool=0)
     bk = Layer(62)
     for i, (c, w_) in enumerate((((120, 70, 64), 74), ((158, 112, 94), 66), ((96, 58, 58), 70))):
         y = 636 - i * 14; bk.fill([(1260 - w_ / 2, y), (1260 + w_ / 2, y + 2), (1262 + w_ / 2, y + 14), (1258 - w_ / 2, y + 12)], c, smooth=False)
@@ -299,17 +312,20 @@ def inside():
     put(cv, rg, rim_rgb=(60, 44, 36), shadow=(3, 6), wash=0.04)
 
     # four children's toys on the rug: a stitched skin bear with teeth for eyes, a doll with real hair, a ball, a block
-    ty = Layer(100)
+    ty = Layer(101)
     bx, by = 760, 880                                                   # the bear
     ty.oval(bx, by, 34, 40, (176, 122, 104)); ty.oval(bx, by - 52, 28, 26, (176, 122, 104))
     for k in (-1, 1): ty.oval(bx + k * 22, by - 74, 10, 10, (176, 122, 104)); ty.oval(bx + k * 30, by + 10, 12, 18, (176, 122, 104)); ty.oval(bx + k * 18, by + 40, 14, 10, (176, 122, 104))
     for k in (-1, 1): ty.fill([(bx + k * 10 - 4, by - 58), (bx + k * 10 + 4, by - 58), (bx + k * 10 + 3, by - 47), (bx + k * 10 - 3, by - 47)], BONE_L)   # two molars
     stitches(ty, [(bx, by - 30), (bx, by + 30)], 1.2); ty.stroke([(bx - 8, by - 40), (bx + 8, by - 40)], 1.4, INK)
+    put(cv, ty, rim_rgb=(80, 60, 50), shadow=(3, 6)); ty = Layer(102)
     dx, dy = 1030, 870                                                  # the doll, face down, real hair
     ty.oval(dx, dy, 18, 40, (110, 90, 120)); ty.oval(dx, dy - 50, 20, 20, (230, 210, 196))
     for i in range(18): ty.stroke([(dx - 16 + i * 2, dy - 66), (dx - 30 + i * 3, dy - 20 + (i % 3) * 6)], 1.4, HAIRS[3])
     ty.oval(dx - 4, dy - 48, 4, 3, INK)
+    put(cv, ty, rim_rgb=(80, 60, 50), shadow=(3, 6)); ty = Layer(103)
     ty.oval(1120, 920, 22, 22, (170, 60, 50)); ty.stroke([(1100, 914), (1140, 914)], 2, (210, 190, 160))       # the ball
+    put(cv, ty, rim_rgb=(80, 60, 50), shadow=(3, 6)); ty = Layer(104)
     ty.fill([(880, 930), (924, 926), (928, 964), (882, 968)], (196, 176, 130), smooth=False)                    # the block
     put(cv, ty, rim_rgb=(80, 60, 50), shadow=(3, 6))
 
@@ -333,14 +349,16 @@ def inside():
     bb.light(oval=(bx - 90, by - 50, 80, 50), k=(1.15, 1.1, 1.05), blur=20)
     stitches(bb, [(bx - 150, by - 40), (bx - 40, by - 100), (bx + 100, by - 70), (bx + 170, by + 20)], 1.4)
     bb.oval(bx - 30, by + 40, 6, 4, (100, 54, 52))
+    veins(bb, [(bx - 180, by + 100), (bx - 190, by + 10), (bx - 130, by - 80), (bx + 110, by - 80), (bx + 180, by), (bx + 180, by + 100)], 7, 121, w=2.4)
+    put(cv, bb, rim_rgb=(90, 64, 56), shadow=(6, 10))
+    bb = Layer(122)
     ex_, ey_ = bx + 70, by + 10
     bb.fill([(ex_ - 40, ey_), (ex_ - 14, ey_ - 14), (ex_ + 16, ey_ - 14), (ex_ + 40, ey_), (ex_ + 14, ey_ + 12), (ex_ - 14, ey_ + 12)], (222, 206, 192))
     for a in (-0.4, 0.3, 2.8, 3.5): bb.stroke([(ex_ + 30 * math.cos(a), ey_ + 8 * math.sin(a)), (ex_ + 16 * math.cos(a), ey_ + 4 * math.sin(a))], 0.9, (180, 40, 40))
     bb.oval(ex_ - 8, ey_ - 1, 11, 11, (70, 90, 70)); bb.oval(ex_ - 8, ey_ - 1, 5, 5, (8, 6, 6)); bb.dot(ex_ - 11, ey_ - 4, 1.6, (255, 250, 240))
     bb.stroke([(ex_ - 42, ey_), (ex_ - 14, ey_ - 16), (ex_ + 16, ey_ - 16), (ex_ + 42, ey_)], 2.4, (60, 28, 30))
     for i in range(9): bb.stroke([(ex_ - 30 + i * 7.5, ey_ - 15 + abs(i - 4) * 1.5), (ex_ - 34 + i * 8.5, ey_ - 24 + abs(i - 4) * 1.5)], 1.0, (30, 20, 20))
-    veins(bb, [(bx - 180, by + 100), (bx - 190, by + 10), (bx - 130, by - 80), (bx + 110, by - 80), (bx + 180, by), (bx + 180, by + 100)], 7, 121, w=2.4)
-    put(cv, bb, rim_rgb=(90, 64, 56), shadow=(6, 10))
+    put(cv, bb, shadow=None, cut=False, wash=0.02, pool=0)
 
     # lamp 2: a small table lamp on a vertebra stool next to the beanbag
     l2 = Layer(130); lx, ly = 1790, 760
@@ -353,10 +371,6 @@ def inside():
     h = Layer(140); hx, hy = 1520, 560
     h.oval(hx, hy, 70, 150, (70, 68, 66)); h.oval(hx, hy, 56, 128, (96, 92, 86))
     for a in np.linspace(0, 2 * math.pi, 18, endpoint=False): h.oval(hx + 63 * math.cos(a), hy + 139 * math.sin(a), 3.2, 4.4, (140, 134, 124))
-    h.oval(hx, hy, 8, 16, (50, 46, 44))
-    for a in np.linspace(0, math.pi, 3, endpoint=False):
-        h.stroke([(hx + 34 * math.cos(a), hy + 76 * math.sin(a)), (hx - 34 * math.cos(a), hy - 76 * math.sin(a))], 5, (60, 56, 52), taper=False)
-    h.stroke([(hx + 34 * math.cos(t), hy + 76 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 30)], 5, (60, 56, 52), taper=False)
     h.shade(oval=(hx + 20, hy + 20, 60, 140), k=(0.6, 0.6, 0.62), blur=20)
     rh = R(141)
     for i in range(7):                                                  # fingernail scratches, in fours, on the iron
@@ -364,6 +378,12 @@ def inside():
         for j in range(4): h.stroke([(sx + j * 6, sy), (sx + j * 6 + 6, sy + L * 0.5), (sx + j * 6 + 4, sy + L)], 1.6, (176, 150, 140))
     for i in range(5): h.stroke([(hx - 50 + i * 22, hy + 150), (hx - 52 + i * 22 + rh.normal(0, 4), hy + 230)], 2.2, (110, 30, 36))   # old streaks under it
     put(cv, h, rim_rgb=(50, 46, 44), shadow=(4, 7))
+    hw = Layer(142)                                                     # the wheel, on its own so it can turn
+    hw.oval(hx, hy, 8, 16, (50, 46, 44))
+    for a in np.linspace(0, math.pi, 3, endpoint=False):
+        hw.stroke([(hx + 34 * math.cos(a), hy + 76 * math.sin(a)), (hx - 34 * math.cos(a), hy - 76 * math.sin(a))], 5, (60, 56, 52), taper=False)
+    hw.stroke([(hx + 34 * math.cos(t), hy + 76 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 30)], 5, (60, 56, 52), taper=False)
+    put(cv, hw, rim_rgb=(50, 46, 44), shadow=(2, 3))
 
     cd = Layer(150); cx_, top_ = 1110, -10
     pts = [(cx_, top_), (cx_ + 6, 60), (cx_ - 4, 120), (cx_, 176)]
@@ -375,7 +395,7 @@ def inside():
     put(cv, cd, rim_rgb=(80, 60, 50), shadow=(5, 9))
 
     # light: dim room, a sick warm pool from each lamp, cold flicker from the TV
-    light_map(cv, [(560, 350, 260, 1.0, (255, 170, 120)), (1790, 690, 220, 0.85, (255, 170, 120)), (1124, 550, 200, 0.7, (150, 210, 190)), (800, 400, 130, 0.35, (200, 210, 255)), (1110, 200, 160, 0.55, (255, 220, 150)), (1300, 960, 260, 0.35, (255, 170, 140)), (960, 760, 380, 0.25, (255, 180, 150))], ambient=0.24)
+    light_map(cv, ROOM_LIGHTS, ambient=ROOM_AMB)
     glow(cv, 560, 350, 70, (255, 190, 130), 0.55); glow(cv, 1790, 690, 60, (255, 190, 130), 0.5); glow(cv, 1124, 550, 60, (170, 230, 210), 0.35); glow(cv, 1110, 198, 40, (255, 230, 160), 0.6)
     return cv
 
@@ -426,14 +446,16 @@ def outside():
     h = Layer(230); hx, hy = 1010, 560                                  # the hatch: iron, sunk into the flesh, the skin grown over its rim
     h.oval(hx, hy, 112, 128, (110, 66, 64)); h.oval(hx, hy, 96, 110, (70, 68, 66)); h.oval(hx, hy, 80, 92, (98, 94, 88))
     for a in np.linspace(0, 2 * math.pi, 20, endpoint=False): h.oval(hx + 88 * math.cos(a), hy + 101 * math.sin(a), 3.6, 3.6, (140, 134, 124))
-    h.stroke([(hx + 50 * math.cos(t), hy + 56 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 30)], 7, (56, 52, 50), taper=False)
-    for a in np.linspace(0, math.pi, 3, endpoint=False): h.stroke([(hx + 50 * math.cos(a), hy + 56 * math.sin(a)), (hx - 50 * math.cos(a), hy - 56 * math.sin(a))], 6, (56, 52, 50), taper=False)
-    h.oval(hx, hy, 10, 10, (40, 38, 36))
     for a in np.linspace(0.3, 2.9, 7): h.stroke([(hx + 112 * math.cos(a), hy + 128 * math.sin(a)), (hx + 96 * math.cos(a + 0.05), hy + 110 * math.sin(a + 0.05))], 5, FLESH_L)   # skin creeping over the rim
     h.stroke([(hx - 60, hy + 6), (hx - 96, hy + 4)], 3, (255, 200, 140), taper=False)                         # a crack of lamp light at the seal
     h.shade(oval=(hx + 40, hy + 40, 90, 100), k=(0.65, 0.62, 0.62), blur=24)
     for k in range(4): h.stroke([(hx - 30 + k * 18, hy + 120), (hx - 32 + k * 18, hy + 160 + k * 22)], 3.4, (110, 26, 34)); h.dot(hx - 32 + k * 18, hy + 162 + k * 22, 4, (110, 26, 34))
     put(cv, h, rim_rgb=(60, 56, 54), shadow=(4, 7))
+    hw = Layer(232)                                                     # the wheel, on its own so it can turn
+    hw.stroke([(hx + 50 * math.cos(t), hy + 56 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 30)], 7, (56, 52, 50), taper=False)
+    for a in np.linspace(0, math.pi, 3, endpoint=False): hw.stroke([(hx + 50 * math.cos(a), hy + 56 * math.sin(a)), (hx - 50 * math.cos(a), hy - 56 * math.sin(a))], 6, (56, 52, 50), taper=False)
+    hw.oval(hx, hy, 10, 10, (40, 38, 36))
+    put(cv, hw, rim_rgb=(60, 56, 54), shadow=(2, 3))
     pd = Layer(231); pd.oval(hx, HZ_ + 50, 120, 16, (90, 20, 28)); put(cv, pd, shadow=None, cut=False, wash=0.05, pool=0.3)
     glow(cv, hx - 80, hy + 5, 40, (255, 190, 130), 0.35)
 
@@ -452,7 +474,7 @@ def outside():
                  hair='hood', hair_c=(210, 206, 188), face='afraid', look=look, collar=False, **hand).draw(pp)
     put(cv, pp, rim_rgb=(140, 136, 124), shadow=(5, 9))
 
-    light_map(cv, [(1060, 160, 460, 0.55, (255, 240, 230)), (1010, 560, 260, 0.35, (255, 190, 140)), (170, 60, 300, 0.7, (255, 60, 50))], ambient=0.42)
+    light_map(cv, OUT_LIGHTS, ambient=OUT_AMB)
     glow(cv, 170, 60, 40, (255, 70, 60), 0.7)
     return cv
 
