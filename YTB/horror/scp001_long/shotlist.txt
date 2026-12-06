@@ -1,0 +1,89 @@
+SCP-001 THE GATE GUARDIAN: animated shot list  (16:9, 9:14, paper cut-out, full animation)
+DRAFT 1, for approval. Times are from voice/layout_en.json. The Watcher is the approved giant (art/giant.py).
+Every shot moves: camera (push, pan, tilt, shake), pieces (wings, rings, fire, eyes blinking and turning),
+and the world (wind, sand, dust, smoke, sparks). SFX: real recordings from the Artlist library only, no code-made sounds.
+
+ID   TIME         PICTURE / ANIMATION                                                              SFX (Artlist)
+---- ------------ -------------------------------------------------------------------------------- ---------------------------
+COLD OPEN
+s01  0.0-2.5      Black. A red LEVEL 5 CLEARANCE stamp slams in, a cursor blinks.                  stamp thud, low drone
+s02  2.5-8.3      Night desert, two rivers glinting. Slow push towards a red glow on the horizon.  desert wind
+s03  8.3-12.1     Tilt up the blade of fire from its point in the sand to the hands on the hilt.  fire roar, crackle
+s04  12.1-17.7    The face wings, the one big eye shut. Rings turn slowly behind.                  deep hum
+s05  17.7-22.5    Wide: the red 1 km posts. A tumbleweed rolls past the line and bursts into ash.  whoosh, burn
+s06  22.5-29.6    A man in the sand, eyes go blank; FORGET burns across the frame; he walks away.  ear ring, whisper
+s07  29.6-34.9    An old man on his knees in robes. The big eye OPENS. PREPARE.                    sub boom, choir hit
+s08  34.9-38.7    The old man's hand draws the Foundation logo on parchment.                       quill scratch
+s09  38.7-49.8    The SCP-001 folder lands on a desk; LOCKED stamp. Title card at 45.8.             paper, stamp, drone
+
+CHAPTER 1: THE LOCKED FILE  (card 45.8-49.8)
+s10  49.8-58.1    Shadowy Foundation site at night, searchlights; things in cells (silhouettes).    facility hum, door clank
+s11  58.1-66.7    Files flip past: 173, 096, 682 (silhouettes, numbers, stamps).                   paper flips
+s12  66.7-83.3    The danger scale: SAFE box (a cube rattles), EUCLID (a shape shifts), KETER        clicks, rattles, alarm
+                  (claws through the box). Each box lights as it is named.
+s13  83.4-96.0    The 001 folder. It opens to a red warning page, text typing itself.              typewriter, buzz
+s14  96.0-105.8   Level 5 bar. A hand turns the page; an ECG line spikes and goes flat.            heartbeat, flatline
+s15  105.8-118.0  A wall of identical 001 folders multiplies; most are stamped FALSE.             paper shuffles
+s16  118.0-130.3  One folder pulled out. "Dr Clef" signature. THE GATE GUARDIAN.                   paper slide, drone
+
+CHAPTER 2: THE GIANT  (card 130.3-133.8)
+s17  133.8-140.2  Danger scale again: the needle swings between EUCLID and KETER, can't settle.    needle ticks
+s18  140.2-147.4  An empty desert where walls should be; a cell's outline drawn, then blown away.  wind gust
+s19  147.4-153.0  A lone watch hut far away, a telescope glints. IT WATCHES.                        wind, faint radio
+s20  153.0-163.9  The Watcher revealed: low angle, slow tilt from the feet up the whole height.    rising drone, wind
+                  A scale bar beside it: 300 m, the Eiffel tower outline for comparison.
+s21  163.9-173.7  Wing count: wings spread (FOUR), fold to TWO, then dozens burst open (HUNDRED).  feather whoosh x3
+s22  173.7-189.2  Close on the burning sword, SCP-001-2 tag; the point sunk in glassy sand.        fire, crackle
+s23  189.2-201.4  The head: rings turning, every eye shut. Long hold. One eye flicks open.          deep hum, wet blink
+
+CHAPTER 3: THE LINE  (card 201.4-204.9)
+s24  204.9-211.5  Top-down map: a circle drawn round it, 1 KM.                                     marker squeak
+s25  211.5-218.3  A robot rolls in over the sand; at the line, a white flash; a scorched wheel.    servo, zap, clatter
+s26  218.3-225.0  A swarm of 100 drones; they hit the line together and burn like sparks.          drone buzz, crackle
+s27  225.0-231.7  Three km back: a missile launcher fires. Follow the missile in.                  launch, rocket
+s28  231.7-236.8  The missile stops in the air; turns; the launch site erupts.                     explosion, debris
+s29  236.8-243.5  Wide night: smoke rising at the launch site; the Watcher has not moved. Eyes open. low drone
+
+CHAPTER 4: THE VOICE  (card 243.5-247.0)
+s30  247.0-257.0  Extreme close: the big eye. Sound drops out; the frame vibrates.                 silence, then ring
+s31  257.0-268.1  A soldier hears FORGET (letters in light), turns, walks home, a blank face.       whisper, footsteps
+s32  268.1-275.7  A D-class in orange walks the sand. LEAVE burns. He stops.                       footsteps, whisper
+s33  275.7-287.8  He refuses; a rifle flash off-screen. Then the research tent goes dark, one by   gunshot (distant), lights
+                  one the lamps go out.                                                            buzzing off
+s34  287.8-290.6  The file: a big black redaction bar.                                             marker
+s35  290.6-306.3  Long ago, sepia: the Founder kneels; PREPARE fills the sky. He stands.           wind, sub boom
+s36  306.3-316.9  Montage: cells, guards, files stamped, all with PREPARE watermark. "But for what?" doors, stamps, hum
+
+CHAPTER 5: THE GARDEN  (card 316.9-320.4)
+s37  320.4-327.7  Behind the Watcher: the gate, pillars, the crack of green light. Push in.         creak, wind
+s38  327.7-335.1  A grainy long-range photo develops: a garden, fruit trees, shapes like the giant.  photo develop, birds (faint)
+s39  335.1-339.1  One tree; its fruit scribbled out by a censor's marker.                          marker
+s40  339.1-348.4  Clay tablets and a scroll; a hand traces lines; the place name blacked out.     paper, stone scrape
+s41  348.4-358.0  Two rivers, a garden, a guard with a flaming sword: drawn like an old engraving. choir pad
+s42  358.0-378.8  Site 0: a hut 10 km out. The O5 member: black silhouette, white slit eyes,       wind, kettle, radio
+                  a cross/star/crescent on the wall behind him.
+s43  378.8-396.9  He watches through the telescope. A red phone. A locker: supplies, holy books.   ticking clock
+
+CHAPTER 6: THE BROTHERS  (card 396.9-400.4)
+s44  400.4-416.2  Able (SCP-076): chained warrior, blades, a grin. Shown the giant: he looks away. chains, metal
+s45  416.2-423.0  Able turns his back and sits down. Refuses.                                      chain drop
+s46  423.0-436.6  Cain (SCP-073): calm man, the mark on his forehead; the garden in his memory.     soft wind
+s47  436.6-447.0  Cain walks the sand toward the gate. Closer, shaking. Every eye opens, turns     footsteps, heartbeat,
+                  to him. Cut to black redaction bar.                                              cut to silence
+s48  447.0-464.3  EXPERIMENTS FORBIDDEN stamp. Monsters in a line led toward it; the line erased. stamp, eraser
+
+CHAPTER 7: THE MESSAGE  (card 464.3-467.8)
+s49  467.8-484.7  Site 0 at night. The printer starts by itself: THE GATE IS OPEN, over and over.  printer, static
+s50  484.7-491.3  Telescope view: the Watcher, still, head bowed.                                  wind
+s51  491.3-501.1  The paper's date stamp, zoom: a date years ahead.                                ticking stops
+s52  501.1-510.5  Every Foundation site lights red at once (map dots).                              alarms layered
+s53  510.5-516.4  The printout ends mid-word; the last word blacked out; the printer stops.        printer stop, silence
+
+ENDING  (card 516.4-519.9)
+s54  519.9-540.1  Wide at dusk. Recap pictures cross-fade: the guard, the sword, PREPARE, the paper. wind, low drone
+s55  540.1-546.0  Slow push into the big eye. It closes.                                           deep hum fades
+s56  546.0-553.9  Black. RULE 001: NEVER WALK TO THE GATE. End screen.                             stamp thud
+
+New art needed beyond the giant: Foundation site, file/folder/stamps, danger scale, Site 0 hut and interior,
+O5 silhouette, robot, drones, missile launcher, soldier, D-class, research tent, the Founder (sepia), the garden
+photo, tablets and scroll, Able, Cain, printer, world map, Eiffel/300 m scale bar.
