@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 HERE = os.path.dirname(os.path.abspath(__file__)); T = os.path.join(HERE, 'thumbs')
 FI = 'C:/Windows/Fonts/impact.ttf'
 
-for k in ('a', 'b'):
+for k in ('a', 'b', 'c', 'd'):
     im = Image.open(os.path.join(T, f'gen_{k}.png')).convert('RGB').resize((1280, 720), Image.LANCZOS)
     im = ImageEnhance.Contrast(im).enhance(1.12)
     sh = Image.new('L', im.size, 0); ds = ImageDraw.Draw(sh)                  # darken the left for the words
