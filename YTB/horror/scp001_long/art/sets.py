@@ -15,7 +15,7 @@ from paper import Layer, sprite, background, glow, put, R, INK, SS
 ROOT = os.path.join(HERE, 'out', 'sprites')
 FI, FC, FCB, FG = 'C:/Windows/Fonts/impact.ttf', 'C:/Windows/Fonts/cour.ttf', 'C:/Windows/Fonts/courbd.ttf', 'C:/Windows/Fonts/georgiab.ttf'
 PAPER, MANILA, MANILA_D, RED = (226, 220, 204), (204, 170, 112), (160, 128, 80), (196, 26, 30)
-GREEN, AMBER, KRED = (70, 170, 90), (230, 160, 40), (210, 40, 36)
+GREEN, AMBER, KRED = (92, 140, 90), (204, 150, 62), (184, 56, 46)
 SETS = {}
 
 
@@ -36,7 +36,18 @@ def save(name, plate, pieces):
         if not k.startswith('x_'): sheet.alpha_composite(im, (int(off[0]), int(off[1])))
         print(' ', name, k, im.size)
     json.dump(meta, open(os.path.join(d, 'meta.json'), 'w'))
-    sheet.convert('RGB').resize((960, 540), Image.LANCZOS).save(os.path.join(ROOT, name + '_sheet.jpg'), quality=88)
+    graded(sheet.convert('RGB')).resize((960, 540), Image.LANCZOS).save(os.path.join(ROOT, name + '_sheet.jpg'), quality=88)
+
+
+def graded(im, vig=0.7, sepia=0.12, contrast=1.06):
+    """the Shorts' finish (paper.finish): a little sepia, contrast, vignette, grain"""
+    a = np.asarray(im, np.float32); H_, W_ = a.shape[:2]
+    lum = a @ np.array([0.3, 0.59, 0.11], np.float32)
+    a = a * (1 - sepia) + (lum[..., None] * np.array([1.06, 0.98, 0.84], np.float32)) * sepia
+    a = (a - 128) * contrast + 128
+    yy, xx = np.mgrid[0:H_, 0:W_]; v = np.hypot((xx - W_ / 2) / (W_ * 0.6), (yy - H_ / 2) / (H_ * 0.56))
+    a *= (1 - vig * np.clip(v - 0.4, 0, 1) ** 1.2)[..., None]; a += R(5).normal(0, 2.5, (H_, W_, 1))
+    return Image.fromarray(np.clip(a, 0, 255).astype('uint8'))
 
 
 def text_on(im, off, x, y, s, font, size, fill, rot=0, anchor='mm', stroke=0, sfill=None):
@@ -81,7 +92,14 @@ def file():
     wd = Layer(20); r = R(20)
     for i in range(26): y = 40 * i + r.uniform(-6, 6); wd.stroke([(0, y), (640, y + r.uniform(-8, 8)), (1280, y + r.uniform(-8, 8)), (1920, y)], 1.4, (60, 42, 32), taper=False)
     put(cv, wd, cut=False, shadow=None, wash=0, pool=0)
-    glow(cv, 960, 420, 760, (255, 214, 160), 0.35)
+    dk = Layer(19)
+    dk.fill([(60, 160), (200, 160), (170, 60), (90, 60)], (150, 120, 60), smooth=False); dk.stroke([(130, 160), (220, 330)], 8, (110, 90, 50), taper=False)
+    dk.oval(230, 350, 80, 30, (120, 96, 50))                                                            # the lamp
+    dk.oval(1620, 300, 80, 80, (220, 214, 204)); dk.oval(1620, 300, 62, 62, (60, 36, 24)); dk.capsule((1690, 270), (1720, 330), 14, 14, (220, 214, 204))   # a mug of coffee
+    dk.stroke([(1480, 880), (1700, 960)], 12, (30, 30, 34), taper=False); dk.stroke([(1690, 956), (1712, 964)], 5, (190, 170, 90), taper=False)   # a pen
+    dk.fill([(1500, 560), (1760, 540), (1770, 600), (1510, 620)], (236, 230, 214), smooth=False)                                     # a loose sheet
+    put(cv, dk, rim_rgb=(160, 140, 110))
+    glow(cv, 960, 420, 760, (255, 214, 160), 0.35); glow(cv, 150, 170, 220, (255, 230, 170), 0.4)
     pcs = {}
     f = Layer(22)                                                     # the closed folder: manila, a red TOP SECRET band
     f.fill([(560, 190), (900, 190), (930, 150), (1110, 150), (1130, 190), (1360, 190), (1370, 930), (550, 930)], MANILA, smooth=False)
@@ -199,6 +217,17 @@ def site():
     for x in range(0, 1920, 20): b.stroke([(x, 818), (x + 10, 812), (x + 20, 818)], 1.4, (24, 24, 28))   # razor wire
     b.vgrad(400, 1100, (1.0, 1.0, 1.05), (0.55, 0.55, 0.6))
     put(cv, b, shadow=None, rim_rgb=(90, 92, 100), wash=0.1)
+    wn = Layer(60); r2 = R(60)
+    for row, y in enumerate((560, 600)):
+        for x in range(460, 1480, 60):
+            if r2.random() < 0.35: wn.fill([(x, y), (x + 26, y), (x + 26, y + 18), (x, y + 18)], (220, 200, 140), smooth=False)
+    put(cv, wn, shadow=None, cut=False, wash=0.02, pool=0)
+    tw = Layer(59)                                                     # a guard tower, a lamp in its cab
+    for x0, x1 in ((1740, 1780), (1860, 1820)): tw.stroke([(x0, 900), (x1, 420)], 6, (24, 24, 28), taper=False)
+    for y in range(460, 900, 90): tw.stroke([(1744, y), (1856, y + 80)], 3, (24, 24, 28), taper=False); tw.stroke([(1856, y), (1744, y + 80)], 3, (24, 24, 28), taper=False)
+    tw.fill([(1740, 420), (1860, 420), (1860, 340), (1740, 340)], (40, 40, 46), smooth=False); tw.fill([(1730, 340), (1800, 300), (1870, 340)], (30, 30, 36), smooth=False)
+    tw.fill([(1762, 400), (1838, 400), (1838, 360), (1762, 360)], (230, 210, 150), smooth=False)
+    put(cv, tw, shadow=None, rim_rgb=(70, 72, 80))
     lg = Layer(63); logo(lg, 960, 600, 60, (210, 210, 214), (58, 60, 66)); put(cv, lg, shadow=None, cut=False, wash=0.05, pool=0)
     for i, (x, sil) in enumerate(((560, 'statue'), (1260, 'tall'), (760, 'lizard'))):
         w = Layer(64 + i)                                             # three lit cell windows, a shape in each
@@ -274,6 +303,15 @@ def site0():
             for rot in (0, math.pi):
                 ins.stroke([(x + 60 * math.sin(a + rot), 250 - 60 * math.cos(a + rot)) for a in (0, 2 * math.pi / 3, 4 * math.pi / 3, 0)], 7, (150, 120, 80), smooth=False, taper=False)
         if kind == 'crescent': ins.oval(x, 250, 60, 60, (150, 120, 80)); ins.oval(x + 24, 238, 52, 52, (52, 46, 42))
+    for x in range(0, 1920, 90): ins.stroke([(x, 802), (x - 60, 1078)], 1.6, (26, 22, 20), taper=False)
+    r3 = R(110)
+    for _ in range(60): x, y = r3.uniform(20, 1900), r3.uniform(20, 780); ins.stroke([(x, y), (x + r3.uniform(10, 40), y + r3.uniform(-4, 4))], 1.0, (62, 56, 50))
+    ins.fill([(820, 160), (1120, 160), (1120, 400), (820, 400)], (150, 110, 70), smooth=False)          # a cork board: photos of it, pinned
+    for i, (x, y) in enumerate(((860, 190), (980, 210), (900, 290), (1030, 300))):
+        ins.fill([(x, y), (x + 80, y), (x + 80, y + 70), (x, y + 70)], (230, 226, 214), smooth=False); ins.fill([(x + 8, y + 8), (x + 72, y + 8), (x + 72, y + 56), (x + 8, y + 56)], (40, 20, 20), smooth=False)
+        ins.dot(x + 40, y + 34, 6, (255, 120, 60)); ins.dot(x + 40, y + 2, 4, (200, 30, 30))
+    ins.stroke([(1700, 620), (1660, 520)], 5, (40, 38, 36), taper=False); ins.fill([(1620, 520), (1700, 520), (1680, 480), (1640, 480)], (60, 70, 60), smooth=False)   # a desk lamp
+    ins.light(oval=(1660, 620, 160, 60), k=(1.5, 1.35, 1.1), blur=60)
     ins.light(oval=(1460, 380, 420, 260), k=(1.2, 1.15, 1.3), blur=120)
     ins.shade(oval=(200, 900, 600, 300), k=(0.6, 0.6, 0.65), blur=120)
     pcs['x_inside'] = (ins, dict(cut=False, shadow=None, wash=0.08))
@@ -380,91 +418,90 @@ def line():
     return cv, pcs
 
 
-# ================================================================ people (batch 2)
-SKN, SKN_D = (196, 160, 136), (150, 116, 96)
+# ================================================================ people (batch 2): puppets in the Shorts' style (folk.py)
+from folk import Man, SKIN_O
+FATIGUE = dict(shirt=(96, 100, 80), shirt_d=(66, 70, 56), pants=(86, 88, 72), pants_d=(60, 62, 50))
+ORANGE = dict(shirt=(190, 104, 50), shirt_d=(140, 72, 34), pants=(182, 98, 46), pants_d=(132, 68, 30))
+WALK = (dict(hip_r=-9, kn_r=10, hip_l=6, kn_l=-2, sh_r=-18, sh_l=6), dict(hip_r=-6, kn_r=2, hip_l=9, kn_l=-10, sh_r=-6, sh_l=18))
 
 
-def person(l, x, foot, h, coat, pants, skin=SKN, head=None, arms='down', facing=0):
-    """a plain standing figure: head, neck, coat, legs, boots. h = full height. facing: -1 left, 1 right, 0 front"""
-    u = h / 7.5; hy = foot - h + u * 0.5
-    l.oval(x, hy, u * 0.42, u * 0.52, skin)
-    l.fill([(x - u * 0.14, hy + u * 0.4), (x + u * 0.14, hy + u * 0.4), (x + u * 0.16, hy + u * 0.8), (x - u * 0.16, hy + u * 0.8)], skin, smooth=False)
-    for k in (-1, 1): l.capsule((x + k * u * 0.3, foot - u * 3.3), (x + k * u * 0.36, foot - u * 0.3), u * 0.28, u * 0.22, pants)
-    for k in (-1, 1): l.fill([(x + k * u * 0.36 - u * 0.26, foot - u * 0.3), (x + k * u * 0.36 + u * 0.26 + facing * u * 0.2, foot - u * 0.3), (x + k * u * 0.36 + u * 0.3 + facing * u * 0.3, foot), (x + k * u * 0.36 - u * 0.28, foot)], (30, 26, 24), smooth=False)
-    l.fill([(x - u * 0.85, hy + u * 0.8), (x + u * 0.85, hy + u * 0.8), (x + u * 0.75, foot - u * 3.0), (x - u * 0.75, foot - u * 3.0)], coat)
-    for k in (-1, 1):
-        if arms == 'down': l.capsule((x + k * u * 0.8, hy + u * 1.0), (x + k * u * 0.95, foot - u * 3.4), u * 0.24, u * 0.2, coat); l.oval(x + k * u * 0.95, foot - u * 3.25, u * 0.2, u * 0.22, skin)
-    if head == 'helmet': l.fill([(x - u * 0.5, hy), (x - u * 0.44, hy - u * 0.4), (x, hy - u * 0.58), (x + u * 0.44, hy - u * 0.4), (x + u * 0.5, hy)], (70, 76, 60))
-    if head == 'hair': l.fill([(x - u * 0.44, hy), (x - u * 0.4, hy - u * 0.42), (x, hy - u * 0.56), (x + u * 0.4, hy - u * 0.42), (x + u * 0.44, hy)], (40, 30, 26))
-    return dict(u=u, hy=hy)
+def man_piece(x, y, k, seed, post=None, **pose):
+    l = Layer(seed); Man(x, y, k, **pose).draw(l)
+    return (l, dict(rim_rgb=(170, 160, 150), shadow=(4, 6))) + ((post,) if post else ())
 
 
-def face_blank(l, x, hy, u, blank=True):
-    for k in (-1, 1): l.dot(x + k * u * 0.16, hy - u * 0.02, u * 0.05 if blank else u * 0.06, (240, 240, 236) if blank else (20, 16, 16))
-    l.stroke([(x - u * 0.1, hy + u * 0.24), (x + u * 0.1, hy + u * 0.24)], max(1, u * 0.04), (90, 60, 50))
+def desert_night(seed):
+    """the same night as the Shorts: dark blue-black sky, a red glow low where the giant is, dark dunes"""
+    cv = C.sky((6, 8, 20), (40, 30, 30), seed, stars=200); glow(cv, 1500, 880, 520, (200, 50, 30), 0.3)
+    C.desert(cv, seed + 1, lit=(0.95, 0.85, 0.8)); return cv
 
 
 @piece_set
 def people():
-    cv = C.sky((6, 2, 6), (48, 14, 12), 301, stars=180); glow(cv, 1500, 860, 600, (200, 40, 20), 0.3); C.desert(cv, 302, lit=(1.1, 0.8, 0.7))
+    cv = desert_night(301)
     pcs = {}
-    s = Layer(303); P = person(s, 560, 980, 520, (80, 88, 64), (70, 76, 58), head='helmet'); face_blank(s, 560, P['hy'], P['u'])
-    s.stroke([(560 - P['u'] * 0.8, P['hy'] + P['u'] * 1.2), (560 + P['u'] * 0.8, P['hy'] + P['u'] * 2.6)], 6, (50, 40, 30), taper=False)   # rifle sling
-    pcs['soldier'] = (s, dict(rim_rgb=(140, 120, 100)))
-    d = Layer(304); P = person(d, 1300, 980, 500, (220, 110, 40), (210, 100, 36), head='hair'); face_blank(d, 1300, P['hy'], P['u'], blank=False)
-
-    def post_d(im, off): text_on(im, off, 1300, P['hy'] + P['u'] * 1.6, 'D-9341', FCB, 22, (30, 26, 24))
-    pcs['dclass'] = (d, dict(rim_rgb=(240, 160, 100)), post_d)
-    t = Layer(305)                                                    # the research tent, lamps strung along it (anim turns them off)
+    pcs['soldier'] = man_piece(560, 470, 0.34, 303, hair='helmet', **FATIGUE)
+    pcs['x_soldier_blank'] = man_piece(560, 470, 0.34, 304, hair='helmet', face='blank', **FATIGUE)
+    for i, w in enumerate(WALK): pcs[f'x_soldier_back_{i}'] = man_piece(560, 470, 0.34, 305 + i, hair='helmet', back=True, **FATIGUE, **w)
+    tag = lambda im, off: text_on(im, off, 1300, 470 + 0.34 * 200, 'D-9341', FCB, 16, (40, 30, 24))
+    pcs['dclass'] = man_piece(1300, 470, 0.34, 307, tag, face='afraid', **ORANGE)
+    for i, w in enumerate(WALK): pcs[f'x_dclass_walk_{i}'] = man_piece(1300, 470, 0.34, 308 + i, tag, face='stern', **ORANGE, **w)
+    t = Layer(310)                                                     # the research tent, guy ropes, lamps strung along the ridge
     t.fill([(200, 1000), (420, 640), (1500, 640), (1720, 1000)], (150, 140, 110), smooth=False)
     t.fill([(200, 1000), (420, 640), (500, 1000)], (120, 112, 88), smooth=False); t.fill([(860, 1000), (900, 760), (1020, 760), (1060, 1000)], (40, 34, 30), smooth=False)
+    for x in range(520, 1420, 150): t.stroke([(x, 650), (x - 40, 996)], 1.6, (120, 112, 88))
     t.stroke([(420, 640), (1500, 640)], 4, (90, 84, 66), taper=False)
+    for x0, x1 in ((420, 120), (1500, 1820)): t.stroke([(x0, 640), (x1, 1000)], 1.6, (110, 100, 80))
+    t.shade([(1100, 640), (1500, 640), (1720, 1000), (1100, 1000)], k=(0.75, 0.74, 0.78), blur=60)
+    t.hatch([(1200, 640), (1500, 640), (1720, 1000), (1200, 1000)], strength=0.2, seed=2)
     pcs['x_tent'] = (t, dict(rim_rgb=(180, 170, 140)))
     for i in range(6):
-        lm = Layer(310 + i); x = 480 + i * 190; lm.dot(x, 620, 14, (255, 220, 140)); lm.stroke([(x, 600), (x, 606)], 3, (60, 56, 50))
+        lm = Layer(311 + i); x = 480 + i * 190; lm.dot(x, 620, 14, (255, 220, 140)); lm.stroke([(x, 600), (x, 606)], 3, (60, 56, 50))
         pcs[f'x_lamp_{i}'] = (lm, dict(cut=False, wash=0, pool=0))
     return cv, pcs
 
 
 @piece_set
 def founder():
-    """sepia, long ago: the Founder kneeling in robes; and his hand drawing the mark on parchment"""
+    """sepia, long ago: the Founder kneeling, an arm raised to the sky; his hand drawing the mark on parchment"""
     cv = background((150, 120, 84), (70, 52, 36), 401, blotch=0.08)
     pcs = {}
-    f = Layer(402); x, foot = 700, 960                                 # kneeling, seen from the side, looking up
-    f.fill([(x - 160, foot), (x - 140, foot - 160), (x - 60, foot - 380), (x + 40, foot - 400), (x + 90, foot - 300), (x + 150, foot - 120), (x + 200, foot)], (110, 84, 60))
-    f.oval(x + 40, foot - 450, 52, 60, (200, 170, 136)); f.fill([(x + 10, foot - 420), (x + 80, foot - 400), (x + 60, foot - 330), (x + 20, foot - 350)], (230, 226, 216))   # beard
-    f.fill([(x - 20, foot - 470), (x + 20, foot - 520), (x + 80, foot - 500), (x + 90, foot - 440), (x - 10, foot - 430)], (90, 70, 50))      # hood
-    f.capsule((x + 40, foot - 340), (x + 170, foot - 440), 26, 20, (110, 84, 60)); f.oval(x + 180, foot - 450, 22, 20, (200, 170, 136))     # an arm raised
-    f.stroke([(x + 64, foot - 456), (x + 78, foot - 458)], 3, (40, 30, 24))
-    pcs['founder'] = (f, dict(rim_rgb=(200, 170, 120)))
-    pa = Layer(403)                                                    # the parchment, the mark he draws (anim draws it on)
+    robe = dict(robe=(110, 86, 62), hair='hood', beard=(220, 214, 200), skin=SKIN_O, kneel=True)
+    pcs['founder'] = man_piece(700, 560, 0.4, 402, face='afraid', look=(0, -1), sh_r=-160, el_r=6, hand_r='open', **robe)
+    pcs['x_founder_up'] = man_piece(700, 560, 0.4, 403, face='stern', look=(0, -1), sh_r=-10, sh_l=10, **robe)
+    pa = Layer(404)
     pa.fill([(1100, 300), (1700, 280), (1720, 800), (1110, 820)], (226, 206, 160))
     logo(pa, 1410, 550, 150, (70, 46, 30), (226, 206, 160))
+    pa.shade([(1100, 640), (1720, 640), (1720, 820), (1100, 820)], k=(0.84, 0.82, 0.8), blur=50)
     pcs['x_parchment'] = (pa, dict(rim_rgb=(240, 220, 180)))
-    q = Layer(404); q.stroke([(1500, 700), (1640, 420)], 6, (60, 44, 30)); q.fill([(1640, 420), (1700, 300), (1660, 330), (1610, 430)], (230, 226, 216))
+    q = Layer(405); q.stroke([(1500, 700), (1640, 420)], 6, (60, 44, 30)); q.fill([(1640, 420), (1700, 300), (1660, 330), (1610, 430)], (230, 226, 216))
     pcs['x_quill'] = (q, dict(rim_rgb=(200, 180, 150)))
     return cv, pcs
 
 
 @piece_set
 def brothers():
-    cv = background((26, 24, 28), (10, 10, 12), 501)
+    cv = background((40, 34, 32), (16, 14, 14), 501)
     pcs = {}
-    a = Layer(502); P = person(a, 560, 980, 640, (60, 50, 50), (50, 42, 42), skin=(180, 140, 110), head='hair')   # Able: chained, blades
-    u = P['u']; hy = P['hy']
-    a.stroke([(560 - u * 0.2, hy + u * 0.22), (560, hy + u * 0.3), (560 + u * 0.2, hy + u * 0.22)], 3, (40, 20, 20))           # the grin
-    for k in (-1, 1):
-        a.dot(560 + k * u * 0.16, hy - u * 0.02, u * 0.06, (20, 16, 16))
-        a.fill([(560 + k * u * 1.0, 980 - u * 3.3), (560 + k * u * 1.08, 980 - u * 3.3), (560 + k * u * 1.5, 980 - u * 1.2), (560 + k * u * 1.36, 980 - u * 1.2)], (210, 214, 224), smooth=False)  # blades from the hands
-    for y in range(int(hy + u * 1.2), int(980 - u * 2), 26): a.oval(560 - u * 0.9 + (y % 52) * 0.2, y, 9, 6, (130, 130, 136))     # chains
-    pcs['able'] = (a, dict(rim_rgb=(150, 120, 110)))
-    c = Layer(503); P = person(c, 1340, 980, 620, (196, 188, 170), (170, 160, 140), skin=(190, 154, 126), head='hair')   # Cain: calm, the mark
-    u = P['u']; hy = P['hy']
-    c.fill([(1340 - u * 0.12, hy - u * 0.36), (1340 + u * 0.12, hy - u * 0.36), (1340, hy - u * 0.16)], (20, 16, 16), smooth=False)
-    for k in (-1, 1): c.stroke([(1340 + k * u * 0.08, hy - u * 0.02), (1340 + k * u * 0.24, hy - u * 0.02)], 2.4, (40, 30, 26))   # eyes half shut
-    c.stroke([(1340 - u * 0.08, hy + u * 0.24), (1340 + u * 0.08, hy + u * 0.24)], 2, (90, 60, 50))
-    pcs['cain'] = (c, dict(rim_rgb=(220, 210, 190)))
+    able = dict(shirt=(70, 56, 52), shirt_d=(44, 34, 32), pants=(56, 46, 44), pants_d=(38, 30, 28), hair='long', hair_c=(30, 22, 20), skin=SKIN_O)
+
+    def chains_blades(im, off, x=560, k=0.36):
+        d = ImageDraw.Draw(im); X = lambda v: v * SS - off[0]; Y = lambda v: v * SS - off[1]
+        for i in range(14):                                             # a chain across his chest
+            cx, cy = x - 120 * k + i * 18 * k, 400 + 150 * k + i * 22 * k
+            d.ellipse((X(cx - 8 * k), Y(cy - 5 * k), X(cx + 8 * k), Y(cy + 5 * k)), outline=(150, 150, 156, 255), width=int(3 * k * SS))
+    pcs['able'] = man_piece(560, 400, 0.36, 502, chains_blades, face='grin', hand_r='fist', hand_l='fist', **able)
+    bl = Layer(503)                                                    # two blades held point down
+    for kk in (-1, 1):
+        x0 = 560 + kk * (130 + 10) * 0.36 * 1.0 + kk * 26; y0 = 400 + 0.36 * (70 + 310 + 285)
+        bl.fill([(x0 - 8, y0), (x0 + 8, y0), (x0 + 4, y0 + 240), (x0, y0 + 270), (x0 - 4, y0 + 240)], (210, 214, 224), smooth=False)
+        bl.stroke([(x0, y0 + 10), (x0, y0 + 230)], 1.4, (150, 154, 166))
+    pcs['blades'] = (bl, dict(rim_rgb=(230, 230, 240), shadow=(3, 5)))
+    pcs['x_able_sit'] = man_piece(560, 560, 0.36, 504, back=True, kneel=True, robe=(70, 56, 52), **{k_: v for k_, v in able.items() if k_ not in ('robe',)})
+    cain = dict(robe=(190, 182, 164), face='calm', mark=True, skin=(190, 154, 126), hair='short', hair_c=(40, 30, 26))
+    pcs['cain'] = man_piece(1340, 400, 0.36, 505, **cain)
+    for i, w in enumerate(WALK): pcs[f'x_cain_walk_{i}'] = man_piece(1340, 400, 0.36, 506 + i, **cain, **{k_: v for k_, v in w.items() if k_.startswith('sh')})
+    pcs['x_cain_afraid'] = man_piece(1340, 400, 0.36, 508, **dict(cain, face='afraid'))
     for nm, x, num in (('tag_able', 560, 'SCP-076'), ('tag_cain', 1340, 'SCP-073')):
         tg = Layer(510 + len(nm)); tg.fill([(x - 120, 120), (x + 120, 120), (x + 120, 190), (x - 120, 190)], PAPER, smooth=False)
 
