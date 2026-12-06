@@ -437,13 +437,403 @@ def S16(t, u):                                                          # one fo
 def S_ch2(t, u): return card(t, 2, en('c1p2'), st('c2p1'))
 
 
+# ================================================================ CHAPTER 2: THE GIANT (s17-s23)
+def S17(t, u):                                                          # the needle can't settle between EUCLID and KETER
+    cam = (960, 640, 1.1)
+    ang = lerp(-90, 0, ease(ramp(u, 0, 1.2))) + (wob(t, 0.9, 28) + 30 if t > W_('Euclid', st('c2p1')) else 0)
+    cv = compose('scale', cam, [P('x_gauge'), P('x_needle', rot=ang, pivot=(960, 900))])
+    return grade(arr(cv), t, shake=2 if t > W_('Keter', st('c2p1')) else 0)
+
+
+def S18(t, u):                                                          # no cell: a cage drawn round it, blown away
+    cam = lerp3((960, 560, 1.0), (960, 540, 1.1), ease(u / 7))
+    cv = compose('giant', cam, []); giant(cv, cam, t, base=(960, 880, 0.55), eyes='shut')
+    tn = W_('Nothing', st('c2p1')); blow = ease(ramp(t, tn, tn + 1.2))
+    if u > 0.3:
+        d = ImageDraw.Draw(cv); k = ramp(u, 0.3, 1.2)
+        for i in range(9):
+            x = 700 + i * 65 + blow * (i - 4) * 120; y0 = 380 - blow * 200 * abs(i - 4) / 4
+            sx0, sy0 = to_screen(x, y0, cam); sx1, sy1 = to_screen(x + blow * (i - 4) * 40, 880 - blow * 300, cam)
+            d.line([(sx0, sy0), (sx0 + (sx1 - sx0) * k, sy0 + (sy1 - sy0) * k)], fill=(200, 200, 210, int(220 * (1 - blow))), width=4)
+    a = arr(cv); glow(a, 960, 760, 140, (255, 130, 40), 0.25, cam)
+    return grade(a, t, shake=4 * (blow > 0) * (1 - blow))
+
+
+def S19(t, u):                                                          # Site 0: a lone hut far away, watching
+    cam = lerp3((900, 640, 1.2), (900, 680, 1.5), ease(u / 5.6)); on = int(t * 1.5) % 2 == 0
+    cv = compose('site0', cam, [P('hut'), P('beacon', alpha=1.0 if on else 0.2)])
+    a = arr(cv); glow(a, 1060, 378, 30, (255, 60, 40), 0.5 if on else 0.1, cam); glow(a, 700, 760, 80, (255, 220, 140), 0.25, cam)
+    return grade(a, t, tint=(0.94, 0.95, 1.03))
+
+
+def S20(t, u):                                                          # the reveal: from its feet up its whole height; 300 m beside it
+    x = ease(ramp(t, st('c2p2'), W_('That', st('c2p2')) + 0.2)); cam = lerp3((960, 820, 2.0), (960, 520, 1.0), x)
+    a = giant_frame(cam, t, eyes='live')
+    t3 = W_('three', st('c2p2')); k = ramp(t, t3 - 0.3, t3 + 0.2)
+    if k > 0:
+        cv = img(a).convert('RGBA'); draw(cv, *load('cards')[1]['x_scalebar'], P('x_scalebar', alpha=k), cam); a = arr(cv)
+    return grade(a, t)
+
+
+def extra_wings(cv, cam, t, n):
+    pcs = load('giant')[1]; r = np.random.default_rng(21)
+    for i in range(n):
+        side = 'wing_l' if i % 2 else 'wing_r'; q = tuple(GM['pivots'][side]); k = -1 if side == 'wing_l' else 1
+        rot = k * r.uniform(-75, 55) + wob(t, 0.3, 4, i); s = r.uniform(0.45, 1.0)
+        draw(cv, *pcs[side], P(side, pivot=q, s=s, rot=rot), cam)
+
+
+def S21(t, u):                                                          # wings: four ... two ... more than a hundred
+    t2, t100 = W_('Some', st('c2p2')), W_('Once', st('c2p2'))
+    fold = ease(ramp(t, t2, t2 + 0.6)) * (1 - ease(ramp(t, t100, t100 + 0.3)))
+    more = int(lerp(0, 60, ease(ramp(t, t100 + 0.2, t100 + 1.4))))
+    cam = (960, 500, 1.0); cv = compose('giant', cam, [])
+    if more: extra_wings(cv, cam, t, more)
+    giant(cv, cam, t, wings=1 - fold, eyes='live')
+    a = arr(cv); glow(a, 960, 650, 260, (255, 130, 40), 0.28, cam)
+    return grade(a, t, shake=3 if more and t < t100 + 1.4 else 0)
+
+
+def S22(t, u):                                                          # the burning sword; its own number; the point in the earth
+    tp = W_('point', st('c2p2')); cam = lerp3((960, 640, 2.2), (960, 800, 2.6), ease(ramp(t, tp - 0.5, tp + 1.5)))
+    a = giant_frame(cam, t, eyes='live'); ts = W_('number', st('c2p2')); k = ramp(t, ts, ts + 0.4)
+    cv = img(a).convert('RGBA')
+    if k: text(cv, cam, 1110, 640, 'SCP-001-2', 34, (255, 230, 200), FI, alpha=k)
+    return grade(arr(cv), t, shake=1.2)
+
+
+def S23(t, u):                                                          # the head bowed; every eye shut; at the end one opens
+    cam = lerp3((960, 300, 2.0), (960, 270, 2.6), ease(u / 12))
+    return grade(giant_frame(cam, t, eyes='shut', face_eye='o' if t > en('c2p2') - 0.6 else 's'), t)
+
+
+def S_ch3(t, u): return card(t, 3, en('c2p2'), st('c3p1'))
+
+
+# ================================================================ CHAPTER 3: THE LINE (s24-s29)
+def S24(t, u):                                                          # the map: a circle drawn round it, 1 KM
+    cam = lerp3((960, 540, 1.0), (960, 540, 1.15), ease(u / 6.6))
+    return grade(arr(compose('line', cam, [P('x_map')])) * 0.92, t)
+
+
+def S25(t, u):                                                          # a robot rolls to the line: white
+    t_d = W_('destroyed', st('c3p1')); cam = (820, 720, 1.6)
+    cv = compose('line', cam, [P('posts')]); giant(cv, cam, t, base=(1000, 872, 0.2), eyes='live')
+    x = lerp(-520, 0, ease(ramp(t, W_('robot') - 0.5, t_d)))
+    if t < t_d + 0.15: draw(cv, *load('line')[1]['robot'], P('robot', dx=x, dy=wob(t, 3, 2)), cam)
+    else: draw(cv, *load('line')[1]['scorch'], P('scorch'), cam)
+    a = arr(cv); glow(a, 1000, 830, 100, (255, 120, 40), 0.3, cam)
+    f = ramp(t, t_d, t_d + 0.1) * (1 - ramp(t, t_d + 0.2, t_d + 1.0))
+    if f: glow(a, 700, 920, 300, (255, 255, 245), f, cam)
+    return grade(a, t, shake=6 * f)
+
+
+def S26(t, u):                                                          # a hundred drones; they burn at the line together
+    t_all = W_('All', st('c3p1')); cam = (960, 600, 1.2)
+    cv = compose('line', cam, [P('posts')]); giant(cv, cam, t, base=(1000, 872, 0.2), eyes='live')
+    pcs = load('line')[1]; r = np.random.default_rng(26); burnt = t > t_all + 0.3; pts = []
+    for i in range(100):
+        x0, y0 = r.uniform(-400, 900), r.uniform(150, 700); k = ease(ramp(t, W_('flew') - 0.3, t_all + 0.3))
+        x, y = lerp(x0, 600 + r.uniform(0, 800), k), lerp(y0, 700 + r.uniform(-60, 60), k)
+        if not burnt: draw(cv, *pcs['drone'], P('drone', dx=x - 960, dy=y - 528 + wob(t, 2, 4, i), s=0.6), cam)
+        pts.append((x, y))
+    a = arr(cv); glow(a, 1000, 830, 100, (255, 120, 40), 0.3, cam)
+    if burnt:
+        f = 1 - ramp(t, t_all + 0.3, t_all + 2.0)
+        for x, y in pts[::3]: glow(a, x, y, 14, (255, 200, 120), 0.8 * f, cam)
+    return grade(a, t, shake=3 * (burnt and t < t_all + 0.8))
+
+
+def S27(t, u):                                                          # three km back, a missile; it stops; turns; its launch site erupts
+    t_never = W_('never', st('c3p2')); t_site = W_('launch', t_never); t_go = W_('missile', st('c3p2')); cam = (1180, 640, 1.35)
+    cv = compose('line', cam, [P('posts')]); giant(cv, cam, t, base=(700, 872, 0.2), eyes='live')
+    pcs = load('line')[1]
+    if t < t_site + 0.2: draw(cv, *pcs['launcher'], P('launcher'), cam)
+    if t_go < t < t_site + 0.2:
+        if t < t_never:
+            k = ease(ramp(t, t_go, t_never)); mx, my, rot = lerp(1540, 900, k), lerp(870, 700, k) - math.sin(k * math.pi) * 80, 180
+        else:
+            k = ease(ramp(t, t_never + 0.6, t_site)); turn = ease(ramp(t, t_never, t_never + 0.6))
+            mx, my, rot = lerp(900, 1500, k), lerp(700, 880, k), lerp(180, 20, turn)
+        draw(cv, *pcs['missile'], P('missile', dx=mx - 960, dy=my - 550, rot=rot, pivot=(960, 550)), cam)
+    if t > t_site:
+        f = ramp(t, t_site, t_site + 0.3)
+        draw(cv, *pcs['blast'], P('blast', s=lerp(0.3, 1.2, f), pivot=(1460, 880), alpha=1 - ramp(t, t_site + 1.0, t_site + 2.0)), cam)
+        draw(cv, *pcs['smoke'], P('smoke', alpha=ramp(t, t_site + 0.5, t_site + 2.0), sy=lerp(0.3, 1.0, ramp(t, t_site + 0.5, t_site + 4)), pivot=(1460, 900)), cam)
+    a = arr(cv); glow(a, 700, 830, 100, (255, 120, 40), 0.3, cam)
+    if t > t_site: glow(a, 1460, 880, 260, (255, 200, 120), 0.8 * (1 - ramp(t, t_site, t_site + 1.2)), cam)
+    return grade(a, t, shake=8 * (t > t_site) * (1 - ramp(t, t_site, t_site + 1.0)))
+
+
+def S29(t, u):                                                          # smoke over the launch site; it has not moved; its eyes open
+    cam = lerp3((960, 600, 1.0), (960, 620, 1.2), ease(u / 7))
+    cv = compose('line', cam, [P('posts'), P('smoke')]); giant(cv, cam, t, base=(960, 872, 0.3), eyes=('wake', W_('Distance') + 1, en('c3p2')))
+    a = arr(cv); glow(a, 960, 820, 140, (255, 120, 40), 0.3, cam)
+    return grade(a, t)
+
+
+def S_ch4(t, u): return card(t, 4, en('c3p2'), st('c4p1'))
+
+
+# ================================================================ CHAPTER 4: THE VOICE (s30-s36)
+def S30(t, u):                                                          # extreme close on the big eye; it trembles
+    cam = lerp3((960, 262, 4.0), (960, 259, 6.0), ease(u / 10))
+    return grade(giant_frame(cam, t, eyes='open', face_eye='o'), t, shake=2.0 + 2 * (t > W_('voice', st('c4p1'))))
+
+
+def S31(t, u):                                                          # FORGET: a soldier turns and walks home
+    tf = W_('FORGET', st('c4p1')); cam = (560, 540, 2.3); back = t > tf + 1.4
+    if not back: cv = compose('people', cam, [P('x_soldier_blank' if t > tf else 'soldier')])
+    else:
+        w = ease(ramp(t, tf + 1.4, tf + 7)); cv = compose('people', cam, [P(f'x_soldier_back_{flick(t, 2, 4)}', s=lerp(1, 0.45, w), pivot=(560, 980), dy=-w * 80)])
+    text(cv, cam, 560, 330, 'FORGET', 70, (255, 244, 220), FI, alpha=ramp(t, tf, tf + 0.25) * (1 - ramp(t, tf + 1.3, tf + 1.7)))
+    return grade(arr(cv), t)
+
+
+def S32(t, u):                                                          # a D-class walks towards it; LEAVE; he stops
+    tl = W_('LEAVE'); cam = (1300, 560, 2.0)
+    if t < tl + 0.2:
+        w = ease(ramp(t, W_('prisoner'), tl)); cv = compose('people', cam, [P(f'x_dclass_walk_{flick(t, 2, 4)}', s=lerp(0.7, 1.0, w), pivot=(1300, 980))])
+    else: cv = compose('people', cam, [P('dclass')])
+    k = ramp(t, tl, tl + 0.25) * (1 - ramp(t, tl + 1.6, tl + 2.0))
+    text(cv, cam, 1300, 330, 'LEAVE', 70, (255, 244, 220), FI, alpha=k)
+    a = arr(cv); glow(a, 1300, 330, 160, (255, 220, 160), 0.35 * k, cam)
+    return grade(a, t)
+
+
+def S33(t, u):                                                          # he refuses; a flash; then the research tent goes dark, lamp by lamp
+    tt_ = W_('terminated'); tr = W_('researchers')
+    if t < tr:
+        a = arr(compose('people', (1300, 560, 2.0), [P('dclass')]))
+        if t > tt_ + 0.4: a = a * 0 + 3
+        f = ramp(t, tt_ + 0.3, tt_ + 0.35) * (1 - ramp(t, tt_ + 0.35, tt_ + 0.5))
+        return grade(xfade(a, a * 0 + 250, f), t, shake=6 * f)
+    cam = lerp3((960, 640, 1.2), (960, 660, 1.35), ease(ramp(t, tr, tr + 4)))
+    off = [t > tr + 1.0 + i * 0.5 for i in range(6)]
+    a = arr(compose('people', cam, [P('x_tent')] + [P(f'x_lamp_{i}', alpha=0 if off[i] else 1) for i in range(6)]))
+    for i in range(6):
+        if not off[i]: glow(a, 480 + i * 190, 620, 60, (255, 220, 140), 0.4, cam)
+    return grade(a, t, vig=0.85)
+
+
+def S34(t, u):                                                          # the file: a black bar where the answer should be
+    k = ease(ramp(u, 0.2, 0.7))
+    return grade(arr(compose('file', (960, 560, 1.3), [P('folder'), P('page'), P('bar', sx=max(k, 0.01), pivot=(610, 600))])), t)
+
+
+def S35(t, u):                                                          # long ago: the Founder; PREPARE fills the sky
+    tp = W_('PREPARE', st('c4p2')); cam = lerp3((700, 620, 1.3), (700, 560, 1.7), ease(u / 15))
+    cv = compose('founder', cam, [P('founder' if t < W_('Founder', tp) else 'x_founder_up', dy=wob(t, 0.3, 2))])
+    k = ramp(t, tp, tp + 0.3) * (1 - ramp(t, tp + 3, tp + 4))
+    text(cv, (960, 540, 1.0), 960, 220, 'PREPARE', 140, (255, 248, 230), FI, alpha=k)
+    a = arr(cv); glow(a, 960, 220, 500, (255, 240, 200), 0.4 * k, (960, 540, 1.0))
+    return grade(a, t, tint=(1.04, 0.96, 0.84), shake=4 * ramp(t, tp, tp + 0.1) * (1 - ramp(t, tp + 0.1, tp + 0.8)))
+
+
+def S36(t, u):                                                          # cells, guards, files: all of it obeying one word
+    tb = W_('But', st('c4p2') + 15)
+    if t >= tb - 0.3:
+        cv = Image.new('RGBA', (W, H), (4, 4, 4, 255)); text(cv, (960, 540, 1.0), 960, 540, 'PREPARE.', 110, (210, 30, 30), FI, alpha=ramp(t, tb - 0.3, tb))
+        return grade(arr(cv), t, vig=0.9)
+    seg = int(u / 2.6) % 3
+    if seg == 0: cv = compose('site', (1000, 600, 1.2), [P('beam_0', rot=wob(t, 0.12, 18), pivot=(340, 420), alpha=0.18), P('cell_0'), P('cell_1'), P('cell_2')])
+    elif seg == 1: cv = compose('people', (560, 540, 2.0), [P('soldier')])
+    else: cv = compose('file', (960, 540, 1.0), [P('folder'), P('folder_logo')])
+    text(cv, (960, 540, 1.0), 960, 540, 'PREPARE', 220, (255, 255, 255), FI, alpha=0.12)
+    return grade(arr(cv), t)
+
+
+def S_ch5(t, u): return card(t, 5, en('c4p2'), st('c5p1'))
+
+
+# ================================================================ CHAPTER 5: THE GARDEN (s37-s43)
+def S37(t, u):                                                          # behind it, the gate: push in; a crack of green light
+    cam = lerp3((960, 500, 1.0), (960, 560, 1.5), ease(u / 7.3))
+    a = giant_frame(cam, t, eyes='live'); glow(a, 960, 600, 180, (150, 255, 190), 0.25 + 0.1 * math.sin(t * 2), cam)
+    return grade(a, t)
+
+
+def S38(t, u):                                                          # a long-range photo develops: a garden, and more like it
+    cam = lerp3((960, 540, 1.0), (960, 520, 1.2), ease(u / 7.4))
+    a = arr(compose('garden', cam, [P('photo'), P('fruit')]))
+    return grade(xfade(a * 0 + 235, a, ease(ramp(u, 0.0, 2.5))), t, tint=(1.0, 0.98, 0.92))
+
+
+def S39(t, u):                                                          # one tree; its fruit scribbled out
+    k = ramp(u, 0.6, 1.6)
+    return grade(arr(compose('garden', (960, 640, 2.6), [P('photo'), P('fruit'), P('scribble', sx=max(k, 0.01), pivot=(910, 620))])), t, tint=(1.0, 0.98, 0.92))
+
+
+def S40(t, u):                                                          # tablets and a scroll; the place name blacked out
+    tb = W_('blacked', st('c5p1')); cam = lerp3((960, 540, 1.0), (1340, 560, 1.6), ease(ramp(t, tb - 2, tb)))
+    k = ease(ramp(t, tb, tb + 0.4))
+    return grade(arr(compose('garden', cam, [P('x_texts'), P('x_bar', sx=max(k, 0.01), pivot=(1150, 560))])), t)
+
+
+def S41(t, u):                                                          # an old engraving: rivers, a garden, a guard with a flaming sword
+    cam = lerp3((960, 560, 1.0), (980, 560, 1.5), ease(u / 9.6))
+    a = arr(compose('garden', cam, [P('x_engraving')])); tb = W_('burning', st('c5p1') + 20)
+    glow(a, 1000, 700, 60, (255, 140, 60), 0.3 * ramp(t, tb, tb + 0.5), cam)
+    return grade(a, t, tint=(1.04, 0.98, 0.88))
+
+
+def S42(t, u):                                                          # Site 0 from outside; then inside, its one watcher
+    tin = W_('One', st('c5p2'))
+    if t < tin:
+        cam = lerp3((860, 640, 1.2), (780, 720, 1.8), ease(u / 8.9))
+        a = arr(compose('site0', cam, [P('hut'), P('beacon', alpha=1.0 if int(t * 1.5) % 2 == 0 else 0.2)])); glow(a, 700, 760, 80, (255, 220, 140), 0.3, cam)
+        return grade(a, t, tint=(0.94, 0.95, 1.03))
+    cam = lerp3((1000, 600, 1.2), (1040, 560, 1.6), ease(ramp(t, tin, tin + 10)))
+    a = arr(compose('site0', cam, [P('x_inside'), P('x_locker'), P('x_printer'), P('x_o5', dy=wob(t, 0.2, 2)), P('x_phone')], plate=False))
+    glow(a, 1660, 600, 120, (255, 220, 150), 0.3, cam)
+    return grade(a, t)
+
+
+def S43(t, u):                                                          # he watches; the red phone; a locker of supplies and holy books
+    tw = W_('warn', st('c5p2')); tl = W_('supplies', st('c5p2'))
+    cam = lerp3((1300, 500, 1.6), (1240, 600, 2.0), ease(ramp(t, tw - 1, tw + 1))) if t < tl - 0.5 else lerp3((1240, 600, 2.0), (280, 640, 1.8), ease(ramp(t, tl - 0.5, tl + 0.8)))
+    ring = tw < t < tl and int(t * 8) % 2 == 0
+    a = arr(compose('site0', cam, [P('x_inside'), P('x_locker'), P('x_printer'), P('x_o5'), P('x_phone', dx=3 if ring else 0)], plate=False))
+    glow(a, 1600, 470, 30, (255, 90, 50), 0.5, cam)
+    if ring: glow(a, 1245, 590, 60, (255, 60, 40), 0.4, cam)
+    return grade(a, t)
+
+
+def S_ch6(t, u): return card(t, 6, en('c5p2'), st('c6p1'))
+
+
+# ================================================================ CHAPTER 6: THE BROTHERS (s44-s48)
+def S44(t, u):                                                          # Able: chains, blades, a grin
+    cam = lerp3((560, 560, 1.4), (560, 520, 1.9), ease(u / 15))
+    return grade(arr(compose('brothers', cam, [P('able', dy=wob(t, 0.4, 2)), P('blades', dy=wob(t, 0.4, 2)), P('tag_able')])), t)
+
+
+def S45(t, u):                                                          # he turns his back and sits down
+    k = ease(ramp(u, 0, 0.8))
+    return grade(arr(compose('brothers', (560, 640, 1.6), [P('x_able_sit', alpha=k), P('able', alpha=1 - k), P('blades', alpha=1 - k)])), t)
+
+
+def S46(t, u):                                                          # Cain: calm, the mark on his brow
+    cam = lerp3((1340, 560, 1.4), (1340, 420, 2.4), ease(u / 13.6))
+    return grade(arr(compose('brothers', cam, [P('cain'), P('tag_cain')])), t)
+
+
+def S47(t, u):                                                          # Cain walks back towards the gate; every eye opens and turns to him
+    td = W_('distressed'); tb = W_('blacked', td)
+    if t >= tb - 0.1:
+        cv = Image.new('RGBA', (W, H), (226, 220, 204, 255)); draw(cv, *load('file')[1]['bar'], P('bar', s=1.4), (960, 540, 1.0))
+        return grade(arr(cv), t)
+    cam = lerp3((900, 640, 1.3), (960, 600, 1.6), ease(u / 8))
+    cv = compose('line', cam, [P('posts')]); giant(cv, cam, t, base=(960, 872, 0.32), eyes=('wake', td - 0.5, td + 1.0))
+    w = ease(ramp(u, 0, 8)); nm = 'x_cain_afraid' if t > td else f'x_cain_walk_{flick(t, 2, 3)}'
+    draw(cv, *load('brothers')[1][nm], P(nm, s=lerp(0.3, 0.13, w), pivot=(1340, 980), dx=lerp(-720, -440, w), dy=lerp(40, -95, w)), cam)
+    a = arr(cv); glow(a, 960, 820, 140, (255, 120, 40), 0.3, cam)
+    return grade(a, t, shake=2 * (t > td))
+
+
+def S48(t, u):                                                          # ALL EXPERIMENTS FORBIDDEN; the monsters' march erased
+    tf = W_('banned'); tm = W_('walking', tf)
+    if t < tm - 0.3:
+        k = ramp(t, tf - 0.1, tf + 0.1)
+        cv = compose('file', (960, 540, 1.0), [P('folder'), P('folder_logo'), P('st_forbidden', s=lerp(1.6, 1.0, k), alpha=k)])
+        return grade(arr(cv), t, shake=5 * (k - ramp(t, tf + 0.1, tf + 0.5)))
+    cam = (960, 600, 1.2); cv = compose('line', cam, [P('posts')]); giant(cv, cam, t, base=(1100, 872, 0.22), eyes='open')
+    pcs = load('site')[1]; m = ease(ramp(t, tm, tm + 4)); er = ramp(t, en('c6p3') - 1.6, en('c6p3') - 0.2)
+    for i in range(3):
+        cx0 = 420 + i * 540
+        draw(cv, *pcs[f'card_{i}'], P(f'card_{i}', s=0.25, pivot=(cx0, 540), dx=lerp(200, 600, m) + i * 120 - cx0, dy=880 - 540 + wob(t, 2, 6, i), alpha=1 - er), cam)
+    a = arr(cv); glow(a, 1100, 830, 100, (255, 120, 40), 0.3, cam)
+    return grade(a, t)
+
+
+def S_ch7(t, u): return card(t, 7, en('c6p3'), st('c7p1'))
+
+
+# ================================================================ CHAPTER 7: THE MESSAGE (s49-s53)
+def printer(cv, cam, t, t0):
+    pcs = load('site0')[1]; k = ease(ramp(t, t0, t0 + 6))
+    draw(cv, *pcs['x_paper'], P('x_paper', dy=lerp(330, 0, k)), cam)
+    draw(cv, *pcs['x_printer'], P('x_printer', dx=(1 if int(t * 20) % 2 and k < 1 else 0)), cam)
+
+
+def S49(t, u):                                                          # the printer starts by itself: THE GATE IS OPEN
+    cam = lerp3((900, 560, 1.4), (680, 560, 2.2), ease(u / 6))
+    cv = compose('site0', cam, [P('x_inside'), P('x_locker'), P('x_o5')], plate=False); printer(cv, cam, t, st('c7p1') + 0.5)
+    to = W_('open', st('c7p1')); k = ramp(t, to - 0.6, to) * (1 - ramp(t, to + 2.5, to + 3))
+    text(cv, (960, 540, 1.0), 960, 200, 'THE GATE IS OPEN', 90, (240, 236, 226), FCB, alpha=k)
+    return grade(arr(cv), t)
+
+
+def S50(t, u):                                                          # through the telescope: it has not moved
+    a = giant_frame((960, 480, 1.4), t, eyes='shut', face_eye='s')
+    m = (np.hypot(XX - W / 2, YY - H / 2) < 470)[..., None]
+    return grade(a * m + 3 * (~m), t)
+
+
+def S51(t, u):                                                          # the date on the paper: years ahead
+    td = W_('dated', st('c7p2')); cam = lerp3((680, 520, 2.2), (760, 660, 5.0), ease(ramp(t, td - 1.5, td + 0.5)))
+    return grade(arr(compose('site0', cam, [P('x_inside'), P('x_paper'), P('x_printer')], plate=False)), t)
+
+
+def S52(t, u):                                                          # every Foundation site lights red at once
+    cam = lerp3((960, 540, 1.0), (960, 540, 1.1), ease(u / 9))
+    a = arr(compose('worldmap', cam, [P('map'), P('dots', alpha=ramp(u, 0.5, 1.0))]))
+    dots = json.load(open(os.path.join(HERE, 'out', 'sites.json'))); p = 0.5 + 0.5 * math.sin(t * 6)
+    for x, y in dots: glow(a, x, y, 22, (255, 40, 30), (0.4 + 0.3 * p) * ramp(u, 0.5, 1.0), cam)
+    return grade(a, t)
+
+
+def S53(t, u):                                                          # the printout ends mid-word; the last word blacked out
+    tb = W_('blacked', st('c7p3')); cam = (680, 560, 2.6)
+    cv = compose('site0', cam, [P('x_inside'), P('x_paper'), P('x_printer')], plate=False)
+    k = ease(ramp(t, tb, tb + 0.4))
+    if k > 0:                                                           # a black bar over the last printed line
+        d = ImageDraw.Draw(cv); x0, y0 = to_screen(728, 604, cam); x1, y1 = to_screen(728 + 76 * k, 628, cam)
+        d.rectangle((x0, y0, x1, y1), fill=(12, 10, 10, 255))
+    return grade(arr(cv), t)
+
+
+# ================================================================ ENDING (s54-s56)
+def S54(t, u):                                                          # wide: the guard, the sword, the word
+    cam = lerp3((960, 540, 1.0), (960, 300, 1.6), ease(u / 20))
+    return grade(giant_frame(cam, t, eyes='live'), t)
+
+
+def S55(t, u):                                                          # push into the big eye; it closes
+    cam = lerp3((960, 300, 1.6), (960, 259, 5.0), ease(u / 5.9))
+    lid = 'o' if u < 4.2 else ('h' if u < 4.5 else 's')
+    return grade(xfade(giant_frame(cam, t, eyes='open', face_eye=lid), BLACK, ramp(u, 4.8, 5.9)), t)
+
+
+def S56(t, u):                                                          # black; RULE 001
+    cv = Image.new('RGBA', (W, H), (4, 4, 4, 255)); k = ramp(u, 0.6, 0.8)
+    draw(cv, *load('cards')[1]['x_rule'], P('x_rule', s=lerp(1.5, 1.0, k), alpha=k), (960, 540, 1.0))
+    return grade(arr(cv), t, vig=0.9, shake=5 * (k - ramp(u, 0.8, 1.2)))
+
+
+def S_black(t, u): return grade(BLACK.copy(), t)
+
+
 # ================================================================ the cut list
+c2, c3, c4, c5, c6, c7 = st('c2p1'), st('c3p1'), st('c4p1'), st('c5p1'), st('c6p1'), st('c7p1')
 SHOTS = [(0.0, 'S01'), (2.5, 'S02'), (8.3, 'S03'), (12.1, 'S04'), (17.7, 'S05'), (22.5, 'S06'), (29.6, 'S07'), (W_('built') - 0.3, 'S08'),
          (W_('This', 36) - 0.2, 'S09'),
-         (st('c1p1') - 0.0, 'S10'), (W_('Each', st('c1p1')) - 0.2, 'S11'), (W_('That', W_('Each', st('c1p1'))) - 0.2, 'S12'),
+         (st('c1p1'), 'S10'), (W_('Each', st('c1p1')) - 0.2, 'S11'), (W_('That', W_('Each', st('c1p1'))) - 0.2, 'S12'),
          (st('c1p2') - 0.6, 'S13'), (W_('Level', st('c1p2')) + 1.2, 'S14'), (W_('Even', st('c1p2')) - 0.2, 'S15'), (W_('But', st('c1p2') + 30) - 0.2, 'S16'),
-         (en('c1p2') + 0.3, 'S_ch2')]
-TEST_END = st('c2p1')
+         (en('c1p2') + 0.3, 'S_ch2'),
+         (c2, 'S17'), (W_('And', c2) - 0.2, 'S18'), (W_('So', c2 + 10) - 0.2, 'S19'), (st('c2p2') - 0.1, 'S20'), (W_('Light', c2) - 0.2, 'S21'),
+         (W_('In', st('c2p2') + 15) - 0.2, 'S22'), (W_('giant', st('c2p2') + 30) - 0.5, 'S23'), (en('c2p2') + 0.3, 'S_ch3'),
+         (c3, 'S24'), (W_('Foundation', c3) - 0.2, 'S25'), (W_('flew', c3) - 0.4, 'S26'), (st('c3p2') - 0.1, 'S27'),
+         (W_('Distance', c3) - 0.2, 'S29'), (en('c3p2') + 0.3, 'S_ch4'),
+         (c4, 'S30'), (W_('Most', c4) - 0.2, 'S31'), (W_('Foundation', c4 + 20) - 0.2, 'S32'), (W_('He', W_('LEAVE') + 1) - 0.2, 'S33'),
+         (W_('file', c4 + 38) - 0.4, 'S34'), (st('c4p2') - 0.1, 'S35'), (W_('Every', st('c4p2')) - 0.2, 'S36'), (en('c4p2') + 0.3, 'S_ch5'),
+         (c5, 'S37'), (W_('A', c5 + 6) - 0.2, 'S38'), (W_('One', c5) - 0.2, 'S39'), (W_('Founder', c5) - 0.4, 'S40'), (W_('But', c5 + 20) - 0.2, 'S41'),
+         (st('c5p2') - 0.1, 'S42'), (W_('His', st('c5p2')) - 0.2, 'S43'), (en('c5p2') + 0.3, 'S_ch6'),
+         (c6, 'S44'), (W_('He', c6 + 10) - 0.2, 'S45'), (st('c6p2') - 0.1, 'S46'), (W_('The', st('c6p2') + 12) - 0.2, 'S47'), (st('c6p3') - 0.1, 'S48'),
+         (en('c6p3') + 0.3, 'S_ch7'),
+         (c7, 'S49'), (st('c7p2') - 0.1, 'S50'), (W_('Until', st('c7p2')) - 0.2, 'S51'), (st('c7p3') - 0.1, 'S52'), (W_('The', st('c7p3') + 5) - 0.2, 'S53'),
+         (en('c7p3') + 0.3, 'S_black'), (st('c8p1') - 0.1, 'S54'), (W_('Foundation', st('c8p1') + 15) - 0.2, 'S55'), (W_('Foundation', st('c8p1') + 15) + 5.7, 'S56')]
+TEST_END = END
 
 
 def frame(t):
