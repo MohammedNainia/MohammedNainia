@@ -1,0 +1,105 @@
+SCP-003 THE BIOLOGICAL MOTHERBOARD: animated shot list  (16:9, 9:04, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json); shots are cut on the words in anim.py. Sets are in art/sets.py.
+
+Movement rules (same as episode 2):
+- A new picture for every sentence. Nothing holds longer than about 7 s; scary beats cut every 2-4 s.
+- Never the same camera move twice in a row: PUSH, PULL, TRACK, TILT, POV, LOCK, WHIP, RACK.
+- The board is always alive: hair traces twitch, the processor light breathes, the runes flicker in a pattern, the
+  thermometer needle trembles, generator lamps blink, the emergency lamp turns.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (card, stamp, counter, redaction).
+- Re-hooks with 2 s of near silence before them: 0:00 (the board), 3:50 (the hand rule), 6:18 (the breach).
+- Design: the board and tablet are the ones from our Short "Never Let It Get Cold" (motherboard/art), painted at 16:9.
+
+ID   MOVE   SET       PICTURE / ANIMATION                                                                   TAKE
+---- ------ --------- ------------------------------------------------------------------------------------- ----
+COLD OPEN                                                                                                   c0p1 (2.5-33.9)
+a01  LOCK   boardc    Black. Runes flicker on, one by one, round the stone. Then the board under them.
+a02  PUSH   boardc    "chitin, hair and fingernails": slow push across the board; a hair trace twitches.
+a03  TRACK  vault     "stone slab carved with runes": the vault wide, the plinth under one hard lamp.
+a04  INSERT file      The thermometer dial: needle at 102. "warm, it sleeps": the processor light breathes slow.
+a05  RACK   boardc    "gets cold": the needle drops (dial blur) -> board sharp: its edges creep over the stone.
+a06  PUSH   boardc    "starts to learn": eyes open on the board, all at once.
+a07  TITLE  file      SCP-003 THE BIOLOGICAL MOTHERBOARD, stamped.
+
+CH1 THE CALL                                                                                                c1p1 (37.9-76.9)
+b01  PULL   viewers   A dim room, four remote viewers in chairs, eyes closed, pads on their knees.
+b02  TRACK  viewers   Along the row; each pencil moving by itself. Card: SRV-04 BETA.
+b03  INSERT viewers   The four pads side by side: the same glowing tablet on every one.
+b04  PUSH   viewers   One viewer's face; her eyelids flicker; rune light on her face.
+b05  WHIP   file      A map table: three other markers move toward the same spot (other organisations).
+b06  LOCK   boardc    "asking for help": the runes pulse, three short, three long.
+
+CH2 TWO PIECES                                                                                              c2p1 (80.4-118.1)
+c01  GRAPH  file      The split card: 003-1 THE BOARD | 003-2 THE TABLET.
+c02  TRACK  boardc    Slow track over the board: paths, chips, sockets.
+c03  INSERT boardc    Macro: a fingernail chip with chipped red polish. "Hair. Nails."
+c04  LOCK   file      Two timelines: first circuit board 1947 ... the board, thousands of years earlier.
+c05  PUSH   boardc    "alive. And aware.": the processor light opens like an eye.
+                                                                                                            c2p2 (119.1-158.2)
+c06  TILT   boardc    Down off the board onto the tablet's runes; they flicker in a pattern.
+c07  PULL   vault     Inside the stone, drawn as a cut-away: machine parts, a weak core light.
+c08  LOCK   vault     Heat shimmer, then light, then a sickly green pulse off the tablet.
+c09  PUSH   boardc    "To be a cage.": runes brighten all round the board like bars.
+c10  INSERT file      Power meter: the core charge, a needle sinking over "centuries".
+
+CH3 THE COLD                                                                                                c3p1 (161.7-193.5)
+d01  INSERT file      The dial: 35 is marked red. "Better still, above 100."
+d02  LOCK   boardc    Below 35: the board shivers; the edges spread onto the stone, onto the floor.
+d03  TRACK  vault     Floor level: chitin creeping over a metal grate, the grate dissolving into it.
+d04  INSERT boardc    "Dead skin. Hair. Teeth. Nails.": the growth front, nails and hair in it.
+                                                                                                            c3p2 (194.5-228.7)
+d05  PULL   star      The vault from the door: the brittle star filling the room, five arms up the walls.
+d06  TILT   star      Up an arm to the central processor, three metres wide, its light breathing.
+d07  PUSH   star      Eyes open along the arms; they turn to the camera.
+d08  TRACK  star      The walls: converted into something wet and patterned (the unknown material).
+d09  LOCK   star      The tablet in the middle, untouched; a radiation burst (white ring); the arms shrink back.
+
+CH4 HOLD ON                                                                                                 c4p1 (232.2-262.8)
+e01  POV    hand      A gloved hand reaches toward the board; it stops; the board's hairs lean toward it.
+e02  INSERT boardc    "It copies the living thing": a template of a hand grows on the board, in chitin.
+e03  LOCK   file      Graph: growth speed falling, 20% to 90% (bar slides).
+e04  PUSH   boardc    The processor light flickering fast: busy.
+                                                                                                            c4p2 (263.8-310.6)
+e05  LOCK   vault     Red emergency light. The generators' lamps go out, one by one. The hum dies.
+e06  PUSH   vault     The guard in the dark. He pulls off a glove.
+e07  INSERT hand      His bare palm comes down on the board. Hold.
+e08  TRACK  hand      Hair traces curl up round his fingers and wrist. He does not let go.
+e09  GRAPH  file      Stamp: STERILISATION. A parasite under glass (a worm) with a red X.
+
+CH5 GLORIA                                                                                                  c5p1 (314.1-345.2)
+f01  PULL   vault     White coats round the tablet, clipboards; runes flickering faster.
+f02  INSERT file      A rune printout: LK-CLASS RESTRUCTURING EVENT, a globe re-drawn.
+f03  LOCK   file      The order: O5-10, CONTINUE. Stamp.
+                                                                                                            c5p2 (346.2-374.4)
+f04  PUSH   boardc    The board doubles; a white flash; the new growth crumbles to grey dust.
+f05  INSERT boardc    The runes go dead grey. A clock: 3:00:00 counting.
+f06  TRACK  vault     Seven generators, numbered III to IX, one after another light up.
+f07  LOCK   vault     "And then Gloria did it again.": the white coats step up to the glass. Silence.
+
+CH6 INCIDENT 003-04                                                                                         c6p1 (377.9-407.9)
+g01  LOCK   gallery   Nine researchers behind the glass. The tablet flashes; the board stops; then moves.
+g02  INSERT file      A stopwatch: 0:36.
+g03  WHIP   gallery   The glass breaks; limbs pour into the gallery.
+g04  PULL   gallery   The nine, wrapped in limbs, held still. Fifteen minutes: a clock spins.
+                                                                                                            c6p2 (408.9-420.7)
+g05  TILT   gallery   Slow tilt up the woman: three metres, tendrils from her hair and spine.
+g06  PUSH   gallery   Her face. Her mouth opens.
+                                                                                                            c6p3 (421.7-487.1)
+g07  GRAPH  file      DATA EXPUNGED bar. Dr Tilda Moose's photo and the interview page.
+g08  POV    gallery   Through a researcher's eyes: bright shapes, the voice in their heads (image wobble).
+g09  INSERT gallery   One man's memories as paper cut-outs swirling (a house, a dog, a girl).
+g10  LOCK   gallery   Three researchers pulled apart into paper pieces, then reassembled.
+g11  RACK   gallery   The doorway: a stranger in a suit with a squad. Blur. DATA EXPUNGED.
+g12  INSERT vault     Agent Jackson throws the breaker; the generators' lamps come on; heat shimmer.
+g13  PULL   gallery   The woman sinks back into a board. The nine on the floor, alive.
+g14  TRACK  gallery   The changed walls: still changed.
+g15  GRAPH  file      Stamps: O5-10 REMOVED. M03-GLORIA SUSPENDED.
+
+ENDING                                                                                                      c7p1 (490.6-536.2)
+h01  PUSH   file      Moose's photo. "paradise".
+h02  LOCK   inserts   A world of the board's paradise, cut-out, too bright and wrong; then a dog; then a housefly.
+h03  TRACK  vault     "be there first": the vault, the tablet, guards at the door.
+h04  INSERT boardc    "never had time to finish": a half-built human template on the board.
+h05  PULL   vault     The tablet, the runes flickering slower. Seven generators humming. Dial at 101.
+h06  LOCK   boardc    "Waiting to get cold.": the processor light breathes once. Black.
+     CARD             RULE 003: NEVER LET IT GET COLD. IF THE LIGHTS GO OUT, HOLD ON.  End screen.
