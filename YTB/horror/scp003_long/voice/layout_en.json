@@ -1,0 +1,121 @@
+[
+ {
+  "name": "c0p1",
+  "chapter": 0,
+  "start": 2.5,
+  "end": 33.89,
+  "offset": 2.5,
+  "audio": "c0p1"
+ },
+ {
+  "name": "c1p1",
+  "chapter": 1,
+  "start": 37.89,
+  "end": 76.88,
+  "offset": 37.89,
+  "audio": "c1p1"
+ },
+ {
+  "name": "c2p1",
+  "chapter": 2,
+  "start": 80.38,
+  "end": 118.06,
+  "offset": 80.38,
+  "audio": "c2p1"
+ },
+ {
+  "name": "c2p2",
+  "chapter": 2,
+  "start": 119.06,
+  "end": 158.21,
+  "offset": 119.06,
+  "audio": "c2p2"
+ },
+ {
+  "name": "c3p1",
+  "chapter": 3,
+  "start": 161.71,
+  "end": 193.47,
+  "offset": 161.71,
+  "audio": "c3p1"
+ },
+ {
+  "name": "c3p2",
+  "chapter": 3,
+  "start": 194.47,
+  "end": 228.67,
+  "offset": 194.47,
+  "audio": "c3p2"
+ },
+ {
+  "name": "c4p1",
+  "chapter": 4,
+  "start": 232.17,
+  "end": 262.79,
+  "offset": 232.17,
+  "audio": "c4p1"
+ },
+ {
+  "name": "c4p2",
+  "chapter": 4,
+  "start": 263.79,
+  "end": 310.62,
+  "offset": 263.79,
+  "audio": "c4p2"
+ },
+ {
+  "name": "c5p1",
+  "chapter": 5,
+  "start": 314.12,
+  "end": 345.2,
+  "offset": 314.12,
+  "audio": "c5p1"
+ },
+ {
+  "name": "c5p2",
+  "chapter": 5,
+  "start": 346.2,
+  "end": 374.38,
+  "offset": 346.2,
+  "audio": "c5p2"
+ },
+ {
+  "name": "c6p1",
+  "chapter": 6,
+  "start": 377.88,
+  "end": 407.86,
+  "offset": 377.88,
+  "audio": "c6p1"
+ },
+ {
+  "name": "c6p2",
+  "chapter": 6,
+  "start": 408.86,
+  "end": 420.66,
+  "offset": 408.86,
+  "audio": "c6p2"
+ },
+ {
+  "name": "c6p3",
+  "chapter": 6,
+  "start": 421.66,
+  "end": 487.13,
+  "offset": 421.66,
+  "audio": "c6p3"
+ },
+ {
+  "name": "c7p1",
+  "chapter": 7,
+  "start": 490.63,
+  "end": 536.19,
+  "offset": 490.63,
+  "audio": "c7p1"
+ },
+ {
+  "name": "END",
+  "chapter": null,
+  "start": 544.2,
+  "end": 544.2,
+  "offset": 544.2
+ }
+]
