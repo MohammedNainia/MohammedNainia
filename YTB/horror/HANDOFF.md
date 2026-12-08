@@ -163,6 +163,10 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   render.py, post.py, thumb.py). Thumbnail: Artlist Nano Banana 2 from our Watcher as reference, throne pose after the Solo
   Leveling statue scene, crowd at its feet, text SAVIOR / OR EXECUTIONER? (user picked E). Title "SCP-001 The Gate Guardian:
   Savior or Executioner? (SCP Explained)", 20 tags, chapters in the description. https://www.youtube.com/watch?v=B9UxugAhSuc: posted 2026-12-06.
+- SCP-008 "I Feel Fine" (9:16, 54.9 s, YTB/horror/feelfine): Grandpa narrator, Haru on screen, ends with a CTA to the latest
+  long video (SCP-003 https://www.youtube.com/watch?v=cBuampWxRwg). First Artlist thumbnail for a Short (thumb_art.py, option 4).
+  Title "SCP-008: He Said He Felt Fine #shorts #scp #horror", 13 tags; https://www.youtube.com/watch?v=vKxlZvCXPUA: posted 2026-12-08.
+  To do (user, in Studio): set its Related video to SCP-003.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
