@@ -28,6 +28,10 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   ([whispering], [softly], [nervous], [scared]). See YTB/horror/VOICE.md. Second voices: "Assistance" (id 44) was Mum.
 - Captions: white, sentence-safe chunks; other speakers in pink italic. Hook text on frame 0; reels loop (last frame = first).
 - Loudness -14 LUFS (two-pass loudnorm in each post.py).
+- THUMBNAILS: ALWAYS made on Artlist (user rule, 2026-12-08; image spend for thumbnails is approved). Nano Banana 2 I2I 2K,
+  9:16 (or 16:9 for long videos), 4 images per call (~520 credits), with clean frames from our own reel uploaded as style
+  references so it matches the episode; prompt says "no text". Our script then adds the SCP tag and title words
+  (see feelfine/thumb_art.py). No Haru on thumbnails.
 
 ## Skills
 - writing-principles + storyteller (.claude/skills): use them to write and audit every script (causality, a flaw/choice for Haru, setups that pay off, no explaining feelings).
