@@ -1,0 +1,52 @@
+I FEEL FINE (SCP series reel 8), adapted from SCP-008 "Zombie Plague", SCP Wiki, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-008, SCP Wiki (scp-wiki.wikidot.com/scp-008), CC BY-SA 3.0."
+Target under 55 s. DRAFT 3, approved by the user (2026-12-08).
+New reel format: the Grandpa narrator (Artlist "Spuds Oxley - Grandpa") tells the story; Haru is on screen as the person it
+happens to. The lore is kept light: the full explanation lives in the long videos. Every reel now ends with a CTA card that
+sends viewers to the latest long episode (now SCP-003, https://www.youtube.com/watch?v=cBuampWxRwg); in Studio the user sets
+the Short's Related video to it.
+
+Lore used (from the article): Euclid; a prion; 100% infectious, 100% lethal; spread by any bodily fluid; symptoms within 3 h
+(fever), coma about 20 h later counts as death, then the body gets up; thick blood, gunshots barely bleed; moves toward the
+sights and sounds of the living. The site burns itself on a breach, a power failure, or 8 hours with no word from it.
+G2 sites have no evacuation procedure. OUR STORY (not in the article): Dr Reyes hides a torn glove; Haru keeps his secret.
+
+ONE IDEA: a kept secret in a place built to burn.
+ENDING FEELING: the clock is at the last minute, he is at her door, and she may be next.
+MONSTER: Reyes, shown only in pieces (the torn glove, the sweat, a shadow under the door, the knocking) until the last line.
+SOUND SIGNATURE: a slow knock, and a voice that says it feels fine.
+
+DESIGN DETAIL
+The site: a white sterile corridor, red hazard stripes, a sealed steel door with a small round window; the sample room with a
+glove box and a rack of red-capped vials marked 008; a wall clock and a red digital SILENCE TIMER (00:00:00 counting up).
+Reyes: middle-aged, thin glasses, a white coat; first healthy, then grey and sweating, eyes bloodshot; at the end only his
+shadow under her door and his fingers on the window.
+Haru: the jointed puppet in her grey coverall and LEVEL 3 badge.
+The file: "SCP-008 / ZOMBIE PLAGUE / CLASS: EUCLID", the danger scale with EUCLID ringed, a biohazard mark.
+The CTA card: "FULL FILE" over the SCP-003 thumbnail and its title, a red arrow down.
+
+ENGLISH (voice/en: NARR = Spuds Oxley - Grandpa; REYES = a second male voice, made weak and hoarse in build.py)
+n1   NARR      Haru worked at the site that keeps SCP-008. A plague that kills everyone it touches. And the site has no way out.
+               (the file and the danger scale, EUCLID ringed; then the sealed door, no EXIT sign anywhere)
+n2   NARR      One night, Doctor Reyes tore his glove in the sample room. Only Haru saw it.
+               (the glove box, red vials; a glove splits at the finger; Haru behind the glass, her eyes)
+x3   CUT       (He begged her not to tell. Cut for length: Reyes's own line says it.)
+r3   REYES     I feel fine. Really. I feel fine.
+               (CU Reyes, smiling too hard, hiding his hand)
+n4   NARR      Three hours later, he was burning up. She kept his secret.
+               (Reyes in his room, sweat, a thermometer at 40; Haru walking away down the corridor)
+n5   NARR      By midnight, he'd stopped answering his door. She could hear him walking. Back and forth. Back and forth.
+               (his door; the shadow under it passes, and passes again)
+n6   NARR      Haru knew the rule. If the site goes silent for eight hours, it burns. With everyone inside.
+               (the rule on the wall, the incinerator vents, the SILENCE TIMER at 00:00)
+n7   NARR      At dawn, the radio went dead. Someone had cut the line.
+               (the radio room: static, a cut cable hanging, the timer starts counting)
+n8   NARR      Seven hours, fifty-nine minutes. Something knocked on her door. Slowly.
+               (timer 07:59; Haru's door from inside; three slow knocks; she backs away)
+x9   CUT       (And Reyes's voice, over and over. Cut for length: the knock leads straight into his voice.)
+r9   REYES     I feel fine. I feel fine.
+               (fingers on the little round window; grey; a smear)
+n10  NARR      Haru looked down at her hand. There was a scratch on it. She didn't remember getting it.
+               (her palm, a thin red scratch; the timer flips to 08:00; white. RULE 008: NEVER KEEP THE SECRET)
+cta  NARR      The full explanation? Watch our last file, SCP-003. Linked below.
+               (FULL FILE card: the SCP-003 thumbnail and title, an arrow down)

@@ -1,0 +1,137 @@
+{
+ "amb_drone": [
+  "https://cdn.pixabay.com/download/audio/2026/02/10/audio_3309cf5b66.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-deep-haunting-drone-482880/",
+  "Deep Haunting Drone by DRAGON-STUDIO"
+ ],
+ "amb_room": [
+  "https://cdn.pixabay.com/download/audio/2023/02/13/audio_b3a678ca3f.mp3",
+  "https://pixabay.com/sound-effects/household-the-ambience-room-tone-139064/",
+  "The Ambience Room Tone by SoundsForYou"
+ ],
+ "amb_facility": [
+  "https://cdn.pixabay.com/download/audio/2026/02/10/audio_95e066195d.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-creepy-industrial-hum-482882/",
+  "Creepy Industrial Hum by DRAGON-STUDIO"
+ ],
+ "glove": [
+  "https://cdn.pixabay.com/download/audio/2022/03/19/audio_c0b16bf044.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-rubber-glove-95527/",
+  "rubber glove by freesound_community"
+ ],
+ "static": [
+  "https://cdn.pixabay.com/download/audio/2025/04/06/audio_7ad9983b3e.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-radio-static-323621/",
+  "Radio Static by DRAGON-STUDIO"
+ ],
+ "radio": [
+  "https://cdn.pixabay.com/download/audio/2022/03/13/audio_5751db3f28.mp3",
+  "https://pixabay.com/sound-effects/musical-015489-old-vintage-radio-54344/",
+  "015489_Old Vintage Radio by freesound_community"
+ ],
+ "heartbeat": [
+  "https://cdn.pixabay.com/download/audio/2025/07/09/audio_f722e59523.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-heartbeat-sound-372448/",
+  "Heartbeat Sound by DRAGON-STUDIO"
+ ],
+ "boom": [
+  "https://cdn.pixabay.com/download/audio/2025/10/10/audio_4146617901.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-cinematic-boom-01-414572/",
+  "Cinematic Boom 01 by DRAGON-STUDIO"
+ ],
+ "stamp": [
+  "https://cdn.pixabay.com/download/audio/2022/03/10/audio_c082c74781.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-traditional-stamp-44189/",
+  "traditional stamp by freesound_community"
+ ],
+ "marker": [
+  "https://cdn.pixabay.com/download/audio/2022/01/18/audio_53e7fa38bb.mp3",
+  "https://pixabay.com/sound-effects/household-marker-lineswav-14823/",
+  "Marker Lines.WAV by freesound_community"
+ ],
+ "alarm": [
+  "https://cdn.pixabay.com/download/audio/2022/03/24/audio_0f02cf58f0.mp3",
+  "https://pixabay.com/sound-effects/city-facility-siren-loopable-100687/",
+  "Facility Siren (Loopable) by freesound_community"
+ ],
+ "clock": [
+  "https://cdn.pixabay.com/download/audio/2025/06/10/audio_63b6707ae6.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-slow-cinematic-clock-ticking-357979/",
+  "Slow Cinematic Clock Ticking by DRAGON-STUDIO"
+ ],
+ "whoosh": [
+  "https://cdn.pixabay.com/download/audio/2025/07/18/audio_f5a010a2d7.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-whoosh-cinematic-376875/",
+  "Whoosh Cinematic by DRAGON-STUDIO"
+ ],
+ "hit_whoosh": [
+  "https://cdn.pixabay.com/download/audio/2025/12/21/audio_676c3953e6.mp3",
+  "https://pixabay.com/sound-effects/boom-swoosh-impact-454860/",
+  "Boom Swoosh Impact by Universfield"
+ ],
+ "ring": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_26756fac5b.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-ear-ringing-sound-effect-26746/",
+  "Ear Ringing Sound Effect by freesound_community"
+ ],
+ "burn_flash": [
+  "https://cdn.pixabay.com/download/audio/2023/02/18/audio_bf0a17dd8c.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-fire-swoosh-whoosh-short-139703/",
+  "Fire - Swoosh / Whoosh - Short by GregorQuendel_SoundDesign"
+ ],
+ "lights_off": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_128a0000f5.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-power-down-7103/",
+  "Power Down by freesound_community"
+ ],
+ "paper": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_84ed283853.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-sliding-hard-folder-80106/",
+  "Sliding Hard Folder by freesound_community"
+ ],
+ "knock": [
+  "https://cdn.pixabay.com/download/audio/2026/03/19/audio_a1b3fa2ece.mp3?filename=tanweraman-scary-knocking-wood-505142.mp3",
+  "/sound-effects/horror-scary-knocking-wood-505142/",
+  "Scary Knocking Wood by TanwerAman"
+ ],
+ "knock2": [
+  "https://cdn.pixabay.com/download/audio/2026/03/19/audio_261e2f33da.mp3?filename=tanweraman-door-knock-505136.mp3",
+  "/sound-effects/household-door-knock-505136/",
+  "Door Knock by TanwerAman"
+ ],
+ "steps": [
+  "https://cdn.pixabay.com/download/audio/2021/08/04/audio_ce285cbeb9.mp3?filename=freesound_community-indoor-footsteps-6385.mp3",
+  "/sound-effects/household-indoor-footsteps-6385/",
+  "Indoor Footsteps by freesound_community"
+ ],
+ "steps2": [
+  "https://cdn.pixabay.com/download/audio/2024/07/28/audio_cfdfb15e0d.mp3?filename=jarasnat-walking-in-the-building-sound-227690.mp3",
+  "/sound-effects/film-special-effects-walking-in-the-building-sound-227690/",
+  "Walking in the building sound by JARASNAT"
+ ],
+ "snip": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_af42cf550b.mp3?filename=freesound_community-scissors-69248.mp3",
+  "/sound-effects/film-special-effects-scissors-69248/",
+  "SCISSORS by freesound_community"
+ ],
+ "fire": [
+  "https://cdn.pixabay.com/download/audio/2025/08/30/audio_8046689b3d.mp3?filename=soundreality-blazing-fire-394355.mp3",
+  "/sound-effects/film-special-effects-blazing-fire-394355/",
+  "Blazing Fire by SoundReality"
+ ],
+ "furnace": [
+  "https://cdn.pixabay.com/download/audio/2025/03/24/audio_9a47413564.mp3?filename=audiopapkin-fire-in-furnace-318347.mp3",
+  "/sound-effects/film-special-effects-fire-in-furnace-318347/",
+  "Fire in furnace by AudioPapkin"
+ ],
+ "beep": [
+  "https://cdn.pixabay.com/download/audio/2023/05/31/audio_92281e08cb.mp3?filename=universfield-digital-beep-151921.mp3",
+  "/sound-effects/film-special-effects-digital-beep-151921/",
+  "Digital Beep by Universfield"
+ ],
+ "alarmbeep": [
+  "https://cdn.pixabay.com/download/audio/2026/03/07/audio_8ab78673b8.mp3?filename=daravisuals-digital-alarm-beep-sfx-497068.mp3",
+  "/sound-effects/technology-digital-alarm-beep-sfx-497068/",
+  "Digital Alarm Beep SFX by daravisuals"
+ ]
+}
