@@ -1,0 +1,152 @@
+SCP-004 THE 12 RUSTY KEYS AND THE DOOR: animated shot list  (16:9, 8:55, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. Same engine and finish as episodes 1 to 3.
+
+Movement rules (same as episode 3):
+- A new picture for every sentence. Nothing holds longer than about 7 s; scary beats cut every 2-4 s.
+- Never the same camera move twice in a row: PUSH, PULL, TRACK, TILT, POV, LOCK, WHIP, RACK.
+- Something is always alive: the black behind the door breathes, tags swing, torch beams wander, dust hangs in the light,
+  server lamps blink, the lamps of Site-62 buzz and flicker.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (card, stamp, map, counter).
+- Design: the door and keys are the ones from our Short "Never Let Your Light Go Out" (keys/art: door_art, key_art), painted
+  at 16:9. Key 7's tag has a green dot, key 12's a red cross, on every shot.
+- Light is the story: the black is always deeper than the light, and the last shots go to black.
+
+Sets: lock (ECU of the lock plate and a turning key), door (the factory wall and the barn door, open/closed, the black behind it),
+keys (the twelve keys on tags, on a table), field (1949: fence, FEDERAL PROPERTY sign, four teens, search line, sheriff),
+factory (inside: the door on the far wall, lockbox, twelve men in orange, guards, the man held down), room7 (the key 7 room:
+the lit door frame in endless black, torches; Site-62's island of shelves, crates, servers, staff, lamps; the shapes),
+office (the manager's office and the crate), green (the creature, only part of it), therapy (the survivor years later),
+city (2003 skyline), grave (the funeral), file (the desk: folder, title, maps, calendar, cards, stamps, timer).
+
+ID   MOVE   SET       PICTURE / ANIMATION                                                                   TAKE
+---- ------ --------- ------------------------------------------------------------------------------------- ----
+COLD OPEN                                                                                                   c0p1 (2.5-35.3)
+a01  LOCK   lock      Black. A rusty key slides into the keyhole and turns. Click.
+a02  PULL   door      "a door in an abandoned factory": the brick wall at night, the barn door, pulling back.
+a03  PUSH   door      "An old wooden barn door. Nothing special.": push into the planks, the rust, the lock.
+a04  TRACK  keys      "twelve keys for it": along the twelve keys on their tags.
+a05  INSERT lock      "Every one of them fits": key after key in the lock, fast cuts.
+a06  WHIP   door      "Ten of them will tear you apart": the door swings open on black; paper scraps sucked in.
+a07  PUSH   factory   "mind broken": a man against the wall in the dark, his hands at his eyes.
+a08  LOCK   keys      "just one, is safe": the keys go dark, key 7 glints.
+a09  TITLE  file      SCP-004 THE 12 RUSTY KEYS AND THE DOOR, stamped over the door's ghost.
+
+CH1 JULY 1949                                                                                               c1p1 (39.3-69.8) c1p2 (70.8-101.7)
+b01  PULL   field     Summer, 1949. Fence, FEDERAL PROPERTY sign. Four teens squeeze through. Card: JULY 2, 1949.
+b02  TRACK  field     Along the field to the factory on the rise.
+b03  INSERT factory   The iron lockbox on the factory floor; the lid creaks open.
+b04  PUSH   keys      Twelve rusted keys inside the box.
+b05  LOCK   door      "They did what anyone would do": the four teens at the door, a key in the lock.
+b06  PUSH   door      One boy steps through the open door into the black.
+b07  WHIP   door      "And he was gone": the door hangs open. Nobody.
+b08  TRACK  field     The three friends running back across the field.
+b09  PULL   field     The next day: a search line of men; one stops and looks down.
+b10  INSERT file      The map: a pin 8 km from the door. EIGHT KILOMETRES.
+b11  LOCK   file      A second pin: 32 km.
+b12  PUSH   field     The friends telling the sheriff, again and again.
+b13  INSERT door      The door opens; a paper figure is pulled apart into pieces; the pieces vanish.
+b14  LOCK   file      The Foundation folder slides in: SECURE CONTAIN PROTECT.
+b15  TRACK  field     The boys and the sheriff fade out one by one. "never seen again".
+
+CH2 TWELVE MEN, TWELVE KEYS                                                                                 c2p1 (105.2-118.1) c2p2 (119.1-156.3) c2p3 (157.3-169.1)
+c01  PULL   factory   Inside the factory, the door on the far wall. Card: JULY 4, 1949. TEST 1.
+c02  TRACK  factory   Twelve men in orange, in a line.
+c03  INSERT keys      Twelve keys on twelve tags, numbered 1 to 12; tags light up one by one; "One each".
+c04  PUSH   factory   One man walks to the door; it opens.
+c05  WHIP   door      He steps in. Hard cut to black. Stamp: "IN MULTIPLE DIRECTIONS".
+c06  INSERT file      A body outline card: only two pieces filled in. TWO PIECES FOUND.
+c07  LOCK   factory   The line of men with gaps in it; another fades.
+c08  PUSH   factory   Two men standing at the door. "Two men came back."
+c09  TRACK  door      The open door: inside, the black bends: a grid that warps (another place).
+c10  PUSH   door      The warp breathes; space works differently.
+c11  LOCK   file      Diagram: an outline breaks apart; arrows to far points.
+c12  INSERT file      A globe, "Sometimes on Earth"; then black stars, "Sometimes not".
+c13  PULL   file      The drop-point map: three pins.
+c14  INSERT file      Pins 1 and 2: AT ONCE. Pin 3: YEARS LATER.
+c15  LOCK   file      Seven question marks.
+
+CH3 KEY 7                                                                                                   c3p1 (172.6-213.6) c3p2 (214.6-237.5)
+d01  INSERT keys      Key 7, its green dot, cleaner than the rest.
+d02  PUSH   factory   The survivor walks out of the door without a scratch.
+d03  PULL   room7     The room: a lit door frame, tiny, in endless black.
+d04  TRACK  room7     Researchers with torches step in.
+d05  POV    room7     A torch beam into the black; it touches nothing.
+d06  LOCK   room7     The frame behind, the people, the torch circles. Everything else black.
+d07  PUSH   room7     The torches swing away: black.
+d08  INSERT keys      Key 7 glints. Stamp: KEY 7 ONLY.
+d09  LOCK   room7     A man walks back out through the frame.
+d10  PULL   office    A dusty manager's office, a wooden crate.
+d11  INSERT office    Key 7 in the crate's lock; the lid lifts.
+d12  PUSH   office    Inside the crate: far too deep.
+d13  LOCK   office    A tin cup lowered in; the lid shuts; the lock turns. Gone.
+d14  PUSH   office    The closed crate. It shudders once. Silence.
+
+CH4 KEY 12                                                                                                  c4p1 (241.0-274.2) c4p2 (275.2-302.0) c4p3 (303.0-308.3)
+e01  TRACK  factory   The second survivor comes out, takes a few steps, falls.
+e02  PUSH   factory   His face: mouth open, no sound.
+e03  LOCK   factory   Two guards hold him down; his hands at his eyes.
+e04  INSERT keys      Key 12, the red cross.
+e05  GRAPH  file      A tally card: 16 marks, 12 crossed out. 4.
+e06  PUSH   factory   The held man again, shaking.
+e07  PULL   therapy   Years later: a small room, the man older, a doctor with a pad.
+e08  PUSH   therapy   His face, eyes wide.
+e09  LOCK   green     A huge green shape fills the frame: only part of it.
+e10  TRACK  green     Along the skin, the pores, a wet fold.
+e11  PUSH   green     The edge of an eye opens.
+e12  INSERT therapy   Strange shapes swirl round his head (memories he cannot understand).
+e13  LOCK   therapy   He sits alone, staring. Fade.
+
+CH5 STILL WARM                                                                                              c5p1 (311.8-341.1) c5p2 (342.1-361.9)
+f01  PULL   door      The door by day. Something under a sheet in front of it.
+f02  INSERT file      Calendar: JULY 2.
+f03  PUSH   door      Guards round the sheet.
+f04  INSERT door      Close on the sheet: a thin steam rising. Warm.
+f05  LOCK   door      Red seeping out under the sheet's edge.
+f06  INSERT file      Calendar: JULY 4.
+f07  PUSH   door      A second sheet next to the first.
+f08  LOCK   door      The door. "The other thing the door does."
+f09  INSERT file      The calendar pages flip fast.
+f10  TRACK  factory   A man walks out of the door, looks at his watch, confused.
+f11  INSERT file      The log: DAY 3 written, DAY 21 underneath, both stamped VERIFIED.
+f12  GRAPH  file      Stamp: TESTING SUSPENDED 1950.
+
+CH6 SITE-62                                                                                                 c6p1 (365.4-397.1) c6p2 (398.1-430.1)
+g01  PUSH   file      A memo, 1999.
+g02  PULL   room7     The lights go up inside the room: shelves, crates, servers, an island in the black.
+g03  TRACK  room7     Crates stencilled SUPPLIES, stacked to the dark.
+g04  INSERT room7     Containment crates with hazard stripes.
+g05  LOCK   room7     Server racks blinking. DATABASE BACKUP.
+g06  GRAPH  file      Stamp: SITE-62.
+g07  TRACK  room7     Staff walk between the shelves.
+g08  INSERT file      A badge: SITE-62 RESIDENT, SINCE 2001.
+g09  PULL   grave     Rain. A family at a coffin.
+g10  PUSH   grave     The coffin.
+g11  INSERT file      A toe tag: CLONED.
+g12  LOCK   room7     A man at a desk inside, looking at a photo of the same family.
+g13  WHIP   door      The keys thrown inside, the door closed.
+g14  GRAPH  file      A warhead card, a red light. White flash, cut.
+
+CH7 53 MINUTES                                                                                              c7p1 (433.6-464.8) c7p2 (465.8-491.1) c7p3 (492.1-508.6)
+h01  PULL   city      Night city: the lights go out block by block.
+h02  LOCK   room7     Site-62's lamps die one by one. Black.
+h03  GRAPH  file      A timer: 00:00 to 53:00.
+h04  LOCK   room7     Near black: faces of the staff, barely there.
+h05  PUSH   room7     One face, eyes wide.
+h06  TRACK  room7     Beside them: person-sized shapes, faint green edges.
+h07  PUSH   room7     A slow breath; the shapes lean in.
+h08  INSERT file      The key 12 file, stamped ACCESS GRANTED.
+h09  LOCK   room7     The shapes, the size of a person, green like the creature.
+h10  PULL   room7     The island of light, the black all round.
+h11  PUSH   room7     The edge of the light; something just outside it.
+h12  LOCK   room7     The lamps, holding.
+h13  LOCK   room7     The lamps flicker back on; the staff frozen, looking at each other. Empty.
+h14  PUSH   room7     Slow push into the black beyond the last lamp.
+h15  TRACK  room7     The staff back at work.
+h16  PULL   room7     Wide: the island in endless black.
+
+END                                                                                                         c8p1 (512.1-527.0)
+i01  LOCK   door      The door, closed, at night.
+i02  INSERT keys      The twelve keys; key 7 glints.
+i03  PUSH   room7     One torch in the black; it flickers. Black.
+     CARD             RULE 004: NEVER LET YOUR LIGHT GO OUT.  End screen.
