@@ -167,6 +167,14 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   long video (SCP-003 https://www.youtube.com/watch?v=cBuampWxRwg). First Artlist thumbnail for a Short (thumb_art.py, option 4).
   Title "SCP-008: He Said He Felt Fine #shorts #scp #horror", 13 tags; https://www.youtube.com/watch?v=vKxlZvCXPUA: posted 2026-12-08.
   To do (user, in Studio): set its Related video to SCP-003.
+- SCP-004 long episode (long #4, 16:9, 9:03, paper cut-out, no Haru; after "SCP-004" by deusprogrammer, SCP Wiki,
+  CC BY-SA 3.0, credited in the description). Grandpa narrator; 9 chapters, ends on the RULE 004: NEVER LET YOUR LIGHT GO OUT card.
+  scp004_long/ (script, voice/, art/anim.py + render.py, post.py, sfx/picks.json, thumb.py). render.py now pads the audio
+  (apad=whole_dur) so -shortest no longer cuts the end screen. Mix: 44 Pixabay sounds (33 reused from scp003, 11 new: keys,
+  doors, rain, lamp buzz, breath, birds, switch, dark wind), -18.2 LUFS, peak -3.3 dBFS (loudnorm TP -3.5).
+  Thumbnail: Artlist Nano Banana 2 from our line-up/door frames, Squid Game line-up idea, text 12 KEYS / 1 DOOR (user picked D).
+  Title "SCP-004: 12 Keys, 1 Door, and 53 Minutes in the Dark (SCP Explained)", 20 tags, chapters in the description.
+  Uploaded with vidiq_video_upload localFile (710 MB, PowerShell command saved to a .ps1 and run with -File). https://www.youtube.com/watch?v=hujFZFGxmzY: posted 2026-12-11.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
