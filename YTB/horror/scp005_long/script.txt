@@ -1,0 +1,177 @@
+SCP-005 EXPLAINED: THE SKELETON KEY  (long-form episode 5, 16:9, about 7.5 to 8 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-005, one file.
+
+Format: same as SCP-001 to 004. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9.
+The key, its glass case, the test room, the corridor and the SITE-19 BOUNDARY gate come from our Short "Never Think of a Lock"
+(skeleton/art), so the channel's SCP-005 looks the same everywhere. Seven chapters on the timeline. Ends on the RULE card.
+Source (CC BY-SA 3.0, checked on the page's licence box today): "SCP-005" by Unknown Author, SCP Wiki, https://scpwiki.com/scp-005.
+The page's photo is copyrighted (Brian Uhreen, used with permission): not reused, the key is our own design.
+
+THE PROBLEM WITH THIS FILE: the article is about 350 words with no incident logs. Episodes 1 to 4 retold long files.
+This one can't fill 8 minutes with file facts alone, so the script is split in two, and says so out loud:
+  Chapters 1 to 4: only what the file says (the discovery, the key, the rules, Appendix A).
+  Chapters 5 to 7: our story, told as "what the file doesn't say", the same story as our Short, told in full.
+The narrator flags the switch ("From here on, this is not in the file."), so nobody thinks we invented canon.
+About 910 spoken words (episode 4 had about 1,050 and ran 8:55), so about 7.5 to 8 min.
+
+------------------------------------------------------------------
+00:00  COLD OPEN
+------------------------------------------------------------------
+[Black. A steel keypad, red light. An old brass key slides into the keypad as if it were a keyhole. Click. Beep. Green.]
+
+There is a key that opens every lock in the world.
+Old locks. New locks. Steel doors. Digital keypads. All of them.
+The Foundation keeps it in a locked glass case. Which is a strange thing to do with a key that opens every lock.
+Its file says it poses no immediate risk "in any direct sense".
+It never says what the other kind of risk is.
+This is SCP-005. The Skeleton Key.
+
+[Title: SCP-005 THE SKELETON KEY]
+
+------------------------------------------------------------------
+00:35  CHAPTER 1: THE MAN WHO WALKED IN
+------------------------------------------------------------------
+[Night. A high-security building: fences, cameras, a guard post. Grainy CCTV: a man in a long coat walks down a corridor.]
+
+The Foundation did not find SCP-005. It walked in.
+A civilian used it to get into a high-security facility.
+[CCTV, the same corridor from further back: every door behind him is standing open.]
+The file gives no name, no date, and no place.
+It does not say how far he got, or what he was looking for.
+It does not say where he found the key, or how long he had been carrying it.
+All we know is this: he was an ordinary man, and nothing could keep him out.
+[A guard's hand on the man's shoulder. The key on a steel tray. An evidence tag is tied on: SCP-005 / SAFE.]
+They took the key from him. The man disappears from the file. The key stays.
+
+------------------------------------------------------------------
+01:35  CHAPTER 2: THE KEY
+------------------------------------------------------------------
+[Slow orbit around the key on black velvet: dark brass, green in the crevices, a bow of three looped petals, three worn teeth.]
+
+It looks like nothing. An ornate key, the kind that was mass-produced in the 1920s.
+Brass. A little worn. You could find one like it in your grandmother's drawer.
+[A row of locks: a padlock, a safe dial, a card reader, a keypad. The key touches each. Each one opens.]
+It opens any lock. Mechanical or digital. And it does it, the file says, "with relative ease".
+A padlock. A safe. A keypad with no keyhole at all.
+Nobody knows why. The file says it plainly: the origin of this ability has yet to be determined.
+[The glass case on a steel podium, a keypad lock with a red light.]
+So the Foundation did what it always does. It put the thing in a box.
+To take it out of its containment area, you need the approval of at least one Level 4 staff member.
+And the class on the file is Safe. Safe means it will not hurt you if you leave it alone.
+It does not mean it is harmless.
+
+------------------------------------------------------------------
+02:45  CHAPTER 3: THE RULES
+------------------------------------------------------------------
+[A typed memo pinned to a cork board. Each rule gets a red stamp as it is read.]
+
+At the bottom of the file there is a list of rules. And they are the strangest part.
+SCP-005 may be used to replace a lost security pass. But only with a Level 4 watching.
+It may not be used to fix vending machines.
+It may not be used to open lockers.
+It may not be used as anyone's spare home key.
+[A beat on the memo. Then a slow push to the last line.]
+Every rule in a file like this was written for a reason. Somebody did each of those things first.
+Somebody had a key that opens anything, and used it to get a snack out of a stuck machine.
+Somebody opened lockers that were not theirs.
+And somebody took it home.
+[A red stamp slams down: REMOVAL = TERMINATION.]
+Which is why the last rule is not like the others.
+Taking SCP-005 out of the compound will result in immediate termination.
+Not a warning. Not a write-up. Termination.
+For a Safe object. For a key.
+
+------------------------------------------------------------------
+03:50  CHAPTER 4: THE LOCKS YOU CAN'T SEE
+------------------------------------------------------------------
+[The test room: a white cell behind glass. A steel keypad on a stand. On the wall, a framed painting of a field.]
+
+Then came the tests that changed what the Foundation thought it was holding. Appendix A.
+The researchers started hiding locks. Building them into ordinary things, so they did not look like locks at all.
+[A gloved hand holds the key out to the painting. Close-up: a tiny keyhole hidden in the corner of the frame. Nothing happens.]
+They gave the key to volunteers who did not know the locks were there.
+And about half the time, the key failed.
+[The same hand touches the keypad. Click. Green.]
+A key that opens every lock in the world, stopped by a painting.
+Think about what that means.
+If the lock is hidden, the key still touches it. The metal is right there.
+The only thing missing is the person holding it knowing that it's a lock.
+[Slow push into the key's bow, the hole in the middle like an eye.]
+It isn't reading the lock. It's reading you.
+The Foundation wrote one word in the file. Sentient.
+Tentatively. Tests are still running to find out how much it understands.
+And the file ends there.
+
+------------------------------------------------------------------
+04:55  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[The file page. The text fades out, leaving white paper. A red pencil line under "in any direct sense".]
+
+From here on, this is not in the file. This is our story about the risk the file won't name.
+A key that knows what you are thinking. That opens whatever you think of.
+Now remember the man who walked in. He was not a spy, or a thief, as far as anyone knows.
+[CCTV still again. Zoom on his right hand: a clenched fist, the bow of the key between his fingers.]
+So why was he there?
+Maybe he wanted to get in.
+Or maybe something in his hand wanted to see what was on the other side of every door.
+[The glass case. The red light. A long, still hold. A faint dry click, from nowhere.]
+And now it lives in a locked case, in a locked room, in a site full of locked doors.
+For anything else, that is a prison.
+For SCP-005, it is a building full of things to open.
+
+------------------------------------------------------------------
+05:55  CHAPTER 6: DON'T THINK OF A LOCK
+------------------------------------------------------------------
+[The test cell at night. A researcher in a grey coverall, LEVEL 3 badge, right glove off. The key in her bare palm.]
+
+So they planned a new test. The simplest one yet.
+Hold the key. Close your eyes. And don't think of a lock.
+[Close on her shut eyes. Room tone. Her breathing.]
+Try it now. Don't think of a lock.
+You just did.
+[Off screen: a click. Behind her, the cell door's light turns from red to green. The door swings open.]
+So did she. She thought of the door behind her. Just for a second.
+[The corridor: a long line of steel doors. Their lights turn green one after another, toward us, faster. Click, beep. Click, beep.]
+Then the next door opened. And the next.
+Every door between her and the outside.
+[Extreme close-up: her fist, knuckles white, the bow sticking out. The fingers will not uncurl.]
+She tried to drop it. Her hand would not open.
+[Wide, night: she walks toward the gate under the floodlights. A yellow line on the ground ahead: SITE-19 BOUNDARY.]
+And she knew the rule. Everybody at Site-19 knows the rule.
+If the key leaves the compound, the person carrying it is terminated.
+[The watchtower. A red light. Her foot crosses the yellow line. A siren. Three red laser dots climb her coverall to her chest.]
+It wasn't reading her anymore. It was walking her out.
+[Her face. Her fist finally opens. Black. One shot, far away.]
+
+------------------------------------------------------------------
+07:15  CHAPTER 7: STILL SAFE
+------------------------------------------------------------------
+[Morning. Dark grass beyond the yellow line. The key lying there, its bow turning a little by itself.]
+
+They found the key the next morning, in the grass, just past the line.
+Somebody picked it up. With gloves on, and a Level 4 watching.
+Somebody carried it back inside, through every door, and put it in its case.
+[The glass case closes. The keypad light goes red.]
+The file was not changed. The class is still Safe.
+After all, it did not hurt anyone. Not directly.
+It only opened doors.
+[Slow push in on the case's keypad. Red. Hold. Then, very quietly, a click. The light flickers green.]
+
+------------------------------------------------------------------
+08:05  END
+------------------------------------------------------------------
+[The empty test cell. The painting on the wall. The tiny hidden keyhole in the corner of the frame.]
+
+The Foundation still does not know who made it, or why it chooses.
+It only knows that the key opens what you know is there.
+So if you ever hold it, keep your mind empty.
+
+[Black. RULE 005: NEVER THINK OF A LOCK.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Chapters 1 to 4 use only facts from the article. Chapters 5 to 7 are our story, the same one as the Short, and the narrator
+  says so at 04:55. If you'd rather keep the long strictly to the file, it would only run about 4 minutes.
+- The "try it now, don't think of a lock" line talks to the viewer once on purpose: it is the episode's one direct hit.
+- Title ideas for later: "SCP-005 The Skeleton Key: It Opens What You Think Of (SCP Explained)".
