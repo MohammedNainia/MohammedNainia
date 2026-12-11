@@ -9,7 +9,7 @@ a, b = float(sys.argv[1]), float(sys.argv[2]); name = sys.argv[3] if len(sys.arg
 out = os.path.join(HERE, '..', name + '.mp4'); vo = os.path.join(HERE, '..', 'voice', 'preview_en.mp3')
 cmd = [FF, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', str(FPS), '-i', '-',
        '-ss', str(a), '-t', str(b - a), '-i', vo, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium',
-       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', out]
+       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-af', 'apad=whole_dur=%.3f' % (b - a), '-shortest', out]
 p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 n = int((b - a) * FPS)
 for i in range(n):
