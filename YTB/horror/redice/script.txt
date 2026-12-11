@@ -1,0 +1,95 @@
+DON'T WARM HIM UP (Haru #25, SCP series reel 9), adapted from SCP-009 "Red Ice" by Chameleon X, SCP Wiki, CC BY-SA 3.0.
+Credit in the description: "Based on SCP-009 by Chameleon X, SCP Wiki (scp-wiki.wikidot.com/scp-009), CC BY-SA 3.0."
+The article's image (by S D Locke) is not reused; the ice, the tank and Dr. Lane are our own drawing.
+Target 45 to 52 s. End card: RULE 009: NEVER WARM IT UP. DRAFT 1, waiting for the user's approval.
+Made with the haru-director skill (file opening with the danger scale, the monster is the star, Haru is the eyes, scary
+first-person POV with the class and facts, detailed art, the fate shown on screen, no Haru on the thumbnail).
+
+Lore used (from the article): Euclid (a Keter upgrade was reviewed); looks like water but bright red in every phase; physics
+reversed: liquid between -100 C and 0 C, SOLID above 0 C, vapour below -100 C; converts any aqueous solution it touches
+(tested on tea, seawater, blood); kept in a heat-proof alloy tank, never above 0 C, three redundant cooling units, no water
+within 30 metres; contaminated living things are terminated by chemical desiccation. In people: first a slight warming
+feeling, then frost forms on the skin, then a runaway rise in temperature through the body; victims stay conscious for hours.
+Found in Alaska, seal hunters encased in red ice. OUR STORY (not in the article): a researcher hides an infected colleague
+instead of reporting him, and tries to save him the human way, with warmth.
+
+ONE IDEA: with this thing, kindness is the weapon. Warmth kills.
+ENDING FEELING: dread and guilt: she did everything right by instinct, and the rule we told the viewer in n1 killed him; and
+now it is on her.
+THE BOMB: n1 (heat freezes it) and n2 (any water, even blood). From n7 the viewer knows the heater and the tea will kill him
+while Haru does not. Suspense, not surprise.
+TWIST SETUP: n2 "any water it touches" + n6 "he said it only felt warm" -> n10/n11 she held his hand, and her own hand feels warm.
+MONSTER: the red ice: in the file photo (n1), the blood ECU (n2), the tank (n3); then only hinted on Lane (a red speck at his
+wrist, frost on his knuckles) until the ONE full reveal: Lane freezing solid in held steps (n9). Last image: red frost on her glove.
+SOUND SIGNATURE: a dry crackle of ice forming (Pixabay ice crack / frost), always WITH warmth sounds: the heater ticking,
+the kettle. Silence before n10.
+
+DESIGN DETAIL (build the art from this list)
+The red ice (SCP-009): clear like glass but deep blood-red, lit from inside where light passes; sharp feathered frost crystals
+like on a winter window, branching in fern patterns; tiny trapped bubbles; where it grows on skin it follows the veins first,
+red lines under the skin that turn to raised crystal.
+The file: "SCP-009 / RED ICE / CLASS: EUCLID", danger scale SAFE / EUCLID / KETER under it; photo of a red ice chunk on black
+rock with frost smoke rising; a paper-clipped field photo note "ALASKA, 19__" (hunters in red ice, far and small, not gory).
+The tank: 2 m heat-proof alloy cube, bolted plates, a frosted porthole with red glow inside, three cooling units with blue
+LEDs, a temperature readout "-27 C", a yellow floor line "NO WATER WITHIN 30 M".
+The drop: a single red bead on a white glove, the glove seam split at the wrist.
+Dr. Lane: about 40, tall, short grey-flecked beard, glasses, grey coverall with the sleeve pulled up, LEVEL 3 badge; shivering;
+later his skin goes pale blue-white with red vein lines, frost on his beard and glasses, red crystals at his wrist.
+The break room: a small warm room: a fan heater glowing orange, a kettle steaming, two mugs, a striped blanket, a vending
+machine hum, a wall clock, a "WARNING: REPORT ALL EXPOSURES" poster half hidden behind a coat.
+Haru: the jointed puppet in her grey coverall, white gloves and LEVEL 3 badge; tired eyes; lit orange by the heater.
+
+ENGLISH (voice/en: Haru Samara X; Dr. Lane: a second Artlist male voice, pink italic captions)
+n1   HARU      SCP-009 is water from another universe. Object class: Euclid. There, heat doesn't melt it. Heat freezes it.
+               (frame 0: the SCP file with the danger scale; on "Euclid" the EUCLID box lights amber with a marker ring;
+               push into the photo: the red chunk on black rock; on "Heat freezes it" a lighter flame touches a red puddle and
+               it snaps into red crystal)
+n2   HARU      Any water it touches becomes it. Even the water in your blood.
+               (ECU: a red drop falls into a glass vial of blood; red fern frost races through it)
+n3   HARU      So it stays below zero, and nothing with water comes within thirty metres.
+               (wide: the tank in a dark cold room, three cooling units, readout -27 C, the yellow 30 M line on the floor)
+n4   HARU      Anyone it touches gets dried out. Terminated. That's the protocol.
+               (insert: the protocol page, DESICCATION stamped; a sealed chamber door with a fan grille)
+n5   HARU      Last night, one drop got through Dr. Lane's glove.
+               (ECU: the split glove seam, one red bead soaking in; cut to Lane's face, still, then Haru's reaction)
+n6   HARU      [nervous] He said it only felt warm. Then he started shaking.
+               (MCU: Lane rubbing his wrist, shivering; frost on two knuckles; Haru watching from the doorway)
+n7   HARU      [whispers] I couldn't let them dry him out. So I hid him by the heater, and made him hot tea.
+               (the warm break room: blanket round him, the heater glowing, the kettle; she covers the poster with a coat;
+               she puts the mug in his hands; the viewer knows what heat does)
+n8   LANE      It's working. I feel warm.
+               (CU: Lane smiles weakly; the tea's steam stops rising; a thin red skin forms on the tea)
+n9   HARU      [scared] Heat doesn't stop it. Heat feeds it.
+               (the ONE full reveal, slow, held steps over ~6 s: red lines climb his veins, frost on his beard and glasses,
+               the skin goes glassy red, the mug freezes into his hands, he goes still in the chair, solid red ice;
+               the heater still ticking)
+               (SILENCE, 1 s)
+n10  HARU      [broken] I held his hand the whole time.
+               (CU: Haru's gloved hand slowly letting go of his frozen hand)
+n11  HARU      [softly, flat] ...It feels warm.
+               (ECU: her glove; red fern frost spreading from the fingertips; hold; black; RULE 009: NEVER WARM IT UP)
+
+DIRECTOR'S PASS
+| Line | Viewer KNOWS | Viewer FEELS | Viewer LOOKS at | Shot / move | Sound |
+| n1  | what it is, its class, its reversed rule | "heat freezes it?" | file, then the flame on the puddle | file insert, push in | paper, marker squeak, ice snap |
+| n2  | it spreads through any water, even blood | disgust | the vial | ECU | drip, crackle |
+| n3  | the containment rules | cold order | tank, 30 M line | wide, locked off | cooling hum, -27 C beep |
+| n4  | infected people are killed | grim | DESICCATION stamp | insert | stamp thud, fan |
+| n5  | Lane is infected | jolt | the red bead | ECU, cut to faces | one tiny crackle |
+| n6  | first symptom is warmth | dread | his knuckles | MCU, Haru reaction | shivering breath |
+| n7  | she breaks protocol and uses HEAT (the bomb) | "no, don't" | heater, mug | warm wide, push in | heater tick, kettle |
+| n8  | he thinks it helps; the tea is turning | suspense | the tea | CU | his voice, a faint crackle |
+| n9  | heat is killing him | horror | his body freezing | held steps, push in | crackle grows, heater ticks, then silence |
+| n10 | she touched him | guilt | her hand | CU | silence |
+| n11 | she is infected too | dread | her glove | ECU, hold, black | one crackle, low drone, card |
+
+CHECKS
+[x] Monster on screen at frame 0; rule (heat freezes it) by ~5 s.
+[x] The viewer knows the bomb (heat) before Haru reaches for the heater.
+[x] One early jolt (n5 the drop), one payoff (n9 to n11), dread between; no fake scares.
+[x] Monster hinted on Lane, exactly one full reveal (n9).
+[x] Shot sizes tighten: wide tank -> MCU -> CU -> ECU glove.
+[x] Reaction shot (n5) and a hold on her face (n7).
+[x] Sound leads (crackle before frost); silence before n10.
+[x] No line describes the picture (n9 says why, the picture shows how).
+[x] Ending needs no outside lore: set up by n2 and n6. Under 55 s (~110 words).
