@@ -175,6 +175,14 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   Thumbnail: Artlist Nano Banana 2 from our line-up/door frames, Squid Game line-up idea, text 12 KEYS / 1 DOOR (user picked D).
   Title "SCP-004: 12 Keys, 1 Door, and 53 Minutes in the Dark (SCP Explained)", 20 tags, chapters in the description.
   Uploaded with vidiq_video_upload localFile (710 MB, PowerShell command saved to a .ps1 and run with -File). https://www.youtube.com/watch?v=hujFZFGxmzY: posted 2026-12-11.
+- SCP-005 long episode (long #5, 16:9, 8:02, paper cut-out, no Haru; after "SCP-005" (author unknown), SCP Wiki,
+  CC BY-SA 3.0, credited in the description). Grandpa narrator; 8 chapters, chapters 5-7 are our own story, ends on the
+  RULE 005: NEVER THINK OF A LOCK card. scp005_long/ (script, voice/, art/anim.py + sets.py + render.py, post.py,
+  sfx/picks.json, thumb.py). Mix: 41 Pixabay sounds (32 reused, 9 new), -18.5 LUFS, peak -3.5 dBFS.
+  Thumbnail: Artlist Nano Banana 2 from our key-bow and CCTV frames. Went from idea E (the bow as an eye) to an Illuminati
+  triangle to a Lord of the Rings dark tower with a burning eye; user picked D, text IT SEES / EVERY LOCK (thumb_en_1280x720.jpg).
+  Title "SCP-005: The Key That Opens Every Lock, Even the Ones You Can't See (SCP Explained)", 20 tags, chapters in the description.
+  Uploaded with vidiq_video_upload localFile (977 MB, .ps1 run with -File), scheduled public for 2026-12-12 22:00 GMT. https://www.youtube.com/watch?v=EU8i60Yos7I
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
