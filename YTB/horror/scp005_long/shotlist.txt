@@ -1,0 +1,58 @@
+SCP-005 THE SKELETON KEY: animated shot list  (16:9, 7:54 + 8 s tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. Same engine and finish as episodes 1 to 4.
+
+Movement rules (same as episode 4):
+- A new picture for every sentence. Nothing holds longer than about 7 s; scary beats cut every 2-4 s.
+- Never the same camera move twice in a row: PUSH, PULL, TRACK, TILT, LOCK, WHIP, ORBIT.
+- Something is always alive: LEDs blink, the evidence tag sways, floodlights buzz, CCTV grain rolls, dust in the light.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (card, stamp, chart, big words).
+- Design: the key is the one from our Short "Never Think of a Lock" (skeleton/art key_art): dark brass, green patina,
+  three-petal bow, worn crest, three teeth, a paper tag on red string. Red light = locked, green = open, on every shot.
+- Chapters 5 to 7 are our story: the page goes blank and stamps NOT IN THE FILE at 302 s.
+
+Sets: keypad (a steel keypad on a wall, the key above it), locks (a padlock, a card reader, a steel door bolt, a safe dial),
+case (the glass case on its podium, the key on velvet, the lid, the case keypad), file (the desk: folder, page, memo, cards,
+stamps, chart), facility (night: fence, floodlights, the building, the man in the long coat, a guard), cctv (a grainy corridor,
+doors open behind him), tray (the key on a steel tray, the tag, a gloved hand), drawer (a grandmother's drawer), rules (a break
+room: vending machine, lockers), home (a front door at night), test (the white cell behind glass: painting with a hidden
+keyhole, keypad on a stand, the table of ordinary things, the volunteer, researchers), cell (the researcher in the test cell, the
+door behind her), faces (her face, eyes open and shut), corridor (steel doors with indicator lights), fist (her hand round the
+key), gate (night: fence, floodlights, watchtower, the SITE-19 BOUNDARY line), grass (morning: the key in the grass).
+
+COLD OPEN (c0p1 2.5-39.5)
+a01 LOCK keypad   black, a red LED; the key slides down into the keypad; click; green.
+a02 PUSH locks    "Old locks": the padlock's shackle springs open.
+a03 TRACK locks   "New locks": the card reader blinks green.
+a04 WHIP locks    "Steel doors": the bolt slides back.
+a05 TILT keypad   "Digital keypads": the keypad LED goes green.
+a06 PULL locks    "All of them": the whole row, every light green.
+a07 PUSH case     the locked glass case on its podium, LED red.
+a08 TILT case     "a strange thing to do": down from the key to the case's keypad lock.
+a09 LOCK file     the page: "in any direct sense" underlined in red.
+a10 PUSH file     "the other kind of risk": the blank space under the text.
+a11 TITLE file    SCP-005 THE SKELETON KEY stamped over the case's ghost.
+CH1 THE MAN WHO WALKED IN
+b01..b11  facility at night; he walks in; CCTV; NAME ? DATE ? PLACE ?; doors open behind him; the key in his fist;
+          the corridor lights go green; a guard's hand; he fades out; the key on a tray, the tag tied on.
+CH2 THE KEY
+c01..c19  orbit the key; bow, teeth; grandmother's drawer; the row of locks; "with relative ease"; padlock, safe, keypad with no
+          keyhole; ORIGIN UNKNOWN; into the case, the lid; LEVEL 4 APPROVAL; OBJECT CLASS: SAFE; the key alone.
+CH3 THE RULES
+d01..d19  the memo; the pass; vending machine, lockers, front door (red X); a hand with the key at each, the snack drops,
+          lockers swing open, a front door opens at night; REMOVAL = TERMINATION; NOT A WARNING / NOT A WRITE-UP / TERMINATION.
+CH4 THE LOCKS YOU CAN'T SEE
+e01..e16  the test room; APPENDIX A; book, clock, music box with hidden keyholes; the volunteer; the 50% chart; the key at the
+          painting: nothing; the hidden keyhole; the keypad: green; the bow like an eye; SENTIENT, TENTATIVELY.
+CH5 WHAT THE FILE DOESN'T SAY
+f01..f13  the page goes blank: NOT IN THE FILE; the red line; the corridor lights green; the man and his fist again; doors open
+          behind him; the case in a site full of locked doors (all red); the case keypad.
+CH6 DON'T THINK OF A LOCK
+g01..g21  the researcher in the cell; the key in her bare palm; her eyes close; TRY IT NOW / DON'T THINK OF A LOCK (on black);
+          a click; the door behind her goes green and opens; the corridor goes green toward us; her fist won't open; the gate at
+          night; SITE-19 BOUNDARY; the tower's red light; her foot over the line; three red dots; her fist opens; black; one shot.
+CH7 STILL SAFE
+h01..h09  the key in the morning grass, its bow turning; a gloved hand; the guards; back through the doors; into the case; the
+          file unchanged; the case keypad: red, a click, a flicker of green.
+END
+i01..i03  the empty cell, the painting's hidden keyhole, the key in the dark. RULE 005: NEVER THINK OF A LOCK.
