@@ -68,7 +68,7 @@ def layout():
     lay, out, t, prev = [], [], FIRST, None
     for n in ORDER:
         if prev is not None:
-            t += TITLE if CH[prev] == 0 else (CHAPTER if CH[n] != CH[prev] else PARA)
+            t += TITLE if (CH[prev] == 0 and CH[n] != 0) else (CHAPTER if CH[n] != CH[prev] else PARA)
         t = round(t, 2); L = dur(os.path.join(D, n + '.wav'))
         ws = align(TXT[n].split(), W.get(n, []), L)
         e = round(t + L, 2)

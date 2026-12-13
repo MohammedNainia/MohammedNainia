@@ -1,0 +1,47 @@
+SCP-006 THE FOUNTAIN OF YOUTH: animated shot list  (16:9, 7:15 + 8 s tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. Same engine and finish as episodes 1 to 5.
+
+Movement rules (same as episode 5):
+- A new picture for every sentence. Nothing holds longer than about 7 s; scary beats cut every 2-4 s.
+- Never the same camera move twice in a row: PUSH, PULL, TRACK, TILT, LOCK.
+- Something is always alive: the spring's rings and glow, floodlights flicker, torches, the red bulb, the diver drifting.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (card, stamp, big words).
+- Design: the spring, leaf, bubble, flames and O5 shadows are the Short's ("One Bubble", spring/art). Aqua glow = the water,
+  red = the burn room. No Haru: the diver is a folk Man in a white Class VI suit.
+- Chapters 5 to 7 are our story: the page goes blank and stamps NOT IN THE FILE at 289.6 s.
+
+COLD OPEN (c0p1 2.5-24.0, c0p2 25.0-40.6)
+A01 PULL spring  a dead leaf drifts onto the water and turns green.      A02 PUSH lab  the bacteria shrink ("repairs your cells").
+A03 PUSH hand    the old scar fades ("heals your wounds").                A04 TRACK file  the lab sheet: four ticks.
+A05 PUSH file    the folder: OBJECT CLASS SAFE.                           A06 PUSH burn  the burn room; CONTACT = TERMINATION on "killed".
+A07 PUSH brief   EXTREME TOXICITY on the screen.                          A08 TRACK file  the 006-A: O5 ONLY tab, circled.
+A09 PUSH spring  "the truth is the dangerous part".                       A10 title: SCP-006 THE FOUNTAIN OF YOUTH over the spring.
+CH1 THE FACTORY THAT MAKES NOTHING
+B01..B15  the map pin west of Astrakhan; the plant at dusk; chimney (tilt), fence, workers; the empty hall; the hatch glowing;
+          the spring revealed; the dates 1800s, 1902, 1991; POLITICAL REASONS; 1991 big; the red star cracks; the plant at dusk,
+          dim ("someone else was standing on this spring"); the spring waits.
+CH2 THE WATER
+C01..C12  the 1902 lab sheet; the water close; "HEALTH"; ticks for DNA, cells; the scar fades; "frighteningly effective"; the
+          bacteria vanish; the lizard and the bird feel nothing; the old chimp turns young; TESTED ON PEOPLE?
+CH3 THE LIE
+D01..D15  the memo of rules; staff from behind; the diver at the spring under torches; the suit (tilt); lowered into the pool;
+          a bubble rises; the briefing room; the clipboard; the 006-A tab slides out, circled; the O5 eyes appear; the commander;
+          PROCEDURE 006-Xi-12; the screen flashes red; COVER STORY.
+CH4 WHAT HAPPENS IF IT TOUCHES YOU
+E01..E16  rule 3 lit, THREE O5 circled; NOT ONE. / THREE.; the council; guards carry the container away; rule 4; the burn room
+          door; the guard at the porthole; CONTACT = TERMINATION; incineration: the empty room fills with fire; REPORT NOT IN
+          FILE; the founder's line underlined; safe water / fire; the folder fades.
+CH5 WHAT THE FILE DOESN'T SAY
+F01..F10  NOT IN THE FILE; blank page; pilot flames in the empty room; the green leaf; the diver afraid behind her visor; staff
+          from behind; the diver at the spring; the container to the car; THREE O5 circled; eyes in the dark.
+CH6 ONE BUBBLE
+G01..G18  the diver in her suit; the pool; searching the suit; her calm face; the night dive; ECU glove: one bubble; HOLD on her
+          visor; the commander; PROCEDURE 006-Xi-12; the steel room (door slam); tilt to the grate, the ash, the white pieces;
+          her face; locked off "it never did"; the scar fades; eyes shut, the deepest breath; "and she understood".
+CH7 FOREVER
+H01..H07  the spring alone; the container to the car; the O5 boss raises it; the stooped shadow straightens; the guard at the
+          lever; the lever pulled; blue pilots bloom on her calm face, then fire; black.
+END
+I01..I05  SAFE stamp; the spring; her bare hand, no scar; the glove; the spring alone, one bubble rising.
+          RULE 006: NEVER LET IT TOUCH YOU.
