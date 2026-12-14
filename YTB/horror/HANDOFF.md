@@ -183,6 +183,17 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   triangle to a Lord of the Rings dark tower with a burning eye; user picked D, text IT SEES / EVERY LOCK (thumb_en_1280x720.jpg).
   Title "SCP-005: The Key That Opens Every Lock, Even the Ones You Can't See (SCP Explained)", 20 tags, chapters in the description.
   Uploaded with vidiq_video_upload localFile (977 MB, .ps1 run with -File), scheduled public for 2026-12-12 22:00 GMT. https://www.youtube.com/watch?v=EU8i60Yos7I
+- SCP-006 long episode (long #6, 16:9, 7:23, paper cut-out, no Haru; after "SCP-006" (unknown author, rewritten by Epic Phail
+  Spy and Proxtown), SCP Wiki, CC BY-SA 3.0, credited in the description). Grandpa narrator, 32 takes; 7 chapters, chapters 5-7
+  are our own story (the One Bubble Short told in full, the O5 drink it), ends on the RULE 006: NEVER LET IT TOUCH YOU card.
+  scp006_long/ (script, shotlist, voice/, art/sets.py (17 sets, the Short's spring/leaf/bubble/fire/O5 helpers reused at 16:9;
+  the diver is a folk Man in a white suit), art/anim.py (111 shots), post.py, sfx/picks.json, thumb.py). voice/build.py fix: the
+  4 s title gap now only falls between the cold open and chapter 1. Mix: 39 Pixabay sounds (31 reused, 8 new: underwater,
+  bubble, trickle, gas, igniter, murmur, radio, car idle), -18.4 LUFS, peak -3.4 dBTP.
+  Thumbnail: user asked for a famous scene; the Last Supper of the O5 shadows round a glowing cup of the water (Artlist Nano
+  Banana 2 from our O5 frame), text THEY LIED. IT'S NOT POISON (user picked E). Title "SCP-006: They Said It Was Poison. It
+  Wasn't. (SCP Explained)", 20 tags, chapters in the description. Uploaded with vidiq_video_upload localFile (742 MB, .ps1 run
+  with -File), scheduled public for 2026-12-14 22:00 GMT. https://www.youtube.com/watch?v=xrPP5gYJoGk
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
