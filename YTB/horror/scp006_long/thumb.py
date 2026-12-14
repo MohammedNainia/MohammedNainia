@@ -1,6 +1,7 @@
 """Thumbnail for SCP-006 THE FOUNTAIN OF YOUTH (long-form, 1280x720) from the Artlist images
 (Nano Banana 2, frames of our own render as references). gen_0: the glowing spring with a peeling POISON sign and fire at
 the edge; gen_1 has made-up text in it (not used); gen_2, gen_3: the black glove underwater, one bubble from a split seam.
+gen_4..6: the user's famous-scene pick, the Last Supper of the O5 shadows round a glowing cup of the water.
 Text picked by the user: THEY LIED / IT'S NOT POISON. Images in thumbs/art_gen/gen_<i>.png.
     py thumb.py   ->  thumbs/thumb_<k>.jpg and thumbs/compare_text.jpg"""
 import os
@@ -17,6 +18,9 @@ VARIANTS = {
     'a': (0, 'left', 'THEY LIED', "IT'S NOT POISON"),
     'b': (2, 'left', 'THEY LIED', "IT'S NOT POISON"),
     'c': (3, 'left', 'THEY LIED', "IT'S NOT POISON"),
+    'd': (4, 'top', 'THEY LIED.', "IT'S NOT POISON"),                       # the Last Supper of the O5 shadows
+    'e': (5, 'top', 'THEY LIED.', "IT'S NOT POISON"),
+    'f': (6, 'top', 'THEY LIED.', "IT'S NOT POISON"),
 }
 
 
