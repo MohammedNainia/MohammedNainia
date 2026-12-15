@@ -1,0 +1,42 @@
+SCP-007 THE ABDOMINAL PLANET: animated shot list  (16:9, 7:20 + 8 s tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. Same engine and finish as episodes 1 to 6. The planet is painted live (planet/art/planet.py).
+
+Movement rules (same as episode 6):
+- A new picture for every sentence. Nothing holds longer than about 7 s.
+- Never the same camera move twice in a row: PUSH, PULL, TRACK, TILT, LOCK.
+- Something is always alive: the planet turns and its clouds move, he breathes, the red bulb, the monitors flicker.
+- An insert close-up every 3-4 shots. A graphic beat every 30-45 s (card, stamp, big words).
+- Design: the man, his hollow, the cell, the DENIED forms, the danger scale, the telescopes and the monitors are the Short's
+  ("They Want Out", planet/art). Blue glow = the planet's air. No Haru: the doctor is a folk Man in a lab coat.
+- Chapters 5 to 7 are our story: the page goes blank and stamps NOT IN THE FILE at about 316 s.
+- The planet's story is one curve over the episode (anim.story): their lights come on at "electric light" (361 s), the war
+  burns half of it at "half the planet was dark" (369 s), the survivors' lights signal from 398 s.
+
+COLD OPEN   A01 globe out of the dark; A02 pull back: it floats in a man; A03-A04 him at the chess table; A05 the request form;
+            A06 DENIED; A07 title stamp over the planet.
+CH1 THE COMFORTABLE ROOM
+B01..B17    the sealed cube, 10 m; the cell; things appear on the shelf; the camera; the danger scale, EUCLID lit and ringed;
+            SAFE / KETER flash; the force line; the guards close in; the door slams; MOST ARE KEPT IN CELLS.; kept happy; him;
+            what he carries.
+CH2 THE MAN
+C01..C15    the height chart, 176 cm; 25? / 28; the shirt drops, the hollow; NO MUSCLE. NO SKIN. NO ORGANS.; the sphere; the
+            glowing gap ("never touches him"); the apple; "?"; the psych sheet ticks (IQ 128, amiable); the shrug; the planet alone.
+CH3 THE WORLD
+D01..D15    60 cm ruler; ALMOST.; it spins, NO MATCH; weather; the gap; through the eyepiece: microbes, the sea town, the domes;
+            the microscope over him; the weekly log, "once a week" circled, "15th century" lit.
+CH4 NUMBERS THAT DON'T EXIST YET
+E01..E19    the records search, NO MATCH; the numbers sheet; the terminal (FORMAT VALID); NOT YET ALLOCATED x2; "yet" underlined;
+            the planet; chess with the doctor, the queen moves; NO ANGER. NO ILLNESS.; the guards; DENIED x3; the recommendation
+            lit; push into the planet.
+CH5 WHAT THE FILE DOESN'T SAY
+F01..F07    NOT IN THE FILE; "once a week" circled on the blank page; the untouched apple; the cell; the forms; the night side's lights.
+CH6 WEEK BY WEEK
+G01..G14    the microscope; the doctor; ships and swords; the city lights; her three checks; FIVE HUNDRED YEARS. IN ONE YEAR.; the war
+            burns half the planet; the telescopes tilt up; "they finished their war"; "now they want to meet you"; DENIED.
+CH7 WE SEE YOU
+H01..H09    the hollow; the lit half signals; his smile; DENIED; the monitors wake one by one; HOLD on her blue face; WE SEE YOU on
+            every screen; the cell camera: he waves.
+END
+I01..I05    the terminal again: RESULT 1 ENTRY, RECORD FOUND; the folder, still Euclid; the microscope; the lit half, signalling.
+            RULE 007: NEVER GIVE HIM THE INTERNET.
