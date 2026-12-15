@@ -691,7 +691,7 @@ def E15(t, u): return grade(hallv(t, (960, 540, 1.0)), t)                       
 
 
 def E16(t, u):                                                          # he asks, again and again: DENIED, DENIED, DENIED
-    a, sh = denied(t, lerp3((960, 480, 1.0), (960, 520, 1.25), ease(u / 5.6)), [T('again', 293), T('again', 294.2), T('internet', 295)])
+    a, sh = denied(t, lerp3((960, 480, 1.0), (960, 520, 1.25), ease(u / 5.6)), [T('again', 292.5), T('again', 293.8), T('internet', 295)])
     return grade(a, t, shake=5 * sh)
 
 
