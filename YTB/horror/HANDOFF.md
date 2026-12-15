@@ -194,6 +194,16 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   Banana 2 from our O5 frame), text THEY LIED. IT'S NOT POISON (user picked E). Title "SCP-006: They Said It Was Poison. It
   Wasn't. (SCP Explained)", 20 tags, chapters in the description. Uploaded with vidiq_video_upload localFile (742 MB, .ps1 run
   with -File), scheduled public for 2026-12-14 22:00 GMT. https://www.youtube.com/watch?v=xrPP5gYJoGk
+- SCP-007 long episode (long #7, 16:9, 7:28, paper cut-out, no Haru; after "SCP-007" (unknown author), SCP Wiki, CC BY-SA 3.0,
+  credited in the description). Grandpa narrator; 7 chapters, chapters 5-7 are our own story (the "They Want Out" Short told in
+  full: the planet's people grow, find the cameras, WE SEE YOU), ends on the RULE 007: NEVER GIVE HIM THE INTERNET card.
+  scp007_long/ (script, shotlist, voice/, art/sets.py, art/anim.py, post.py, sfx/picks.json, thumb.py). E16 DENIED stamp times fixed
+  and spliced. Mix: 34 Pixabay sounds (26 reused, 8 new: tv_on, tv_button, keyboard, chess, space, space2, glitch, crt_noise),
+  -18.3 LUFS, peak -3.4 dBTP.
+  Thumbnail: the man as Leonardo's Vitruvian Man on an old file page, planet glowing in his stomach (Artlist Nano Banana 2 from
+  our frames, 4 images, 520 credits), text THEY WANT / OUT (user picked c). Title "SCP-007: The Man With a Living World Inside Him
+  (SCP Explained)", 20 tags, chapters in the description. Uploaded with vidiq_video_upload localFile (648 MB, .ps1 run with -File)
+  and published public immediately on 2026-12-15 (user asked for no scheduling). https://www.youtube.com/watch?v=x5daos1xy_s
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
