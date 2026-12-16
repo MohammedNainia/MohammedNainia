@@ -204,6 +204,8 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   our frames, 4 images, 520 credits), text THEY WANT / OUT (user picked c). Title "SCP-007: The Man With a Living World Inside Him
   (SCP Explained)", 20 tags, chapters in the description. Uploaded with vidiq_video_upload localFile (648 MB, .ps1 run with -File)
   and published public immediately on 2026-12-15 (user asked for no scheduling). https://www.youtube.com/watch?v=x5daos1xy_s
+- Playlist "SCP Explained: The Files in Order" (public, date published oldest first) with the 7 longs SCP-001 to 007,
+  created 2026-12-16: https://www.youtube.com/playlist?list=PLRTIGwexAuwA . Add every new long to it.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
