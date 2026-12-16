@@ -206,6 +206,9 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   and published public immediately on 2026-12-15 (user asked for no scheduling). https://www.youtube.com/watch?v=x5daos1xy_s
 - Playlist "SCP Explained: The Files in Order" (public, date published oldest first) with the 7 longs SCP-001 to 007,
   created 2026-12-16: https://www.youtube.com/playlist?list=PLRTIGwexAuwA . Add every new long to it.
+- End screens (2026-12-16, set in Studio, video files untouched) on all 7 longs, over the RULE card: next episode top left
+  (001>002>...>006>007; 007 uses "most recent upload"), Subscribe logo top right. When SCP-008 long is out, point SCP-007's box
+  at it if "most recent upload" doesn't, and give the new long the same end screen.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
