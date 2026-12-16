@@ -166,7 +166,7 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 - SCP-008 "I Feel Fine" (9:16, 54.9 s, YTB/horror/feelfine): Grandpa narrator, Haru on screen, ends with a CTA to the latest
   long video (SCP-003 https://www.youtube.com/watch?v=cBuampWxRwg). First Artlist thumbnail for a Short (thumb_art.py, option 4).
   Title "SCP-008: He Said He Felt Fine #shorts #scp #horror", 13 tags; https://www.youtube.com/watch?v=vKxlZvCXPUA: posted 2026-12-08.
-  To do (user, in Studio): set its Related video to SCP-003.
+  Related video set to SCP-003 (done 2026-12-16).
 - SCP-004 long episode (long #4, 16:9, 9:03, paper cut-out, no Haru; after "SCP-004" by deusprogrammer, SCP Wiki,
   CC BY-SA 3.0, credited in the description). Grandpa narrator; 9 chapters, ends on the RULE 004: NEVER LET YOUR LIGHT GO OUT card.
   scp004_long/ (script, voice/, art/anim.py + render.py, post.py, sfx/picks.json, thumb.py). render.py now pads the audio
@@ -209,6 +209,8 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 - End screens (2026-12-16, set in Studio, video files untouched) on all 7 longs, over the RULE card: next episode top left
   (001>002>...>006>007; 007 uses "most recent upload"), Subscribe logo top right. When SCP-008 long is out, point SCP-007's box
   at it if "most recent upload" doesn't, and give the new long the same end screen.
+- Shorts Related video (2026-12-16): SCP-008 Short > SCP-003 long, SCP-006 Short > SCP-006 long, SCP-007 Short > SCP-007 long.
+  Every new SCP Short gets its Related video set to the matching long.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
   Darija voices come from the user's VoiceStudio (OmniVoice) via their local agent; one render serves both languages (fixed line slots, see baby_monitor2).
 - The Keeper's Rules is finished (3 parts).
