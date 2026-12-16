@@ -1,0 +1,219 @@
+SCP-008 EXPLAINED: ZOMBIE PLAGUE  (long-form episode 8, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-008, one file.
+
+Format: same as SCP-001 to 007. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then a new 15 s end-screen tail (see END SCREEN TAIL).
+Source (CC BY-SA 3.0, read on the page today): "SCP-008" by Unknown Author, SCP Wiki, https://scpwiki.com/scp-008.
+The page's protein illustration (by EstrellaYoshte) is NOT used; all art is our own.
+Reuses from our Short "I Feel Fine" (feelfine/art): the white corridor, the glove box and red vials, Doctor Reyes, the
+SILENCE TIMER, the round door window.
+
+FIRST EPISODE BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2).
+- The cold open asks a question that only the last chapter answers, out loud: "There is a cure. So why do they still burn
+  the site?" (rule 3). The answer: a cure only works if someone asks for it.
+- Cold open about 28 s, short title card (rule 4). Chapter 1 opens on a person and something going wrong (rule 5).
+- About 1,070 spoken words, so about 9 min (rule 6).
+
+THE FILE: short, like 005 to 007. No incidents, no logs, no names. What it has: the numbers (100% / 100%, 3 hours, 12 hours,
+20 hours, 8 hours, 4 months, 10 years), the burn order with no evacuation plan, a hint it is not from Earth, a lost Russian
+supply since 1959, and one addendum: SCP-500 cures it, even late.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story (the Short told in full), and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a gloved hand in a glove box, holding a red-capped vial marked 008. The rubber fingertip splits.]
+
+One scratch. Three hours. And you will beg them to open the door.
+[A sealed steel door, its round window fogging from the inside. A palm presses on the glass.]
+This is the one disease the Foundation never lets out of its cage.
+It infects everyone it touches. It kills everyone it infects.
+And then it makes them stand up again.
+[A burning wall of white light behind the round window. Hold.]
+There is a cure. The file says so.
+So why do they still have orders to burn the building, with everyone inside?
+By the end of this file, you will know.
+This is SCP-008. The Zombie Plague.
+
+[Title, 2 s: SCP-008 THE ZOMBIE PLAGUE]
+
+------------------------------------------------------------------
+00:30  CHAPTER 1: THE SCRATCH
+------------------------------------------------------------------
+[A researcher's gloved hand. A tiny scratch across the back of it. A wall clock: 9:00.]
+
+Follow one person who works with it.
+At nine in the morning, something gets through their glove. A scratch. A splash. A drop on the lip.
+That is all it needs. Blood, spit, sweat, anything wet from the body. Through a cut, or the eyes, or the mouth.
+[Clock spins: 12:00. The person at a desk, rubbing their forehead.]
+It is not in the air. It is not in the water. You have to be touched.
+But if you are touched, the file gives you no odds. It gives you two numbers.
+[The file page. Two lines stamped in red: INFECTIOUSNESS 100%. LETHALITY 100%.]
+One hundred percent infectious. One hundred percent lethal.
+[CU: the person's eyes, glassy. A thermometer climbs into the red.]
+By noon, three hours at the most, it starts. A fever. It feels like flu.
+Then the person starts to forget things. Names. Rooms. Which door is theirs.
+[The clock races. The light outside the window goes dark, then light.]
+About twelve hours after the forgetting begins, they fall into a coma.
+The file does not call it a coma. It calls it death.
+And then, a few hours later, the body gets up.
+
+------------------------------------------------------------------
+01:35  CHAPTER 2: WHAT GETS UP
+------------------------------------------------------------------
+[A dark corridor. A figure at the far end, standing wrong: grey skin, black patches like frostbite, head tilted.]
+
+What stands up is not the person.
+Parts of the body rot away, like gangrene. The parts that are left keep working, and they get harder to stop.
+[Inside a vein, paper cut-out red cells swell and slow down, thick as syrup.]
+The blood turns thick. It carries far more air than it should, so the muscles get stronger and never tire.
+[A security guard fires. The figure jerks, a small dark hole in its coat. It does not bleed. It keeps coming.]
+Because the blood barely moves, gunshots hardly make it bleed. Stab it, cut it, shoot it, and it keeps walking.
+And if there is nothing to eat, its body can slow down almost to nothing. The file says it can last more than ten years
+without food.
+[The figure turns its head toward a sound: a phone ringing in an empty office.]
+It cannot think. It does not remember who it was.
+But it can stand, and walk, and grab, and bite, and crawl.
+And it goes toward the sights, the sounds and the smell of the living.
+[CU: the figure's hand closing on a door handle.]
+When it reaches one, it tries to eat them.
+The file says there is only one way to stop it. A heavy blow to the head.
+
+------------------------------------------------------------------
+02:45  CHAPTER 3: THE CAGE
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. EUCLID lights amber, a marker ring drawn round it. A biohazard mark:
+CLASS V.]
+
+Its object class is Euclid. Its samples are listed as a Class Five extreme biological hazard.
+The Foundation keeps them at its G2 sites. The file does not say where those are.
+[A buried white facility at night, a ring of red lights.]
+Then come the rules. They are all the same rule.
+[Three cards slide in, one by one.]
+If there is ever a breach: the site is burned and irradiated.
+If the power ever fails: the site is burned and irradiated.
+If no word comes out of the site for eight hours, from anyone, inside or out: the site is burned and irradiated.
+[A fourth card: a government stamp, men in uniform at the gate.]
+Even if an army or a government simply tries to shut the site down, the answer is the same.
+[A blank card: EVACUATION PLAN. Empty.]
+And then the strangest line in the whole file.
+G2 sites are not to prepare an evacuation plan.
+Not a bad plan. No plan. On purpose.
+[A worker at the exit, being waved back by a guard; a calendar flips four pages.]
+Even the staff who are allowed to leave are held in quarantine for four months first.
+For the person in Chapter One, that means nobody is coming to get them out. The building is designed to burn with them inside.
+
+------------------------------------------------------------------
+03:55  CHAPTER 4: NOT FROM HERE
+------------------------------------------------------------------
+[A microscope. Under it, a tangled paper shape, folded like a key no lock was built for.]
+
+SCP-008 is a prion. A protein that folds itself wrong, and teaches every protein it touches to fold wrong too.
+The research on it is secret, so nobody ever learns how to make more.
+[The Earth from space. A single grey speck drifting toward it.]
+And the file says there is strong evidence it did not form on Earth.
+Because if something this deadly had grown here naturally, things like it would have taken over much of life on this
+planet by now.
+[An old black and white photo: two men shaking hands, a red star and a Foundation logo on the folder between them. 1959.]
+In 1959, the Foundation made a short deal with the Soviet Union, to find the G2 sites and destroy SCP-008.
+The deal ended. And the file says that what happened to the Russian supply since then is unknown.
+[The folder closes. A red stamp: STATUS UNKNOWN.]
+Somewhere, there may be samples that nobody is watching.
+[A small box of red pills on a steel tray, under a lamp.]
+And then, at the very bottom of the file, one addendum. One line of hope.
+Another object, SCP-500, has been found to cure SCP-008 completely. Even late. Even in the advanced stages.
+[Hold on the pills.]
+So there is a cure.
+Which brings us back to the question. If there is a cure, why burn the building?
+The file never says. So we will.
+
+------------------------------------------------------------------
+05:15  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then the white corridor of our Short, quiet, humming lights.]
+
+From here on, this is not in the file. This is our story about the question it won't answer.
+A cure is a box of pills, kept far away, behind its own locks.
+It works if someone asks for it in time.
+And to ask for it, someone has to say out loud: I was touched.
+[The glove box. Doctor Reyes, thin glasses, white coat, working with a red vial. A technician beside him, seen only as a
+hand on a clipboard and an eye through the glass.]
+Doctor Reyes had worked with SCP-008 for eleven years. He was careful. He was good at it.
+One night, he tore his glove.
+
+------------------------------------------------------------------
+05:45  CHAPTER 6: I FEEL FINE
+------------------------------------------------------------------
+[The rubber finger splits. Reyes freezes. The technician's eye, wide, behind the glass.]
+
+Only one person saw it. The technician working next to him.
+If she reported it, he would go into isolation. Four months at the least. Maybe forever.
+[CU Reyes, smiling too hard, his hand behind his back.]
+REYES: I feel fine. Really. I feel fine.
+He asked her not to tell. And she didn't.
+[His room. Sweat on his face. A thermometer at forty.]
+Three hours later, he was burning up.
+[A note pushed under her door: "Just tired. Don't worry."]
+By evening, he could not remember the name of his own floor.
+[His door at night. Under it, a shadow passes. And passes again.]
+By midnight, he had stopped answering his door. She could hear him walking. Back and forth. Back and forth.
+[The rule on the corridor wall: 8 HOURS SILENCE = INCINERATION.]
+And she knew the rule. If the site goes silent for eight hours, it burns.
+
+------------------------------------------------------------------
+06:40  CHAPTER 7: EIGHT HOURS
+------------------------------------------------------------------
+[The radio room. Static. A cable hangs cut, its end chewed.]
+
+At dawn, the radio went dead. Something had chewed through the line.
+[A red digital SILENCE TIMER on the wall: 00:00:00. It starts counting up.]
+Nobody could call out. And somewhere far away, a clock started counting to eight hours.
+[The timer jumps: 03:12. 05:40. 07:30. The technician sits with her back to her door.]
+She could have reached the pills, once. When it was one torn glove and one honest sentence.
+Now there was nobody left to ask.
+[Timer: 07:59:00. Three slow knocks on her door.]
+At seven hours and fifty-nine minutes, something knocked on her door. Slowly.
+[Fingers on the little round window. Grey. A smear.]
+REYES: I feel fine. I feel fine.
+[She looks down at her hand. A thin red scratch across her palm. She doesn't remember getting it.]
+She looked down at her hand. There was a scratch on it. She did not remember getting it.
+[Timer flips: 08:00:00. Everything goes white.]
+
+------------------------------------------------------------------
+08:00  END
+------------------------------------------------------------------
+[Morning. Far outside the site, a black scorch mark in the snow where a building was. A new file page, stamped CLOSED.]
+
+That is why the building burns, even with a cure on the shelf.
+The cure was never the problem. The silence was.
+SCP-008 does not need to break out of its cage.
+It only needs one person to say: I feel fine.
+
+[Black. RULE 008: NEVER KEEP THE SECRET.]
+
+------------------------------------------------------------------
+08:20  END SCREEN TAIL  (15 s, new for every long from now on)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Low room tone, one distant knock.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Chapters 1 to 4 use only facts from the article. Chapter 1's "person" is a walk-through of the file's own timeline, not a
+  named event. Two readings are said out loud as readings: "the building is designed to burn with them inside" (Ch 3) and
+  "there may be samples nobody is watching" (Ch 4).
+- SCP-500 is only named as the cure, as the addendum says. "A small box of red pills, kept far away" is from SCP-500's own
+  look; how far away it is, is ours.
+- Chapters 5 to 7 are our story: the same one as the Short "I Feel Fine" (Reyes, the torn glove, the kept secret, the
+  eight-hour timer, the scratch). In the Short, Haru was the witness. Here there is no Haru: she is an unnamed technician,
+  drawn as a hand and an eye, like the doctor in episode 7.
+- Reyes's two lines are a second voice (the Short used a weak, hoarse male voice). Reuse those two takes if they fit.
+- Violence is kept off screen: the shot does not bleed, the "blow to the head" is said, not shown.
+- Title ideas for later: "SCP-008: One Scratch. Three Hours. Then You Get Back Up. (SCP Explained)" /
+  "SCP-008: There's a Cure. They Burn the Building Anyway. (SCP Explained)".
