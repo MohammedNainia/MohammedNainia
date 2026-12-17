@@ -1,0 +1,39 @@
+SCP-009 RED ICE: animated shot list  (16:9, 9:37 with the 15 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py (the parked Short "Don't Warm Him Up" redrawn at 16:9). No Haru: the technician is a white glove, a blue
+sleeve and an eye. Frost grows live (fern branches), readouts, steam, flames, the clock, the molecule, the phase chart, the
+universes and the veins are drawn live.
+
+Movement rules (same as episodes 6-8): a new picture for every sentence, nothing holds past about 7 s, never the same camera move
+twice in a row, something always alive (frost, port glow, heater, steam, fan), an insert every 3-4 shots, a graphic beat every 30-45 s.
+
+COLD OPEN  A01 first frame: a bare hand on black rock under red ice, frost climbing the wrist; A02 a face under the ice, eyes
+           open, it blinks; A03 the tank room, -27 C; A04 the DESICCATION door, stamp on "dried"; A05 the fan close; A06 the warm
+           break room, the empty chair and blanket; A07 title stamp over the face.
+CH1 THE HUNTERS        B01-B14  the village at night, a hunter runs and points (ALASKA 11/05/19__); the retrieval sheet, year,
+                       village and tribe blacked out; the shore at dusk, the wreck, the bodies in red ice; the face under the ice;
+                       cause of death highlighted, then the line redacted; the dial thermometer falls to -45; the hand, frost slow;
+                       the clock fills by hours; the face blinks (awake); men in suits, headlights; the empty shore; INVESTIGATION OPEN.
+CH2 BACKWARDS WATER    C01-C15  the red flask; the water molecule, one part ringed [REDACTED]; LIQUID SOLID GAS all red; the stain
+                       spreads on the blotter; the two thermometers WATER / SCP-009, each band lit in turn; the lighter, the
+                       puddle snaps to crystal on "Heat freezes it"; a drop in the tea, the tea turns red and frosts; the test
+                       list; ICE STEAM TEA FRUIT JUICE SEAWATER BLOOD; EXPUNGED; the clock, minutes to hours; two universes touching.
+CH3 FOUR STAGES        D01-D13  the D-class under the lamp; the test log; the drop lands on his forearm; a faint red shimmer;
+                       A SLIGHT WARMING.; frost ferns grow from the drop; frost wider; red crystals, REDACTED; inside the body the
+                       frost races along the veins; crystals, no blood; the face blinks; STAGE 4 blacked out; DISCONTINUED.
+CH4 THE FREEZER        E01-E17  EUCLID lit and ringed; the tank, 2 M x 2 M; the port glow; the readout; three unit lights, one
+                       dies; the readout watched; -5 C, alarm, coolant jets, back to -30; the 30 M line, the water cooler wheeled
+                       away; the door, QUARANTINE 12 HOURS; the stained glove behind the door's window; the coast map, the X on bare
+                       rock; red floods the sea, EXTINCTION; KETER flickers and is ringed; the O-5 memo, EUCLID stamped; the memo
+                       line highlighted; the tank alone; a worker walks past the line, warm.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F07  NOT IN THE FILE; the tank at night; the door; Lane at the port, the technician beside him;
+                       Lane close; the glove at the port, the seam splits; one red bead.
+CH6 SOMETHING WARM     G01-G12  her wide eye behind the glass; Lane rubbing his wrist, frost on his knuckles; the door; LANE: "It
+                       only feels warm."; he shakes; her eye; the door goes dark; the break room, the coat over the poster; the
+                       blanket, the heater up; her glove gives him the tea; the warm room; the heater close.
+CH7 A SLIGHT WARMTH    H01-H06  LANE: "It's working. I feel warm."; the tea stops steaming, a red skin forms; the reveal in held
+                       steps, Lane cold > half > red ice, frost rising; morning, red ice in the warm room by the sink; her glove
+                       lets go of his hand; her fingertips shimmer red, frost begins.
+END        I01-I05  the corridor, frost creeping from under the break room door toward the drain; the door; the empty chair; her
+           glove with the mug; the frost reaches the drain, red glow.  RULE 009: NEVER WARM IT UP.
+           TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.

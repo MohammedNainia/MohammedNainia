@@ -17,7 +17,7 @@ PARA = 1.0           # between two takes in one chapter (a new picture)
 CHAPTER = 3.5        # between chapters: the chapter card
 TITLE = 3.0          # after the cold open: the 2 s title card
 TAIL = 13.0          # after 'The next file is already open.': the end screen boxes
-GAP = dict(c5p3=1.4, c6r1=0.8, c6p2=0.8, c6p5=1.4, c7r1=1.6, c7p1=1.0, c7p2=4.0, c7p3=2.0, c7p4=1.2, c7p5=1.6, c9p1=5.0)   # c7p2: the freeze reveal in held steps; c7p3: 1 s silence; c9p1: black + RULE 009 card
+GAP = dict(c5p3=1.4, c6r1=0.8, c6p2=0.8, c6p5=1.4, c7p1=1.0, c7p2=4.0, c7p3=2.0, c7p4=1.2, c7p5=1.6, c9p1=5.0)   # c7p2: the freeze reveal in held steps; c7p3: 1 s silence; c9p1: black + RULE 009 card
 RTEMPO = 1.1
 COLD = 1.12        # cold open: faster, and pauses inside a take cut to 0.3 s (LONGS_LESSONS: cold open 25 to 30 s)
 SQUEEZE = 'silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-42dB:stop_silence=0.3,'
