@@ -20,4 +20,4 @@ else:
     open(lst, 'w').write(''.join(f"file 'c{i:02d}.mp4'\n" for i in range(n)))
     vo = os.path.join(HERE, '..', 'voice', 'preview_en.mp3'); out = os.path.join(HERE, '..', 'scp008_full_narration.mp4')
     subprocess.run([FF, '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', vo, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                    '-c:a', 'aac', '-b:a', '160k', '-af', 'apad', '-shortest', out], check=True); print('joined', out)
+                    '-c:a', 'aac', '-b:a', '160k', out], check=True); print('joined', out)
