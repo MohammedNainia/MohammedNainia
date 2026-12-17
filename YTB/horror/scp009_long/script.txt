@@ -1,0 +1,241 @@
+SCP-009 EXPLAINED: RED ICE  (long-form episode 9, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-009, one file.
+
+Format: same as SCP-001 to 008. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-009" by Chameleon X, SCP Wiki, https://scpwiki.com/scp-009.
+The page's image (by S D Locke, from a Flickr ice-cave photo) is NOT used; all art is our own.
+Our story in Chapters 5 to 7 is the parked Short draft "Don't Warm Him Up" (redice/script.txt): Dr. Lane, the torn glove,
+the heater and the tea. That Short was never made, so this is its first telling. Its design list (the red ice, the tank,
+Lane, the break room) is the art brief here too.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2).
+- The cold open asks a question that only the last chapter answers, out loud: "Anyone it touches is dried out until they
+  die. By the end of this file, you'll know why that is the kind thing to do." (rule 3). The answer: the human kindness,
+  warmth, is what feeds it.
+- Cold open about 28 s, short title card (rule 4). Chapter 1 opens on people and something going wrong: the Alaska find
+  (rule 5).
+- About 1,100 spoken words, so about 9 min (rule 6).
+
+THE FILE: longer than 005 to 008. What it has: the reversed physics (liquid from -100 to 0 C, solid above 0, gas below -100),
+the spread through any water (tea, juice, seawater, blood), 3 minutes to hours, the four stages in people (stage 4
+expunged), the tank, three cooling units, the -5 C lockdown, no water within 30 m, vacuum, drying and 12 h quarantine,
+desiccation of anyone infected, the Alaska find (seal hunters in red ice, conscious for hours), the dry-rock addendum
+(closer to the water = extinction), the Keter review and the O-5 memo that kept it Euclid.
+Left out on purpose (would need other files explained): the spider entity / SCP-3023, the SCP-507 and SCP-107 cross-test
+("red snow", tentacled red plants), cold fusion.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a man's bare hand on black rock, under a shell of red ice, fingers still curled. Red frost creeps
+up the wrist in fern patterns.]
+
+First, a slight warmth. Then frost on your skin. Then you freeze from the inside, and you stay awake for hours while it
+happens.
+[A steel tank in a cold white room. Three cooling units, blue lights. A red readout: -27 C. A yellow floor line: NO WATER
+WITHIN 30 M.]
+The file has one rule for anyone it touches. They are dried out until they die.
+It sounds cruel.
+[A sealed door with a fan grille. A stamp: DESICCATION.]
+By the end of this file, you will know why it is the kindest thing they can do.
+This is SCP-009. Red Ice.
+
+[Title, 2 s: SCP-009 RED ICE]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE HUNTERS
+------------------------------------------------------------------
+[A snowy village at night. A hunter runs between the houses, pointing toward the coast. Caption: ALASKA. 11/05/19__.]
+
+On the fifth of November, some year last century, people from a small tribe in Alaska went looking for a team of seal
+hunters who had not come home.
+The year, the village and the tribe's name are all blacked out in the file.
+[A rocky shore at dusk. A wrecked boat on its side. Dark shapes on the stones.]
+They found them on the coast, some way from the village. The boat had wrecked. The men had made it to shore.
+[CU: a body under a shell of red ice, glittering like coloured glass. Far and still, not gory.]
+Every one of them was encased in red ice.
+The cause of death was written down as internal bleeding. Then someone looked closer, and the rest of that line is
+redacted.
+[A thermometer pushed into the snow, the needle far below zero.]
+It was bitterly cold on that coast. And the cold did something cruel.
+It slowed the freezing down. It stretched it out by hours.
+So the men stayed awake, inside the ice, for all of it.
+[Headlights on the snow. Figures in protective suits step onto the rocks.]
+The tribe's reports reached the Foundation, and the Foundation came and took what was left.
+Where the red ice came from, nobody knows. The file says the investigation is still open.
+
+------------------------------------------------------------------
+01:40  CHAPTER 2: BACKWARDS WATER
+------------------------------------------------------------------
+[A glass flask of liquid, perfectly clear, except that it is bright red.]
+
+SCP-009 looks like distilled water. Its molecules are almost the same as water's, except for one detail that breaks the
+normal laws of heat.
+And except for the colour. It is bright red, in every form it takes.
+That red is a gift. It is the fastest way to see what it has touched.
+[A thermometer scale in three bands. Paper cut-outs slide in: a droplet, an ice cube, a puff of red steam.]
+Normal water freezes when it gets cold. SCP-009 does the opposite.
+Between zero and minus one hundred degrees, it is a liquid.
+Warm it above zero, and it freezes solid.
+Cool it past minus one hundred, and it turns into a red steam.
+[A lighter flame touches a red puddle. It snaps into red crystal.]
+Heat does not melt it. Heat freezes it.
+[A single red drop falls into a cup of tea. The tea turns red from the drop outward, then frosts over.]
+And it spreads. When it touches anything with water in it, it passes its nature on. Nobody knows how.
+The file lists what they tried it on. Ice. Steam. Tea. Fruit juice. Seawater. Blood. And one more thing, expunged.
+[A clock face. The hand sweeps from three minutes, round and round, into hours.]
+It can take three minutes. It can take hours. It depends on the temperature, and on what it touches.
+[Two universes like soap bubbles, touching at one point. Red leaks through.]
+The site's expert in xenospatial physics thinks it may come from another universe. One where heat works differently.
+
+------------------------------------------------------------------
+02:55  CHAPTER 3: FOUR STAGES
+------------------------------------------------------------------
+[A D-class prisoner in orange under a lamp, sleeve rolled up. A red drop lands on his forearm.]
+
+The Foundation learned what it does to a person the way it learns most things. It tested it on D-class prisoners.
+Stage one. It takes the moisture on the surface of the skin.
+Most subjects felt only one thing. A slight warming.
+[Hold on the forearm. Nothing. Then the faintest red shimmer.]
+Remember that. A slight warming.
+[Frost spreads across the arm like ferns on a winter window.]
+Stage two. A living body is warm. It pushes the red ice above zero. And above zero, it freezes.
+Frost forms on the skin. That can take a minute. It can take hours.
+Then the subjects begin to feel crystals coming out of their skin. The rest of that sentence is redacted.
+[Inside the body: red frost branching through paper cut-out veins, faster and faster.]
+Stage three. The temperature inside starts to climb, faster and faster, and the freezing runs through the whole body in a
+chain reaction.
+Because the ice closes the wounds as it goes, there is very little blood.
+So the subject can stay alive, and awake, for hours.
+[A blank card: STAGE 4. A black bar across it.]
+Stage four is expunged.
+[A red stamp on the test log: DISCONTINUED. 4/23/20__.]
+On the twenty-third of April, some year this century, testing on people was stopped. The file does not say why.
+
+------------------------------------------------------------------
+04:05  CHAPTER 4: THE FREEZER
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. EUCLID lights amber with a marker ring.]
+
+Its object class is Euclid.
+It lives in a sealed tank of heat-resistant metal, at least two metres on every side.
+[The tank. Frost on its bolted plates, a red glow in its porthole.]
+And here is the strange part. To stop the red ice from freezing, they keep it in a freezer.
+It must never go above zero. Three separate cooling units keep it cold, so if one breaks, two are left.
+The temperature sensors are watched every minute of every day.
+[The readout climbs: -6, -5. An alarm. White jets of coolant fill the chamber.]
+If the room ever warms past minus five, the chamber locks itself, and floods with coolant until it is back to minus thirty.
+[The yellow line on the floor: 30 M. Beyond it, a water cooler being wheeled away.]
+No water of any kind within thirty metres.
+When it is tested, the room is pumped to a vacuum, and the staff wear full suits.
+Afterwards, every tool and every person in that room is dried out, and quarantined for at least twelve hours.
+[A red-stained gloved hand behind glass. The DESICCATION door from the cold open.]
+And any living thing that gets infected is killed by drying it out completely, and the red water pulled from it goes back
+into the tank.
+[A map of the Alaska coast. The hunters on bare rock, a few metres from the waves.]
+A month after the find, someone went back to that coast. It was bare rock, cold and dry enough that the red ice could not
+spread.
+The file says that if the hunters had come ashore closer to the water, it would probably have been an extinction-level
+event.
+Someone asked for it to be raised to Keter.
+[A memo slides in, stamped O-5 COMMAND.]
+The answer came from the very top. It stays Euclid.
+As long as the power stays on, and nobody goes near it, there should be no problem.
+[Hold on the tank. The cooling units hum.]
+Nobody goes near it. That is the whole plan.
+But the people who work beside it are mostly water. And they are warm.
+
+------------------------------------------------------------------
+05:35  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then the tank room at night, quiet, the units humming.]
+
+From here on, this is not in the file. This is our story about the rule it opened with.
+Dry them out until they die. That is what the file says to do with a friend.
+[Dr. Lane at the tank's glove port: about forty, grey-flecked beard, glasses, grey coverall, LEVEL 3 badge. Beside him, a
+technician, seen only as a white glove and an eye in the porthole glass.]
+Doctor Lane had worked beside the tank for years. He was careful. He followed every rule.
+One night, after a test, the seam of his glove split at the wrist.
+[ECU: one red bead, soaking into the split seam.]
+One drop.
+
+------------------------------------------------------------------
+06:05  CHAPTER 6: SOMETHING WARM
+------------------------------------------------------------------
+[Lane rubbing his wrist, smiling it off. Frost on two of his knuckles. The technician's eye, wide.]
+
+Only one person saw it. The technician working next to him.
+She knew the protocol. If she reported it, they would take him to that door with the fan.
+LANE: It only feels warm. Really.
+[He starts to shiver. His glasses fog, then frost.]
+Then he started shaking.
+And she could not do it. She could not hand him over to be dried out like meat.
+[A small warm break room: a fan heater glowing orange, a kettle steaming, a striped blanket. She hangs a coat over a
+poster: REPORT ALL EXPOSURES.]
+So she hid him in the break room. She wrapped him in a blanket and turned the heater up as high as it would go.
+[The technician's glove puts a steaming mug into Lane's hands.]
+She made him hot tea.
+Everything we would do for someone who is freezing.
+[Hold. The heater ticks.]
+And you already know what heat does to it.
+
+------------------------------------------------------------------
+06:55  CHAPTER 7: A SLIGHT WARMTH
+------------------------------------------------------------------
+[CU: Lane, smiling weakly, the mug in both hands.]
+
+LANE: It's working. I feel warm.
+[The tea's steam stops rising. A thin red skin forms on its surface.]
+The tea stopped steaming.
+[The one full reveal, in slow held steps: red lines climb his veins, frost on his beard and glasses, his skin turns glassy
+red, the mug freezes into his hands, he goes still in the chair. The heater keeps ticking.]
+Heat does not stop it. Heat feeds it.
+Every bit of warmth she gave him, it took.
+[Silence, 1 s. Then the room again: Lane, solid red ice in the chair, lit orange by the heater.]
+By morning he was red ice, sitting in a warm room, next to a sink full of water.
+[CU: her glove, slowly letting go of his frozen hand.]
+She had held his hand the whole time.
+[Hold on her glove. Then, very faintly, a red shimmer at the fingertips.]
+She noticed it only when she let go. Her hand felt warm.
+Only slightly. A slight warming.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[The break room door from the corridor. Under it, a thin line of red frost, creeping toward the drain in the floor.]
+
+That is why the file dries them out.
+Not because the Foundation is cruel. Because the rest of us are kind.
+Anyone who loves the person in front of them will try to warm them up.
+And SCP-009 only needs one warm room to start the end of the world.
+
+[Black. RULE 009: NEVER WARM IT UP.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Low cooling hum, one faint crackle of ice.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Chapters 1 to 4 use only facts from the article. Redacted parts stay redacted and are said as redacted. Two readings are
+  said out loud as ours: "the people who work beside it are mostly water, and they are warm" (Ch 4) and "SCP-009 only
+  needs one warm room to start the end of the world" (End), which leans on the file's own extinction line.
+- "Stayed awake, inside the ice, for all of it" (Ch 1): the file says the cold let them stay conscious until a redacted
+  point; "for all of it" is a light reading of that.
+- Chapters 5 to 7 are our story, from the parked Short draft. In that draft Haru was the witness. Here there is no Haru:
+  she is an unnamed technician, drawn as a white glove and an eye, like the technician in episode 8.
+- Lane's three lines are a second voice (a tired male voice).
+- Violence stays soft: the hunters are far and small, Lane freezes in held steps with no blood, as the file says.
+- Once this long is out, the Short can be cut from Chapters 6 and 7 and its Related video pointed here.
+- Title ideas for later: "SCP-009: Heat Doesn't Melt It. Heat Freezes It. (SCP Explained)" /
+  "SCP-009: The Water That Freezes You From the Inside (SCP Explained)".
