@@ -1,0 +1,31 @@
+SCP-008 THE ZOMBIE PLAGUE: animated shot list  (16:9, 9:15 with the 15 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py (the Short "I Feel Fine" redrawn at 16:9). No Haru: the technician is a hand, an eye, a figure by her door.
+
+Movement rules (same as episodes 6-7): a new picture for every sentence, nothing holds past about 7 s, never the same camera move
+twice in a row, something always alive (red lamp, breathing, clocks, timer), an insert every 3-4 shots, a graphic beat every 30-45 s.
+
+COLD OPEN  A01 first frame: the glove and the vial, the fingertip splits on "One scratch"; A02 the clock spins three hours; A03 fog
+           and a palm on the round window; A04 INFECTIOUSNESS 100% / LETHALITY 100% stamped; A05 the body on the corridor floor
+           stands up; A06 SCP-500 under the lamp; A07 white fire behind the window; A08 the buried site, its red ring; A09 title stamp.
+CH1 THE SCRATCH        B01-B17  the worker at 9:00; the glove tears; A SPLASH / A DROP ON THE LIP; BLOOD SPIT SWEAT; eyes; the
+                       clean corridor; the two numbers; noon, hand on brow; the thermometer climbs; glassy eyes; NAMES / ROOMS /
+                       WHICH DOOR? over a swimming corridor; night, the coma; DEATH.; the head lifts.
+CH2 WHAT GETS UP       C01-C13  the figure at the end of the dark corridor; the rot; inside a vein, the blood thickens; the guard fires,
+                       it does not bleed; it keeps walking; TEN YEARS. NO FOOD.; its face; STAND WALK GRAB BITE CRAWL; a phone rings in
+                       an empty office; a grey hand on the handle; ONE WAY TO STOP IT / A HEAVY BLOW TO THE HEAD (words only).
+CH3 THE CAGE           D01-D15  EUCLID lit and ringed; CLASS V ringed; the site; the protocol sign; four rule cards, BURN AND IRRADIATE
+                       on each; EVACUATION PLAN: NONE; staff waved back; the calendar flips four months; the worker alone; the site
+                       burns white.
+CH4 NOT FROM HERE      E01-E14  the microscope; the folded prion turns the others; lines blacked out; a grey speck drifts to the
+                       Earth; the Earth goes grey; the 1959 folder, STATUS UNKNOWN; the rack nobody watches; ADDENDUM 008-1, the line
+                       highlighted; the pills; the site again; the blank page.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F08  NOT IN THE FILE; the quiet corridor; the pills, the cage closes; "I was touched."; Reyes at the
+                       glove box, her clipboard hand; Reyes close; the glove tears.
+CH6 I FEEL FINE        G01-G09  her wide eye behind the glass; the torn glove; his door; REYES smiling too hard; her clipboard lowers;
+                       Reyes sick, 40.6; the note under the door; a shadow passes under it, back and forth; the protocol sign.
+CH7 EIGHT HOURS        H01-H09  LINK OK, NO SIGNAL, the chewed cable; the SILENCE TIMER starts; the caged pills; the torn glove; her by
+                       the door; 07:59; three knocks; grey fingers and a smear on the window; her palm, the scratch.
+           X01 08:00:00, everything goes white.
+END        I01-I05  morning, the scorch mark in the snow; the pills; 08:00:00 blinking; CLOSED; Reyes's smile, to black.
+           RULE 008: NEVER KEEP THE SECRET.  TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.
