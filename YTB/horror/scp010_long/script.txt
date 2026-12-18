@@ -1,0 +1,236 @@
+SCP-010 EXPLAINED: COLLARS OF CONTROL  (long-form episode 10, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-010, one file.
+
+Format: same as SCP-001 to 009. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-010" by Le Blue Dude, SCP Wiki, https://scpwiki.com/scp-010.
+The page has no article image; all art is our own.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2).
+- The cold open asks a question that only the last chapter answers, out loud: "The police called it a mass suicide. By
+  the end of this file, you will know whose hand was on the remote." (rule 3). The answer, in Chapter 7: not the man's.
+- Cold open about 28 s, short title card (rule 4). Chapter 1 opens on the raid (rule 5).
+- About 1,100 spoken words, so about 9 min (rule 6).
+
+THE FILE: short, so Chapters 1 to 4 use all of it: six cast iron collars and one remote, Site-19, numbered locked boxes,
+worn only by test subjects; the remote (old radio set, blue and white screen, over 100 unlabeled buttons, a tuner); the
+frequencies found by trial and error; the Russian stamp and the logo of workers building a pyramid that matches no
+company or agency; control of every movement, the adrenal response, the reshaping limited only by knowing the remote's
+programming language; the Midwest basement, the bodies, "mass suicide" with signs of a struggle; the four take-apart
+tests (parts nobody can copy, the copy 010-8 that only works with the stolen parts, the new transistor that made it 12%
+faster); Dr. [redacted]'s note: best at making unskilled labour, "the logo is apt".
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a heavy iron collar snaps shut around a woman's neck. A metal tag swings: 4. Her eyes are wide.
+Her hand rises on its own, fingers stiff, like a puppet's.]
+
+Once it is locked around your neck, your body belongs to whoever holds the remote.
+Your hands. Your legs. Your face. You stay awake, and you watch them move.
+[A dark basement. A torch beam finds a bare floor, scuffed and scratched. A black box with a glowing blue screen.]
+The police found a basement full of bodies, and called it a mass suicide.
+But every one of them had fought first.
+[CU: the remote. A finger hovers over a hundred blank buttons.]
+By the end of this file, you will know whose hand was on the remote.
+This is SCP-010. Collars of Control.
+
+[Title, 2 s: SCP-010 COLLARS OF CONTROL]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE BASEMENT
+------------------------------------------------------------------
+[A flat Midwest town at night. A missing-person poster on a pole, flapping. Caption: MIDWEST, USA.]
+
+It started with someone going missing, in a small town in the Midwest of the United States.
+The file gives no date, and no names.
+[A lone farmhouse. One window lit. Police cars pull up, lights off.]
+The disappearance was traced to a man who lived alone. The police raided his house.
+[Torch beams on the basement stairs.]
+The trouble was in the basement.
+[Wide, far and still: shapes on the floor, covered by sheets. Not gory.]
+They found several bodies. One of them was the man himself.
+The others were people from that town and the towns around it. All of them had been reported missing.
+[A police notebook. A pen writes: MASS SUICIDE? Then underlines the question mark.]
+The cause of death looked like a mass suicide.
+Except for one thing. The file says there were signs of a significant struggle first.
+[Scratch marks on the concrete. A broken chair. A torn sleeve.]
+People who choose to die together do not fight first.
+[On a workbench: six iron collars in a row, and a heavy black box.]
+And on the workbench, among the tools, the police found six iron collars, and one remote control.
+
+------------------------------------------------------------------
+01:40  CHAPTER 2: SIX COLLARS, ONE REMOTE
+------------------------------------------------------------------
+[The six collars on black, lit from above. Each has a small metal tag: 2, 3, 4, 5, 6, 7.]
+
+SCP-010 is a set of six collars, made of cast iron. They look identical. Each one carries a numbered metal tag.
+[Cutaway: the collar opens like a paper diagram. Tiny wires, coils, a coin-sized battery.]
+Inside each collar are intricate electronic parts, powered by tiny batteries, five millimetres wide, that put out a
+hundred volts. They can be recharged.
+[The remote: a heavy black box like an old army radio. A round blue and white screen. Rows of blank buttons. A dial.]
+Then there is the remote. A heavy black box, like an old hand-held radio set.
+It has a small blue and white screen, a tuning dial, and more than one hundred buttons.
+None of them are labelled.
+[The dial turns. Static lines on the screen. A collar tag lights up: 2. Then 3.]
+Every collar listens on its own frequency. The Foundation found all six by trial and error.
+Turning a dial, pressing buttons, and watching who moved.
+[A stamp pressed into the iron: Russian letters, and a small logo of workers hauling stone up a pyramid.]
+Stamped into the metal is a label in Russian, and a small logo. Workers, building a pyramid.
+No Russian company and no government agency uses that logo, or those words.
+Nobody knows who made these collars. Or what they were made for.
+
+------------------------------------------------------------------
+02:55  CHAPTER 3: PUPPET
+------------------------------------------------------------------
+[A D-class prisoner in orange sits on a stool. A gloved hand closes collar 3 around his neck. Click.]
+
+This is what it does.
+Put a collar around a person's neck and lock it, and whoever holds the remote controls their every movement.
+[A button pressed. The prisoner stands. Another button. He raises one arm. His face says no. His arm says yes.]
+Not their thoughts. Their body.
+The person inside is still there. Still awake. Still watching their own hands.
+[A button. His pupils go wide, his chest heaves, sweat beads on his face.]
+It can do more than move them.
+It can switch on the body's fear, the rush of adrenaline. Or switch it off.
+It can start the system that makes your heart race and your hands shake. Or stop it.
+[A silhouette on a lit screen. The outline stretches, bends, changes, like warm paper.]
+And it can change their shape.
+The file says the only limit is how well the person holding the remote knows its programming language.
+[The hundred blank buttons, slowly, one by one.]
+And nobody knows that language.
+Over a hundred buttons. No labels. No manual.
+[Hold on a finger over one button.]
+Every press is a guess. And the guess happens to somebody else's body.
+
+------------------------------------------------------------------
+04:05  CHAPTER 4: THE PARTS NOBODY CAN COPY
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. SAFE lights green with a marker ring.]
+
+Its object class is Safe.
+[A wall of small steel lockers at Site-19, each numbered. Six of them have a padlock.]
+The collars are kept at Site-19, in numbered, locked boxes.
+They come out only for testing. And no one may wear them, except test subjects.
+[A lab bench. Collar 2 laid out in pieces on a white sheet, each part labelled, a camera flash.]
+The Foundation wanted to know how they work. So they took one apart.
+Collar number two was broken down piece by piece, every part labelled and photographed, and put back together.
+It still worked.
+[A second collar, newer, shinier. Tag: 8.]
+So they built a copy. Collar number eight. Every part the same, with the closest match they could find for the parts
+nobody could make.
+It did nothing.
+[Tweezers move a small dark part from collar 2 into collar 8.]
+Then they moved those strange parts from collar two into collar eight.
+Collar two died. Collar eight woke up.
+Whatever makes these things work is in a handful of parts that nobody on Earth can make.
+[A transistor is swapped. A timer on screen: the delay drops.]
+One more thing. They replaced a damaged transistor with a new one.
+After that, commands reached the body twelve percent faster.
+They did not try to break it. They repaired it.
+[A typed note slides in, signed Doctor, the name blacked out.]
+And at the end of the file, one doctor, whose name is blacked out, left a single note.
+SCP-010 works best at one job, better than any other. Making unskilled labour.
+The logo is apt.
+[Hold on the logo: the workers on the pyramid.]
+
+------------------------------------------------------------------
+05:35  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then the basement, lit by one bulb. Four people in collars carry sacks of stone across the floor, in step.]
+
+From here on, this is not in the file. This is our story about that basement, and the struggle the police found.
+Workers, building a pyramid. That is what he wanted.
+[The man at the workbench, seen only as a hunched back and two hands on the remote. Tags on the workers: 3, 4, 5, 6.]
+Four missing people. Four collars. Two spare on the bench.
+They hauled stone for him all day, and stood in a row all night. Awake for every minute of it.
+[Tag 4: Ruth, about thirty, a nurse's watch pinned to her shirt, dirt on her face. Her eyes move. Nothing else does.]
+One of them was Ruth, a nurse from the next town. She had been down there for three weeks.
+And she was watching how he used the remote.
+Which dial. Which buttons. In what order.
+
+------------------------------------------------------------------
+06:05  CHAPTER 6: THE SPARE COLLAR
+------------------------------------------------------------------
+[Night. The man asleep in a chair, the remote on his knee. The bulb buzzes.]
+
+Every night, before he slept, he pressed a button that let them sit down.
+One night, he fell asleep before he pressed the next one.
+[Ruth's fingers twitch. Then her whole hand. Slowly, she stands.]
+For a few minutes, the collars went quiet.
+[She takes a spare collar from the bench. Tag 7. She stands behind his chair.]
+Ruth picked up one of the spare collars.
+[Click. His eyes open.]
+And she locked it around his neck.
+[She grabs the remote. He lunges, then freezes mid-air, as she hits a button.]
+RUTH: Sit down.
+[He sits, his face twisted with rage.]
+For the first time in three weeks, someone else held the remote.
+[CU: Ruth staring at the hundred blank buttons. The other three watch her, unable to move.]
+Now all she had to do was find the button that let them go.
+RUTH: Hold on. I'll get us out.
+
+------------------------------------------------------------------
+06:55  CHAPTER 7: THE WRONG BUTTON
+------------------------------------------------------------------
+[Ruth presses a button. Tag 5 lights. A man's arm snaps up. She presses another. Tag 3: a woman gasps, heart racing.]
+
+She pressed a button. Someone's arm jerked up.
+She pressed another. Someone screamed.
+[The dial spins. Tags light up at random: 6, 7, 4.]
+Every press was a guess. Every guess happened to somebody else.
+[The man's hand creeps toward her. She turns the dial. He freezes. The dial slips. He moves again.]
+And every time she turned the dial to find the others, she let go of him.
+[A fast, held-step struggle in silhouette: the chair falls, the sleeve tears, nails scrape the concrete.]
+So they fought, over the remote. All of them. Bodies pulled one way by her, and the other way by their own hands.
+That is the struggle the police found.
+[Her thumb, shaking, lands on one last blank button. Every tag lights at once: 3, 4, 5, 6, 7.]
+Then, with the last of her strength, she found a button that reached every collar at once.
+[Silence, 1 s. Black.]
+Nobody knows what she meant it to do.
+[The basement in the morning. The sheets. One pale hand on the floor, still holding the black box.]
+The police found the remote in the hand of a nurse from the next town.
+She had been trying to save them. And her finger was the last one on the buttons.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[Site-19. The six numbered lockers. A gloved hand writes in a log: COLLAR 3, TEST SUBJECT D-class, LABOUR TASK.]
+
+The file never says who held the remote in that basement. That part was ours.
+What the file does say is where it is now.
+In a locked box, at Site-19. Repaired. Twelve percent faster.
+And a doctor wrote that it works best for making workers.
+[The logo, close: the workers hauling stone. One of them wears an iron collar.]
+Whoever holds the remote is always at the top of the pyramid.
+
+[Black. RULE 010: NEVER LET IT CLOSE.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. A faint radio static, one soft click.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Chapters 1 to 4 use only facts from the article. The file is short and leaves out range, limits and what removing a
+  collar does, so the script does not invent them. Two readings are said out loud as ours: "people who choose to die
+  together do not fight first" (Ch 1) and "whoever holds the remote is always at the top of the pyramid" (End).
+- "They did not try to break it. They repaired it." (Ch 4) is a reading of the transistor test; the file only says the
+  new part made it 12% faster.
+- Chapters 5 to 7 are our story, and both the narrator (start of Ch 5) and the END say so. It is built so it fits the
+  file: the man is among the dead, there is a struggle, and it looks like a mass suicide. Ruth uses spare collar 7, so
+  the six collars still add up.
+- Ruth's two lines are a second voice (a tired female voice, around thirty).
+- Violence stays soft: bodies only under sheets, the struggle in silhouette, no blood.
+- Once this long is out, a Short can be cut from Chapters 6 and 7 and its Related video pointed here.
+- Title ideas for later: "SCP-010: The Collar That Steals Your Body (SCP Explained)" /
+  "SCP-010: Whoever Holds the Remote Owns You (SCP Explained)".

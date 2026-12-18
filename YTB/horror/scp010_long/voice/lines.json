@@ -1,0 +1,345 @@
+[
+ {
+  "id": "c0p1",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "Once it is locked around your neck, your body belongs to whoever holds the remote. Your hands. Your legs. Your face. You stay awake, and you watch them move.",
+  "tts": "Once it is locked around your neck, your body belongs to whoever holds the remote. Your hands. Your legs. Your face. You stay awake, and you watch them move."
+ },
+ {
+  "id": "c0p2",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "The police found a basement full of bodies, and called it a mass suicide. But every one of them had fought first.",
+  "tts": "The police found a basement full of bodies, and called it a mass suicide. But every one of them had fought first."
+ },
+ {
+  "id": "c0p3",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "By the end of this file, you will know whose hand was on the remote. This is SCP-010. Collars of Control.",
+  "tts": "By the end of this file, you will know whose hand was on the remote. This is S-C-P zero one zero. Collars of Control."
+ },
+ {
+  "id": "c1p1",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "It started with someone going missing, in a small town in the Midwest of the United States. The file gives no date, and no names.",
+  "tts": "It started with someone going missing, in a small town in the Midwest of the United States. The file gives no date, and no names."
+ },
+ {
+  "id": "c1p2",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "The disappearance was traced to a man who lived alone. The police raided his house.",
+  "tts": "The disappearance was traced to a man who lived alone. The police raided his house."
+ },
+ {
+  "id": "c1p3",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "The trouble was in the basement.",
+  "tts": "The trouble was in the basement."
+ },
+ {
+  "id": "c1p4",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "They found several bodies. One of them was the man himself. The others were people from that town and the towns around it. All of them had been reported missing.",
+  "tts": "They found several bodies. One of them was the man himself. The others were people from that town and the towns around it. All of them had been reported missing."
+ },
+ {
+  "id": "c1p5",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "The cause of death looked like a mass suicide. Except for one thing. The file says there were signs of a significant struggle first.",
+  "tts": "The cause of death looked like a mass suicide. Except for one thing. The file says there were signs of a significant struggle first."
+ },
+ {
+  "id": "c1p6",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "People who choose to die together do not fight first.",
+  "tts": "People who choose to die together do not fight first."
+ },
+ {
+  "id": "c1p7",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "And on the workbench, among the tools, the police found six iron collars, and one remote control.",
+  "tts": "And on the workbench, among the tools, the police found six iron collars, and one remote control."
+ },
+ {
+  "id": "c2p1",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "SCP-010 is a set of six collars, made of cast iron. They look identical. Each one carries a numbered metal tag.",
+  "tts": "S-C-P zero one zero is a set of six collars, made of cast iron. They look identical. Each one carries a numbered metal tag."
+ },
+ {
+  "id": "c2p2",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Inside each collar are intricate electronic parts, powered by tiny batteries, five millimetres wide, that put out a hundred volts. They can be recharged.",
+  "tts": "Inside each collar are intricate electronic parts, powered by tiny batteries, five millimetres wide, that put out a hundred volts. They can be recharged."
+ },
+ {
+  "id": "c2p3",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Then there is the remote. A heavy black box, like an old hand-held radio set. It has a small blue and white screen, a tuning dial, and more than one hundred buttons. None of them are labelled.",
+  "tts": "Then there is the remote. A heavy black box, like an old hand-held radio set. It has a small blue and white screen, a tuning dial, and more than one hundred buttons. None of them are labelled."
+ },
+ {
+  "id": "c2p4",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Every collar listens on its own frequency. The Foundation found all six by trial and error. Turning a dial, pressing buttons, and watching who moved.",
+  "tts": "Every collar listens on its own frequency. The Foundation found all six by trial and error. Turning a dial, pressing buttons, and watching who moved."
+ },
+ {
+  "id": "c2p5",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Stamped into the metal is a label in Russian, and a small logo. Workers, building a pyramid. No Russian company and no government agency uses that logo, or those words. Nobody knows who made these collars. Or what they were made for.",
+  "tts": "Stamped into the metal is a label in Russian, and a small logo. Workers, building a pyramid. No Russian company and no government agency uses that logo, or those words. Nobody knows who made these collars. Or what they were made for."
+ },
+ {
+  "id": "c3p1",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "This is what it does. Put a collar around a person's neck and lock it, and whoever holds the remote controls their every movement.",
+  "tts": "This is what it does. Put a collar around a person's neck and lock it, and whoever holds the remote controls their every movement."
+ },
+ {
+  "id": "c3p2",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Not their thoughts. Their body. The person inside is still there. Still awake. Still watching their own hands.",
+  "tts": "Not their thoughts. Their body. The person inside is still there. Still awake. Still watching their own hands."
+ },
+ {
+  "id": "c3p3",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "It can do more than move them. It can switch on the body's fear, the rush of adrenaline. Or switch it off. It can start the system that makes your heart race and your hands shake. Or stop it.",
+  "tts": "It can do more than move them. It can switch on the body's fear, the rush of adrenaline. Or switch it off. It can start the system that makes your heart race and your hands shake. Or stop it."
+ },
+ {
+  "id": "c3p4",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "And it can change their shape. The file says the only limit is how well the person holding the remote knows its programming language.",
+  "tts": "And it can change their shape. The file says the only limit is how well the person holding the remote knows its programming language."
+ },
+ {
+  "id": "c3p5",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "And nobody knows that language. Over a hundred buttons. No labels. No manual.",
+  "tts": "And nobody knows that language. Over a hundred buttons. No labels. No manual."
+ },
+ {
+  "id": "c3p6",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Every press is a guess. And the guess happens to somebody else's body.",
+  "tts": "Every press is a guess. And the guess happens to somebody else's body."
+ },
+ {
+  "id": "c4p1",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "Its object class is Safe.",
+  "tts": "Its object class is Safe."
+ },
+ {
+  "id": "c4p2",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "The collars are kept at Site-19, in numbered, locked boxes. They come out only for testing. And no one may wear them, except test subjects.",
+  "tts": "The collars are kept at Site Nineteen, in numbered, locked boxes. They come out only for testing. And no one may wear them, except test subjects."
+ },
+ {
+  "id": "c4p3",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "The Foundation wanted to know how they work. So they took one apart. Collar number two was broken down piece by piece, every part labelled and photographed, and put back together. It still worked.",
+  "tts": "The Foundation wanted to know how they work. So they took one apart. Collar number two was broken down piece by piece, every part labelled and photographed, and put back together. It still worked."
+ },
+ {
+  "id": "c4p4",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "So they built a copy. Collar number eight. Every part the same, with the closest match they could find for the parts nobody could make. It did nothing.",
+  "tts": "So they built a copy. Collar number eight. Every part the same, with the closest match they could find for the parts nobody could make. It did nothing."
+ },
+ {
+  "id": "c4p5",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "Then they moved those strange parts from collar two into collar eight. Collar two died. Collar eight woke up. Whatever makes these things work is in a handful of parts that nobody on Earth can make.",
+  "tts": "Then they moved those strange parts from collar two into collar eight. Collar two died. Collar eight woke up. Whatever makes these things work is in a handful of parts that nobody on Earth can make."
+ },
+ {
+  "id": "c4p6",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "One more thing. They replaced a damaged transistor with a new one. After that, commands reached the body twelve percent faster. They did not try to break it. They repaired it.",
+  "tts": "One more thing. They replaced a damaged transistor with a new one. After that, commands reached the body twelve percent faster. They did not try to break it. They repaired it."
+ },
+ {
+  "id": "c4p7",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "And at the end of the file, one doctor, whose name is blacked out, left a single note. SCP-010 works best at one job, better than any other. Making unskilled labour. The logo is apt.",
+  "tts": "And at the end of the file, one doctor, whose name is blacked out, left a single note. S-C-P zero one zero works best at one job, better than any other. Making unskilled labour. The logo is apt."
+ },
+ {
+  "id": "c5p1",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "From here on, this is not in the file. This is our story about that basement, and the struggle the police found. Workers, building a pyramid. That is what he wanted.",
+  "tts": "From here on, this is not in the file. This is our story about that basement, and the struggle the police found. Workers, building a pyramid. That is what he wanted."
+ },
+ {
+  "id": "c5p2",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "Four missing people. Four collars. Two spare on the bench. They hauled stone for him all day, and stood in a row all night. Awake for every minute of it.",
+  "tts": "Four missing people. Four collars. Two spare on the bench. They hauled stone for him all day, and stood in a row all night. Awake for every minute of it."
+ },
+ {
+  "id": "c5p3",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "One of them was Ruth, a nurse from the next town. She had been down there for three weeks. And she was watching how he used the remote. Which dial. Which buttons. In what order.",
+  "tts": "One of them was Ruth, a nurse from the next town. She had been down there for three weeks. And she was watching how he used the remote. Which dial. Which buttons. In what order."
+ },
+ {
+  "id": "c6p1",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Every night, before he slept, he pressed a button that let them sit down. One night, he fell asleep before he pressed the next one.",
+  "tts": "Every night, before he slept, he pressed a button that let them sit down. One night, he fell asleep before he pressed the next one."
+ },
+ {
+  "id": "c6p2",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "For a few minutes, the collars went quiet.",
+  "tts": "For a few minutes, the collars went quiet."
+ },
+ {
+  "id": "c6p3",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Ruth picked up one of the spare collars.",
+  "tts": "Ruth picked up one of the spare collars."
+ },
+ {
+  "id": "c6p4",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "And she locked it around his neck.",
+  "tts": "And she locked it around his neck."
+ },
+ {
+  "id": "c6r1",
+  "chapter": 6,
+  "speaker": "ruth",
+  "text": "Sit down.",
+  "tts": "Sit down."
+ },
+ {
+  "id": "c6p5",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "For the first time in three weeks, someone else held the remote.",
+  "tts": "For the first time in three weeks, someone else held the remote."
+ },
+ {
+  "id": "c6p6",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Now all she had to do was find the button that let them go.",
+  "tts": "Now all she had to do was find the button that let them go."
+ },
+ {
+  "id": "c6r2",
+  "chapter": 6,
+  "speaker": "ruth",
+  "text": "Hold on. I'll get us out.",
+  "tts": "Hold on. I'll get us out."
+ },
+ {
+  "id": "c7p1",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "She pressed a button. Someone's arm jerked up. She pressed another. Someone screamed.",
+  "tts": "She pressed a button. Someone's arm jerked up. She pressed another. Someone screamed."
+ },
+ {
+  "id": "c7p2",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "Every press was a guess. Every guess happened to somebody else.",
+  "tts": "Every press was a guess. Every guess happened to somebody else."
+ },
+ {
+  "id": "c7p3",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "And every time she turned the dial to find the others, she let go of him.",
+  "tts": "And every time she turned the dial to find the others, she let go of him."
+ },
+ {
+  "id": "c7p4",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "So they fought, over the remote. All of them. Bodies pulled one way by her, and the other way by their own hands. That is the struggle the police found.",
+  "tts": "So they fought, over the remote. All of them. Bodies pulled one way by her, and the other way by their own hands. That is the struggle the police found."
+ },
+ {
+  "id": "c7p5",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "Then, with the last of her strength, she found a button that reached every collar at once.",
+  "tts": "Then, with the last of her strength, she found a button that reached every collar at once."
+ },
+ {
+  "id": "c7p6",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "Nobody knows what she meant it to do.",
+  "tts": "Nobody knows what she meant it to do."
+ },
+ {
+  "id": "c7p7",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "The police found the remote in the hand of a nurse from the next town. She had been trying to save them. And her finger was the last one on the buttons.",
+  "tts": "The police found the remote in the hand of a nurse from the next town. She had been trying to save them. And her finger was the last one on the buttons."
+ },
+ {
+  "id": "c8p1",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "The file never says who held the remote in that basement. That part was ours. What the file does say is where it is now. In a locked box, at Site-19. Repaired. Twelve percent faster. And a doctor wrote that it works best for making workers.",
+  "tts": "The file never says who held the remote in that basement. That part was ours. What the file does say is where it is now. In a locked box, at Site Nineteen. Repaired. Twelve percent faster. And a doctor wrote that it works best for making workers."
+ },
+ {
+  "id": "c8p2",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "Whoever holds the remote is always at the top of the pyramid.",
+  "tts": "Whoever holds the remote is always at the top of the pyramid."
+ },
+ {
+  "id": "c9p1",
+  "chapter": 9,
+  "speaker": "narr",
+  "text": "The next file is already open.",
+  "tts": "The next file is already open."
+ }
+]
