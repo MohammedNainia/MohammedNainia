@@ -1,0 +1,35 @@
+SCP-010 COLLARS OF CONTROL: animated shot list  (16:9, 8:53 with the 15 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. No Haru. Ruth (Grounded voice) is drawn as a paper puppet like the workers. The screen static, the tuner
+needle, LEDs, torches, the bulb, the tag lights, the heart line, the shape and the delay bars are drawn live.
+
+Movement rules (same as episodes 6-9): a new picture for every sentence, nothing holds past about 7 s, never the same camera move
+twice in a row, something always alive (static, bulb, torch, poster, LEDs), an insert every 3-4 shots, a graphic beat every 30-45 s.
+
+COLD OPEN  A01 first frame: the collar halves close on Ruth's neck, tag 4 swings; A02 her hand rises on its own; A03 her legs step;
+           A04 her face, afraid; A05 her eyes watch her own hands; A06 torch over the basement floor, sheets; A07 the scratches;
+           A08 a finger over the blank buttons; A09 title stamp over the remote.
+CH1 THE BASEMENT       B01-B13  the town, MISSING poster (MIDWEST, USA); no date, no names barred; the farmhouse, police cars; torches;
+                       the stairs; the sheets; the man's sheet; the board of posters; the police notebook "Mass suicide?" circled;
+                       scratches and the fallen chair; the dark floor; the torch finds six collars and the remote on the bench.
+CH2 SIX COLLARS, ONE REMOTE  C01-C15  six collars on black; the pan; tag close; the cutaway (5 MM, 100 V); the battery charging;
+                       the remote; screen, dial, buttons; the dial and the needle; tags light one by one; finger presses; the
+                       Russian label; the pyramid logo; NO MATCH; the collars fade.
+CH3 PUPPET             D01-D14  a D-class on a stool; gloves lock the collar (click); a press; his arm goes up; his face; a press;
+                       wide eyes, sweat, then calm; the heart line races and slows; the shape bends; code in no language; "?";
+                       OVER 100 BUTTONS / NO LABELS / NO MANUAL; a finger over one button; his body jerks.
+CH4 THE PARTS NOBODY CAN COPY  E01-E19  SAFE ringed; the Site-19 lockers, six padlocks; the D-class; collar 2 taken apart,
+                       labelled, flashes, put back, LED on; collar 8; CLOSEST MATCH; dead; the tweezers carry the part; 2 dies,
+                       8 wakes; the part ringed; the transistor; the -12% bars; collar 8 repaired; the doctor's note, name barred,
+                       line highlighted; UNSKILLED LABOUR.; the logo.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F10  NOT IN THE FILE; workers hauling sacks in step; the man at the bench; the row, tags 3-6
+                       lit; two spare collars; day to night; Ruth's eyes; RUTH, the watch; the man at the remote; which dial,
+                       which buttons, in what order.
+CH6 THE SPARE COLLAR   G01-G09  a button, the row sits; he sleeps in the chair; her eyes; she takes collar 7; the collar shuts on
+                       his neck; "Sit down." he lunges and freezes; she holds the remote; her finger over the buttons; "Hold on."
+CH7 THE WRONG BUTTON   H01-H13  presses; an arm jerks up; someone screams; the dial spins, numbers on the screen; he moves when she
+                       turns the dial; the struggle in silhouette, the chair falls; the scratches; her shaking fist on the last
+                       button, every number lit; black, silence; the screen in the dark; morning: the remote in a pale hand.
+END        I01-I06  the empty basement; the lockers; the padlocks; REPAIRED. 12% FASTER.; the item log, task LABOUR; the pyramid,
+           a figure at the top holding the remote.  RULE 010: NEVER LET IT CLOSE.
+           TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.
