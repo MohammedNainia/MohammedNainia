@@ -1,0 +1,230 @@
+SCP-011 EXPLAINED: THE STONE SOLDIER  (long-form episode 11, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-011, one file.
+
+Format: same as SCP-001 to 010. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-011" by Proxtown, SCP Wiki, https://scpwiki.com/scp-011.
+The page's photo (by nthdayoncaprica) is NOT used; all art is our own.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2).
+- The cold open asks a question that only the last chapter answers, out loud: "In 2001, it stopped shooting birds. By the
+  end of this file, you will know what it aims at now." (rule 3). The answer, in Chapter 7: anyone who comes near her.
+- Cold open about 28 s, short title card (rule 4). Chapter 1 opens on the first sign of life, a date and a witness (rule 5).
+- About 1,100 spoken words, so about 9 min (rule 6).
+
+THE FILE: Safe; a Civil War memorial in Woodstock, Vermont: a young soldier carved from local granite, a musket at his side;
+it raises the musket and fires at birds that land or leave droppings on it; soft grinding when it moves, no damage; the
+shot sounds like a real gun, though it loads only granite bullets and granite powder; distressed when dirty, and on rare
+occasions it has fired at people. Procedures: cleaned every day, starting at least 30 minutes after sundown, always by at
+least two people, who log anything unusual; if it goes uncleaned for more than two days, residents are told to keep away.
+Document 011-1, the timeline: eyes move (3.12.1995), first shot (9.30.1995), birds shot (10.9.1995), registered
+(1.25.1996), moves casually (4.14.1997), "Good shot!" / "Thank you" (5.3.2000), a conversation with a caretaker
+(10.22.2001), shooting birds stops (2001), steps down from the pedestal when she asks (2.6.2002), human self-awareness
+(2003-04), procedures dropped and custody given to her (11.10.2004), she reports it is in love with her (5.17.2005),
+IQ 133 (8.29.2006). Every name is blacked out.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: dusk on a small town green. A granite soldier on a pedestal. His stone eyes slide sideways. The musket
+snaps up. A flash, a puff of grey dust. A bird drops out of the sky.]
+
+It is made of stone. Its gun is loaded with stone. And it has fired on people.
+[The green at night. Two cleaners with buckets and brushes, keeping their distance, looking up at the soldier.]
+Every night, after sundown, two people climb up and scrub it clean. Never one. Always two.
+[Close: the stone face. Bird droppings on the shoulder. The jaw tightens with a soft grinding sound.]
+For years, it shot every bird that landed on it. Then, in 2001, it stopped.
+[Dead birds on the grass around the pedestal fade away, one by one.]
+By the end of this file, you will know what it aims at now.
+This is SCP-011. The Stone Soldier.
+
+[Title, 2 s: SCP-011 THE STONE SOLDIER]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE FIRST SHOT
+------------------------------------------------------------------
+[A sleepy New England town in autumn colours. White church, a covered bridge. Caption: WOODSTOCK, VERMONT.]
+
+On the twelfth of March, 1995, a resident of Woodstock, Vermont, walked past the war memorial on the town green.
+[The memorial from below: a young Civil War soldier in a cap, musket at his side, on a tall stone base.]
+A young soldier from the Civil War, carved in granite, standing on his pedestal as he had for over a hundred years.
+[ECU: the stone eyes. They turn, slowly, to follow her.]
+The resident reported that his eyes had moved.
+[A calendar page tears off: SEPTEMBER 30, 1995. The green at dusk.]
+Six months later, the statue fired its musket for the first time.
+[The gun goes up, a crack, a flash, a puff of dust. Windows light up around the green.]
+The whole street heard it. It sounded like a real gun.
+People came out onto their porches. Nobody was holding a gun. The soldier stood exactly as he always had.
+[A calendar page: OCTOBER 9, 1995. A pigeon lands on the stone cap. The soldier's head turns.]
+And a few days after that, it found something to aim at.
+[The musket swings up. Crack. Feathers drift down onto the grass.]
+It began shooting birds out of the sky.
+
+------------------------------------------------------------------
+01:45  CHAPTER 2: STONE GUN
+------------------------------------------------------------------
+[The soldier on black, lit from above, like a museum piece. Labels slide in: GRANITE. LOCAL QUARRY.]
+
+SCP-011 is a Civil War memorial, carved from granite quarried near the town.
+A young man in uniform, holding a musket at his side.
+[The arm lifts, in slow held steps. Fine dust trickles from the joints.]
+When it moves, people hear a soft grinding, like stone on stone. But nothing cracks, and nothing breaks.
+[A cutaway of the musket: the barrel, a stone ball, a pinch of grey powder.]
+Here is the strange part. The musket is stone. So is everything it loads. Granite bullets. Granite powder.
+And yet, when it fires, it sounds exactly like a real gun.
+[A granite ball punches through a tin weathervane.]
+The musket is never damaged. And the bullets are real enough to kill.
+[A pigeon lands on the cap. Another on the shoulder. A white splat on the stone sleeve.]
+It shoots at birds that try to land on it, and at birds that leave a mess on it.
+Some of the mess gets through anyway. And when a lot of it builds up, the file says the statue becomes distressed.
+[The stone face, streaked white. The eyes narrow. The musket turns, slowly, away from the sky, toward the street.]
+And on some rare occasions, it has fired at people.
+
+------------------------------------------------------------------
+02:55  CHAPTER 3: CLEAN IT AT NIGHT
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. SAFE lights green with a marker ring.]
+
+It was registered in January 1996. Its object class is Safe.
+[A stamp: 1.25.1996.]
+So how do you contain a statue that shoots anything that dirties it?
+[The green at night. A clock on the church tower. The sun's last red line sinks behind the hills.]
+You keep it clean. If nothing is on it, it has nothing to shoot at.
+Every single day, the statue and the ground around it are cleaned.
+The cleaning starts at least thirty minutes after sundown.
+[Two cleaners on a ladder, one scrubbing, one watching the musket.]
+It is always done by at least two people. Never alone.
+[A clipboard: a pen writes ANYTHING UNUSUAL? ____]
+They write down anything unusual about the statue, or about the mess they clean off it.
+[A calendar: two days crossed out. A phone rings in a dark kitchen.]
+And if it cannot be cleaned for more than two days, the people of Woodstock are told to stay away from it.
+[A wide shot: the soldier alone on the green, a tiny figure, the town asleep around him.]
+That was the rule. Keep it clean, and keep your distance.
+But the soldier was not done changing.
+
+------------------------------------------------------------------
+04:05  CHAPTER 4: GOOD SHOT
+------------------------------------------------------------------
+[A typed sheet slides in: DOCUMENT 011-1. A line highlights: APPARENT SENTIENCE HAS INCREASED.]
+
+The file has a second document. A timeline. And it reads like something waking up.
+[The soldier turns his head and looks around the green, slowly, casually.]
+In 1997, it was seen moving casually, looking around.
+[Dusk, 2000. A caretaker in a cap below the pedestal. A bird drops. He laughs and cups his hands.]
+In May 2000, after a shot, a caretaker shouted up to it, as a joke.
+Good shot!
+[Close on the stone mouth. It opens.]
+SOLDIER: Thank you.
+The file says the voice sounded very human. It was the first time it ever spoke.
+[A woman caretaker on the steps of the pedestal, talking up to it. The soldier leans down to listen.]
+The next year, it held a whole conversation with a caretaker. A woman. Her name is blacked out.
+[The green in 2001. Birds land on the stone cap. The musket stays down.]
+That same year, it stopped shooting birds.
+[Night, 2002. She holds out her hand. The soldier steps down off the pedestal, stone on stone.]
+In February 2002, she asked it to step down from its pedestal. It did.
+[A stamp: CONTAINMENT PROCEDURES NULLIFIED. 2004.]
+By 2004, it was as self-aware as a person. The rules were dropped, and it was given into her custody.
+[A memo: SUBJECT REPORTS SCP-011 IS ROMANTICALLY ATTRACTED TO HER. 5.17.2005.]
+In 2005, she reported that it had fallen in love with her.
+[A psych test sheet. A circled number: 133.]
+The last entry is from 2006. An intelligence test. An IQ of 133.
+And there the file stops.
+No word on where the soldier lives now. Or what became of the woman he loves.
+
+------------------------------------------------------------------
+05:35  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then a small house at the edge of Woodstock, one lit window, snow on the roof.]
+
+From here on, this is not in the file. This is our story about the woman whose name is blacked out.
+We will call her Ellen.
+[Inside: a warm living room. The granite soldier sits in a big armchair by the fire, a book in his stone hands, the musket
+leaning against the chair. Ellen, about forty, cardigan, reading glasses, pours tea.]
+The soldier lived in her house now. He read her books. He asked her questions late into the night.
+He was gentle. He was clever. He was a hundred and forty years old, and he had only just woken up.
+In the mornings he stood at the window, perfectly still, the way he had stood on the green for a century.
+The neighbours thought she had bought a garden statue. She let them.
+[Ellen at the sink, washing a cup. Behind her, the soldier's head turns to follow her. Grinding.]
+And he watched everything she did.
+
+------------------------------------------------------------------
+06:05  CHAPTER 6: THE PHONE CALL
+------------------------------------------------------------------
+[The kitchen. A phone rings on the wall. Ellen answers, smiling, twisting the cord.]
+
+One evening the phone rang. A man called Daniel, from the next town over. He asked her to dinner.
+[In the doorway, the soldier. Very still.]
+Ellen said yes.
+[Close: the stone eyes. Grinding.]
+SOLDIER: Who is he?
+[Ellen, laughing, waving it away. The soldier's fingers tighten on the musket, a hairline of dust falls.]
+She told him it was nothing. Just dinner.
+He did not answer. He went back to his chair by the fire, and all evening he did not turn a single page.
+[Her log book on the table. She writes: HE DOESN'T LIKE THE PHONE.]
+That night, she wrote one line in her log.
+[Outside, a bird lands on the porch rail. The front door opens a crack. The bird flies away.]
+And for the first time in years, she remembered the birds.
+
+------------------------------------------------------------------
+06:55  CHAPTER 7: THE LAST BIRD
+------------------------------------------------------------------
+[Night. Daniel walks Ellen up the snowy path to her porch, under the porch light. They laugh.]
+
+Daniel walked her home after dinner. Right up to the porch.
+All the way up the path, she kept looking at the window. The curtain was open. The chair by the fire was empty.
+[Close: Daniel leans in, about to kiss her goodnight. Her eyes go to the dark window behind him.]
+He leaned in to kiss her goodnight.
+[A crack like thunder. A flash in the window. Silence, 1 s.]
+[The porch. Daniel's hat in the snow. A smoking hole in the window glass. Grey granite dust drifting down.]
+[The front door opens. The soldier in the doorway, musket raised, smoke curling from the stone barrel.]
+SOLDIER: He was going to land on you.
+[Ellen, frozen on the steps, granite dust in her hair.]
+And Ellen finally understood why the soldier had stopped shooting birds.
+He had not stopped protecting what was his. He had found something new to protect.
+Her. And anything that came near her was just another bird.
+[Morning. Ellen on the porch with a bucket and a brush, alone, scrubbing the steps. Behind her, in the window, the soldier.]
+Now, every night, she cleans up after him.
+[She glances at the road. A car slows down. She waves it on, quickly.]
+And she makes very sure that nobody comes close enough to get her dirty.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[The town green at dusk. The pedestal, empty. A pigeon lands on it, safe.]
+
+The file never says what happened to her. That part was ours.
+What it does say is that the soldier stepped down when she asked him to, and that he loves her.
+And it says what he does to things that land where they shouldn't.
+[The small house at the edge of town. One window lit. A stone silhouette behind the curtain.]
+Somewhere in Woodstock, someone still cleans up after him every night. Never alone.
+
+[Black. RULE 011: KEEP IT CLEAN.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Wind, one faint grinding of stone.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- SCP-011 isn't a scary file: it's a gentle, odd one. The horror here comes from three facts the file really gives: it has
+  fired at people, it fell in love with its caretaker, and it stopped shooting birds the same year it started talking to her.
+  Chapters 5 to 7 turn that into a jealousy story, and both the narrator (start of Ch 5) and the END say it's ours.
+- "Never alone" (cold open and END) leans on the file's two-person cleaning rule.
+- The file gives no reason the bird shooting stopped. "He had found something new to protect" is our reading, said in our
+  story only.
+- Every name in the file is blacked out. Ellen and Daniel are our names, and the narrator says so for Ellen.
+- The caretaker who shouts "Good shot!" in 2000 is a different, unnamed caretaker; the narrator reads his line.
+- The soldier has 3 lines ("Thank you.", "Who is he?", "He was going to land on you."), a second voice: a young man, calm
+  and stony.
+- Violence stays soft: Daniel is shown only by his hat in the snow, the shot is a flash in the window.
+- Title ideas for later: "SCP-011: The Statue That Shoots Anyone Who Touches Her (SCP Explained)" /
+  "SCP-011: The Stone Soldier Who Fell in Love (SCP Explained)".
