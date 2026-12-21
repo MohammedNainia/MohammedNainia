@@ -1,0 +1,34 @@
+SCP-011 THE STONE SOLDIER: animated shot list  (16:9, 7:59 with the 15 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. No Haru. The soldier is a folk.Man puppet turned to granite (stoneify) with a kepi and a musket.
+Muzzle flashes, granite dust, feathers, falling birds, snow, the fire, window light and the phone's ring are drawn live.
+
+COLD OPEN  A01 first frame: dusk, the soldier's eyes slide, the musket snaps up, a flash, a bird drops; A02 the stone face, narrow;
+           A03 two cleaners at night; A04 the ladder, one scrubs, one watches; A05 the face streaked with droppings; A06 the
+           dead birds fade one by one; A07 the musket turns toward the street; A08 title stamp.
+CH1 THE FIRST SHOT   B01-B16  calendar MARCH 12 1995; Woodstock in autumn; a resident walks past; the soldier from below; the
+                     eyes move; calendar SEPTEMBER 30; the first shot; windows light up; the shot again on black; people out;
+                     nobody holding a gun; the face; calendar OCTOBER 9; a pigeon lands, the head turns; two birds shot.
+CH2 STONE GUN        C01-C11  the soldier on black, GRANITE / LOCAL QUARRY; the arm lifts in held steps, dust; the musket
+                     cutaway, the ball, the powder; the flash; the ball through the weathervane; pigeons land, droppings; the
+                     face, distressed; the musket turns to the street.
+CH3 CLEAN IT AT NIGHT  D01-D11  the page, SAFE ringed, REGISTERED 1.25.1996; the green at night; the mess fades; the ladder;
+                     dusk drains away; two cleaners; the cleaning log "head turned"; two days crossed out; the windows dark;
+                     the soldier alone; the eyes move.
+CH4 GOOD SHOT        E01-E16  Document 011-1 highlighted; 1997, looking around; calendar MAY 3 2000; the caretaker, the shot,
+                     "Good shot!"; "Thank you." the stone mouth; the conversation; the memo, name barred; 2001 birds sit on
+                     him; calendar FEBRUARY 6 2002; he steps down to her; NULLIFIED / CUSTODY TRANSFERRED; the memo; 133
+                     ringed; the blank page; the empty pedestal.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F11  NOT IN THE FILE; the house in the snow; Ellen; the living room, he reads, she brings
+                     tea; the face; 1861 / 140 YEARS; he stands at the window; the silhouette from outside; the kitchen, he
+                     watches her from the doorway.
+CH6 THE PHONE CALL   G01-G09  the phone rings, Ellen answers; Ellen smiling; "Who is he?"; she laughs, his fingers drop dust;
+                     back in the chair; no page turned; the log "He doesn't like the phone."; the door opens a crack, the
+                     bird flies.
+CH7 THE LAST BIRD    H01-H13  the couple on the path; the empty chair through the window; the kiss; the flash, black,
+                     silence; the hat in the snow, the cracked glass; the soldier in the doorway; Ellen with dust in her hair;
+                     a bird shot (memory); the face; Ellen; the doorway again; morning, she scrubs the porch; she waves a
+                     car on.
+END        I01-I04  the empty pedestal, a pigeon lands safely; he and Ellen on the green; a bird shot; the house, the
+           silhouette in the window.  RULE 011: KEEP IT CLEAN.
+           TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.
