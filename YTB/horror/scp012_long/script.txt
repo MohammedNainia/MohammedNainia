@@ -1,0 +1,228 @@
+SCP-012 EXPLAINED: A BAD COMPOSITION  (long-form episode 12, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-012, one file.
+
+Format: same as SCP-001 to 011. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-012" by ITIFAMCO, SCP Wiki, https://scpwiki.com/scp-012.
+All art is our own.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2).
+- The cold open asks a question that only the last chapter answers, out loud: "Every one of them said the same thing: it is
+  impossible to complete. By the end of this file, you will know why." (rule 3). The answer, in Chapter 7: the last part
+  is always empty, and it is always for whoever is looking.
+- Cold open about 28 s, short title card (rule 4). Chapter 1 opens on the storm and the tomb, a place and people (rule 5).
+- About 1,100 spoken words, so about 9 min (rule 6).
+
+THE FILE: Euclid. A handwritten piece of sheet music titled "On Mount Golgotha", part of a larger set that seems
+incomplete. Found by Archaeologist K.M. Sandoval while digging out a tomb in northern Italy that a recent storm had
+destroyed. The red and black ink was first thought to be berry dye; it is human blood, from several people. Of the Site 19
+Special Salvage team, the first to find it, two went insane and tried to finish it with their own blood (massive blood
+loss, internal injuries). Test subjects given access all hurt themselves to finish it in their own blood, then psychosis;
+those who finished a section died by their own hand right after, saying it was "impossible to complete". Played aloud it
+is "a disagreeable cacophony": no part has any harmony with any other. Procedures: a dark room at all times; anyone who
+sees it in any light except infrared is pulled out for a mental health check and a physical; kept in an iron-shielded box
+hung from the ceiling, at least 2.5 m from the floor, the walls and any opening. No dates, no logs, no addenda.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+SAFETY NOTE: self-harm and suicide are in the file. We keep them out of sight: no wounds, no methods, no blood on bodies.
+The narration says "their own blood", "did not survive" and "died right after"; the art shows only red notes on paper and a red fingertip.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a pitch-dark room. One sheet of music hangs in the air, lit by a thin beam. A hand reaches up for it.
+The fingertip is red.]
+
+Look at this page in the light, and you will want to finish it. In your own blood.
+[The page, close. Black notes, red notes. The red ones look wet. A new red note appears at the end of a line.]
+Everyone who has tried has been badly hurt. The ones who finished a part did not survive it.
+[A row of empty chairs in front of music stands. One by one, the stands tip over in the dark.]
+And every one of them said the same thing. It is impossible to complete.
+By the end of this file, you will know why.
+This is SCP-012. A Bad Composition.
+
+[Title, 2 s: SCP-012 A BAD COMPOSITION]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE STORM
+------------------------------------------------------------------
+[Night. Hills in northern Italy. Rain in sheets. Lightning hits an old hillside chapel; the ground in front of it caves in.
+Caption: NORTHERN ITALY.]
+
+It started with a storm in northern Italy. The kind that tears roofs off.
+When it passed, a hillside had split open, and under it was an old tomb that nobody knew was there.
+[Morning. Tape, lamps, a ladder down into a hole. An archaeologist in a wide hat climbs down. Caption: K.M. SANDOVAL.]
+An archaeologist named K.M. Sandoval was sent to dig it out.
+[Inside the tomb: wet stone, a fallen slab, roots. Salvage workers in overalls with flashlights.]
+A salvage team from Site 19 went down with the dig.
+[A flashlight finds a sheet of paper on a stone shelf, dry, untouched. Music staves. A title in old handwriting.]
+They were the first to find it. A single sheet of handwritten music, lying dry in a tomb full of water.
+At the top, a title. On Mount Golgotha.
+[Two of the workers stand very still, lights fixed on the page. Their faces go blank.]
+Two of the men stood looking at it for a long time.
+[Back at the camp at night. One worker's tent glows. Inside, his shadow bent over a page, writing fast.]
+That night, both of them tried to finish the music.
+They wrote the missing notes in the only ink they had. Their own blood.
+[The tent from outside. The light goes out. Rain.]
+They lost so much of it that they nearly died. They had both gone insane.
+
+------------------------------------------------------------------
+01:50  CHAPTER 2: RED INK
+------------------------------------------------------------------
+[A lab. The sheet under glass on black. Labels slide in: HANDWRITTEN SCORE. "ON MOUNT GOLGOTHA".]
+
+The Foundation took the page. It is a piece of a musical score, for several instruments.
+And it is only a piece. It seems to belong to a larger set of music, and that set is not finished.
+[A magnifier over the notes. Some notes are black, some a deep red.]
+The notes are written in red and black ink.
+At first, the researchers thought the red was a natural dye. Crushed berries, maybe, the way old inks were made.
+[A test tube. A drop of the ink. A result slides in: HUMAN BLOOD.]
+It was not. The ink is human blood.
+[The result line splits into many lines: SUBJECT A, SUBJECT B, SUBJECT C, SUBJECT D...]
+And not from one person. From many different people.
+[Close on the page. The handwriting changes from line to line: neat, then shaky, then pressing hard.]
+Every part of this music was written by someone different. In their own blood.
+
+------------------------------------------------------------------
+02:45  CHAPTER 3: THE TESTS
+------------------------------------------------------------------
+[A test cell. A table, a chair, a lamp, the page in a frame. A door opens. A subject in orange sits down.]
+
+The Foundation needed to know what the page does. So test subjects were let in to see it.
+[The subject leans closer. The lamp flickers. His hand rises to the page.]
+Every one of them did the same thing.
+They hurt themselves to get blood, and they used it to keep writing the music.
+[The observation window from outside. Researchers watching. One looks away.]
+Then came psychosis. And massive injuries.
+[A stamp on a report: SECTION COMPLETE. The subject stands up from the table, calm.]
+A few of them managed to finish one section of the piece.
+None of them survived it. They died right after.
+[The report, close. A single line handwritten at the bottom: IMPOSSIBLE TO COMPLETE.]
+And before they did, they all said the same thing. That it was impossible to complete.
+[A rehearsal room. Musicians with sheet copies: violin, cello, horn, organ. A conductor lifts his baton.]
+Someone tried to play it.
+[The baton falls. Each musician plays. The sound is a mess: every part clashes with every other.]
+The file calls the result a disagreeable cacophony.
+Each instrument's part has nothing to do with the others. No harmony. No agreement. As if no part ever heard another.
+
+------------------------------------------------------------------
+03:55  CHAPTER 4: THE DARK ROOM
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. EUCLID lights amber with a marker ring.]
+
+Its object class is Euclid.
+[A dark room. Everything grey-green, the colour of night vision. Caption: INFRARED ONLY.]
+It is kept in a dark room, all the time. The only way to look at it is through infrared.
+[A guard opens the door with a flashlight. Alarm red. Two orderlies lead him away.]
+If anyone sees it in any other light, they are taken out at once, for a mental health check and a full physical.
+[An iron box, riveted shut. Chains. It rises to hang from the ceiling.]
+The page is sealed inside an iron-shielded box.
+[A measuring line drops from the box to the floor. Lines to each wall. A label: 2.5 M.]
+The box hangs from the ceiling, at least two and a half metres from the floor, from every wall and from every opening.
+Too high to reach. Too far to touch.
+[The box alone, swaying a little, in green darkness.]
+And there the file stops.
+No dates. No logs. No word on who wrote the first notes, or who lies in that tomb.
+And no word on why it can never be finished.
+
+------------------------------------------------------------------
+05:05  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then the storm tomb again, at night, lit only by lightning.]
+
+From here on, this is not in the file. This is our story about the archaeologist who found it.
+[Sandoval in the tomb, alone, holding a lamp. Water dripping.]
+Sandoval was the one person on that dig who never went mad. In our story, that was luck.
+She was down in the tomb when the lamp went out, and she saw the page only for a moment, in a flash of lightning.
+[The page on its shelf, in a white flash. Then dark.]
+Long enough to count the parts. Eleven lines of music, one for each instrument.
+[Lightning again. Around the shelf, set into the walls: eleven small graves, and in the middle a bigger one.]
+And long enough to count the graves around it. Eleven. Around one in the middle, carved with a single word.
+[Close on the stone: MAESTRO.]
+Maestro.
+[She backs away, hands over her eyes, feeling for the ladder.]
+She climbed out without looking back. She closed her eyes when the salvage team carried the page past her.
+And she told herself she had miscounted.
+
+------------------------------------------------------------------
+05:55  CHAPTER 6: THIRTEEN
+------------------------------------------------------------------
+[Years later. A monitoring room at Site 19. Sandoval, older, grey streak in her hair, in front of an infrared screen.]
+
+Years later, Sandoval was asked to review the file. She watched the page on the infrared feed.
+[The screen: the page, grey-green, the box lid open for a check. Her finger moves down the lines.]
+She counted the lines of music. Then she counted again.
+SANDOVAL: There were eleven.
+[The screen. Thirteen lines.]
+Now there were thirteen.
+[Two photos slide in beside the screen: the two salvage workers.]
+Two more parts. In two more hands. The two men from the salvage team.
+[More photos stack up, faces blurred: the test subjects. On the screen, new lines appear below, one per photo.]
+And below them, one new line for every test subject who had ever finished a section.
+[The rehearsal room again, but now each musician sits alone, in the dark, playing to nobody.]
+Now she understood the cacophony. Every part was written alone. In the dark. By someone who never heard the others.
+SANDOVAL: It isn't unfinished. It's growing.
+
+------------------------------------------------------------------
+06:45  CHAPTER 7: THE EMPTY LINE
+------------------------------------------------------------------
+[Close on the infrared screen. The bottom of the page. One last line of music, empty. Five clean lines, no notes.]
+
+At the very bottom of the page, there was always one more line. Empty.
+[A time-lapse on the screen: a subject's red notes fill the empty line. Cut to the next morning: a new empty line below it.]
+When a subject filled it in, a new empty line was waiting the next morning.
+That is why every one of them said it was impossible to complete.
+[The empty line, very close. It seems to wait.]
+The last part is never written. Because the last part always belongs to whoever is looking at it.
+[The tomb in memory: eleven graves around the Maestro. Then the box at Site 19: thirteen lines and more.]
+The Maestro did not write a piece of music. He started a choir. And it is still taking members.
+[Sandoval walks the corridor to the dark room. She stops under the iron box. Looks up.]
+That is why the box hangs so high.
+Not to keep the music from getting out. To keep us from getting to it.
+[On the infrared monitor in the guard room: a woman standing under the box, in the dark. Very still.]
+On her last night at Site 19, the guard on duty saw her on the infrared camera, standing under the box, looking up.
+[The guard turns up the audio. A faint hum.]
+SANDOVAL: (humming, softly, out of tune)
+She was humming. Quietly. A tune that did not match anything.
+[The monitor. Her hand rises, slowly, toward the box. Too high. Her fingertip, in the green light, dark.]
+It did not match the other thirteen parts either.
+It was not supposed to.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[The tomb in Italy, quiet, overgrown, rain stopped.]
+
+The file never says what happened to Sandoval. That part was ours.
+What it does say is that the page is written in the blood of many people, that each part ignores all the others,
+and that everyone who tried to finish it said it could not be done.
+[The iron box in the dark, swaying a little.]
+And it says the box must hang where no one can reach it.
+
+[Black. RULE 012: KEEP IT IN THE DARK.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Very faint, far off: a few clashing notes, then silence.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- The file is very short (no dates, no logs), so Chapters 1 to 4 are thinner on facts than SCP-011 and our story starts
+  a little earlier (5:05). The narrator says it's ours at the start of Ch 5 and again in the END.
+- Our story adds: the eleven graves and the Maestro, the line count growing from 11 to 13 and more, and the empty last
+  line. The file only says the score "appears to be incomplete", is in the blood of many people, and that every part
+  clashes. Our story turns those three facts into the answer.
+- The file doesn't say K.M. Sandoval's gender; in our story Sandoval is a woman.
+- Self-harm and suicide are kept off screen (see the safety note at the top). "Did not survive" and "died right after" are said, never shown.
+- Sandoval has 2 spoken lines ("There were eleven." and "It isn't unfinished. It's growing.") plus a soft hum: a second
+  voice, a woman in her fifties, calm, slightly Italian. As before, I'll make samples and you pick.
+- Title ideas for later: "SCP-012: The Song You Have to Finish in Your Own Blood (SCP Explained)" /
+  "SCP-012: The Music Nobody Survives Finishing (SCP Explained)".
