@@ -1,0 +1,27 @@
+SCP-012 A BAD COMPOSITION: animated shot list  (16:9, 7:57 + 13 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the sentences in art/anim.py.
+Sets are in art/sets.py. No Haru. Rain, lightning, torch beams, the reaching hand, the infrared look and the monitor screens
+are drawn live. SAFETY: no wounds, no blood on bodies; only red notes on paper and one red fingertip.
+
+COLD OPEN  A01 first frame: the page in a beam, a hand reaches up, red fingertip; A02 a new red note appears; A03 empty
+           chairs, the music stands tip over one by one; A04 the report, "impossible to complete" written in; A05 the iron
+           box swaying, infrared; A06 title stamp.
+CH1 THE STORM     B01-B11  night storm over the chapel; lightning splits the hillside open; the tomb mouth; the dig, caption
+                  K.M. SANDOVAL; the salvage team with torches; a beam finds the page; the title "On Mount Golgotha"; the two
+                  men staring; the tent at night, a shadow writing; red notes close; the tent light goes out.
+CH2 RED INK       C01-C06  the page under glass, labels; INCOMPLETE (the empty bottom of the page); the magnifier; the test
+                  tube, HUMAN BLOOD; the lab result, SUBJECT A-F; the hands change from line to line.
+CH3 THE TESTS     D01-D09  the cell, a subject walks in and sits; he leans in, the lamp flickers; the researchers, one looks
+                  away; the room goes red; SECTION COMPLETE; the empty chair; "impossible to complete"; the conductor lifts
+                  the baton; the cacophony (the frame wobbles).
+CH4 THE DARK ROOM E01-E08  Euclid ringed; the dark room turns infrared, INFRARED ONLY; the guard with a torch, the alarm, the
+                  orderlies; the iron box; the 2.5 M lines; the box sways; the blank page; the box, fade.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F08  NOT IN THE FILE; Sandoval at the dig; Sandoval with her lantern; the lamp goes out,
+                  lightning; the page in flashes, 11; the eleven graves; MAESTRO; she backs away, hands over her eyes.
+CH6 THIRTEEN      G01-G07  YEARS LATER, Sandoval at the infrared feed; counting; 11 becomes 13; the two workers' photos; the
+                  test subjects' photos, new lines appear; the musicians alone in the dark; "It's growing."
+CH7 THE EMPTY LINE  H01-H10  the empty line; a subject fills it, NEXT MORNING a new one; the empty line close; the graves; the
+                  full page; the box hangs high; Sandoval walks under it; the guard's monitor; the hum, her hand rises; her
+                  dark fingertip under the box.
+END        I01-I04  the tomb after the storm; the full page; the musicians alone; the box.  RULE 012: KEEP IT IN THE DARK.
+           TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.
