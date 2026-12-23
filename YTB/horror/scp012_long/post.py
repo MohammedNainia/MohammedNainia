@@ -3,7 +3,7 @@
     py post.py                  ->  mix, then scp012_en_1920x1080.mp4 from the rendered picture (scp012_full_narration.mp4)
 Narrator: Artlist "Spuds Oxley - Grandpa"; Sandoval: Artlist "Violetta". Every effect is a real recording from Pixabay
 (sfx/picks.json: 30 reused from earlier episodes, 9 new), none made in code.
-After "SCP-012" by Dr Gears, SCP Wiki, https://scpwiki.com/scp-012, CC BY-SA 3.0."""
+After "SCP-012" by ITIFAMCO, SCP Wiki, https://scpwiki.com/scp-012, CC BY-SA 3.0."""
 import os, sys, subprocess
 import numpy as np
 from scipy.ndimage import uniform_filter1d, maximum_filter1d
