@@ -64,3 +64,38 @@ Thumbnail impressions and click rate need the vidIQ browser extension, which isn
 
 SCP-007 (published 2026-12-15) opens like SCP-005: a calm, friendly man and a polite request, with no danger in the first
 lines. Watch its first-minute retention; if it drops like SCP-005, that confirms rule 1.
+
+## Narration tempo (researched 2026-12-23)
+
+Measured from our own words_en.json and layout_en.json files:
+
+| Long | Words per minute while talking | Words per minute overall (with pauses) | Cold open |
+| --- | --- | --- | --- |
+| SCP-001 to 005 | 119 to 131 | 109 to 117 | 110 to 119 |
+| SCP-006 to 007 | 135 to 139 | 116 to 118 | 123 |
+| SCP-008 to 010 | 131 to 141 | 112 to 120 | 143 to 149 |
+| SCP-011 to 012 | 149 to 151 | 120 to 122 | 140 to 161 |
+
+What the research says:
+- Guo, Kim and Rubin (2014, 6.9 million edX viewing sessions): viewers watched up to 2x longer when the speaker was
+  faster, at every video length. The mean was 156 words per minute; for 6 to 12 minute videos the middle speed
+  (145 to 165) did worst. This is lecture video, not horror, so read it as a direction, not a rule.
+- Creator analyses (Prepublish, 1,290 videos) found almost no pace difference between hits and flops at about 170 to 180
+  words per minute; they say changing the pace inside a video matters more than the average.
+- Horror narration guides: slow down and leave silence for dread and reveals, speed up for danger, go almost still after
+  a shock. Vary, don't hold one speed.
+
+Our gap: even our newest longs average about 120 words per minute overall, slower than the usual 150 to 170. Most of the
+time is lost in the pauses (in-take pauses, 1 s between takes), not in the voice itself.
+
+Plan from SCP-013 on (all set in voice/build.py, so it can be retuned after voicing without new takes):
+- Cold open: keep COLD 1.12 and the 0.3 s pause cap (about 160 words per minute).
+- Facts chapters: cap in-take pauses at about 0.45 s, TEMPO about 1.05, PARA 0.7 s. Target about 150 to 165 while
+  talking, about 140 overall.
+- Reveals and the last chapter: normal tempo, longer pauses on purpose (GAP) before the big lines. The contrast is the point.
+- Check first-minute retention of SCP-013 against SCP-012 once both pass about 300 views.
+
+SCP-013 as built (2026-12-23): the new takes came out slower than SCP-012's, so the plan above only reached 146 while
+talking. Final settings: COLD 1.15 (0.3 s cap), TEMPO 1.10 (0.35 s cap), PARA 0.7, reveals at 1.0. Result: cold open
+152, facts 156, reveals 137 words per minute while talking; 129 overall with the chapter cards and reveal pauses;
+7:45 with the tail. Always measure after the build: the same voice reads at different speeds from take to take.

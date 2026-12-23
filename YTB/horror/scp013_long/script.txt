@@ -1,0 +1,240 @@
+SCP-013 EXPLAINED: BLUE LADY CIGARETTES  (long-form episode 13, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-013, one file.
+
+Format: same as SCP-001 to 012. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-013" by Dexanote, SCP Wiki, https://scpwiki.com/scp-013.
+All art is our own.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rule 1, 2): a man in a mirror, and the reflection is a woman.
+- The cold open asks a question that only the last chapter answers, out loud: "Everyone who smokes one falls in love with
+  her. Nobody knows who she is. By the end of this file, you will know." (rule 3). The answer, in Chapter 7: she is a woman
+  the world forgot, and the cigarettes are the only place she still exists. And she wants more room.
+- Cold open about 28 s, short title card (rule 4).
+- Chapter 1 starts with an event: a locked apartment, a dead man at his desk, a crate (rule 5).
+- About 8.5 min (rule 6).
+
+WHAT THE FILE SAYS (all of it): Object class Safe. 242 cigarettes, each with "Blue Lady" handwritten in blue ink. Smoking one
+makes the subject perceive themselves as one specific unknown woman: 25 to 35, about 1.6 m, 50 to 55 kg, cropped dark hair,
+blue eyes, bright blue lipstick. Reflections change first, then over the following weeks the subject perceives their whole
+body changing to match her. The change is entirely mental: the body does not change. It is permanent and cannot be reversed.
+Found in a large cardboard crate in the apartment of Irvine Rivers after he took his own life; several hundred sketches of
+a figure that looks like her; Rivers found at his desk, slumped over a handwritten note. One civilian investigator was
+affected during the investigation; an embedded Agent called the nearest Site; subject, cigarettes and evidence taken in.
+217 kept in a secure storage vault at Bio-Site 66, 25 at Research Sector-09 for research into similar effects. Exposed
+subjects are monitored for differences between their symptoms and interviewed every day; changes in perception are logged.
+The note: "I see her everywhere. That sad blue lady. I feel like I used to should know her but I can't remember. I love her
+but I don't know why. She's so beautiful and sweet and clear but I don't know any more. her favourite flavour / where did
+you go / i miss you". No dates, no names besides Rivers, no logs.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+SAFETY NOTE: suicide is in the file. We keep it out of sight: no pills, no method on screen or in words. The narration says
+"he was dead" (the voice model blocks the word suicide); the art shows only an empty chair, a desk lamp and the note.
+Smoking is shown but never made to look good: every cigarette in the film is the thing that ruins you.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a bathroom mirror, a bare bulb. A tired man leans on the sink, a thin cigarette smoking in his
+fingers. He looks up. In the mirror, a young woman with cropped dark hair and bright blue lips looks back at him.]
+
+Smoke one of these cigarettes, and you will look in the mirror and see a stranger. For the rest of your life.
+[He touches his own face. In the mirror, she touches hers. He backs away. She backs away.]
+It does not hurt. It never stops. And nothing can undo it.
+[A cardboard crate, lid open. Rows of thin white cigarettes. On each, in blue ink: Blue Lady.]
+Everyone who smokes one sees the same woman. Everyone falls in love with her. Nobody knows who she is.
+By the end of this file, you will.
+This is SCP-013. Blue Lady Cigarettes.
+
+[Title, 2 s: SCP-013 BLUE LADY CIGARETTES]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE APARTMENT
+------------------------------------------------------------------
+[Night. A narrow apartment block, one window lit. Police tape on a door. Caption: APARTMENT OF IRVINE RIVERS.]
+
+It started with a door that nobody had opened in days.
+[Inside: a small room, a desk lamp still on. A chair pushed back. A sheet of paper on the desk. No body shown.]
+Behind it lived a man named Irvine Rivers. He was found sitting at his desk, slumped over a handwritten note.
+He was dead.
+[The walls. Sketches pinned everywhere, edge to edge: the same woman, over and over. Short hair. Blue lips.]
+The walls were covered in drawings. Several hundred of them.
+All of the same woman.
+[Under the bed: a large cardboard crate. A flashlight beam. The lid lifts.]
+And under the bed, the investigators found a large cardboard crate. Full of cigarettes.
+[A plain-clothes investigator, coat collar up, kneels by the crate. He picks one up, turns it in his fingers.]
+One of them was a civilian investigator. Not Foundation. Just a man doing his job, in a dead man's room.
+[A shadow in the doorway: another officer, watching him. Caption: EMBEDDED AGENT.]
+But one of the officers at the scene was not who he said he was. He was a Foundation agent.
+[Close on the investigator. He rubs his eyes. Behind him, in the dark window glass, a woman's face, for one frame.]
+Before the night was over, that agent was on the phone to the nearest Site.
+Because the investigator had started seeing someone who was not there.
+
+------------------------------------------------------------------
+01:35  CHAPTER 2: BLUE LADY
+------------------------------------------------------------------
+[A lab table under a white lamp. The cigarettes in neat rows. Caption: 242.]
+
+The Foundation counted them. Two hundred and forty-two cigarettes.
+[Close: one cigarette. The words Blue Lady, handwritten in blue ink.]
+On every one, the same two words, written by hand, in blue ink. Blue Lady.
+[A paper cut-out of a man inhaling, in silhouette. Thin smoke rises and curls into the outline of a woman.]
+Breathe in the smoke from one, and you begin to see yourself as someone else. A specific woman.
+[A Foundation description card slides in, filling line by line beside her outline.]
+Every subject describes her the same way.
+Between twenty-five and thirty-five years old. About one metre sixty tall. Slim.
+[The outline fills in: cropped dark hair. Then blue eyes open.]
+Cropped dark hair. Blue eyes.
+[Last, the lips: a sharp, bright blue.]
+And bright blue lipstick.
+[The card stamps: IDENTITY UNKNOWN.]
+Nobody has ever found out who she is.
+
+------------------------------------------------------------------
+02:35  CHAPTER 3: THE MIRROR
+------------------------------------------------------------------
+[A row of small mirrors on a wall, a test subject walking past each one. Caption: DAY 1.]
+
+It starts with reflections.
+Right after smoking, the subject begins to see her in mirrors. In windows. In the black screen of a phone.
+[DAY 9. The subject looks down at his own hand. To him, the fingers are thinner, the nails painted blue.]
+Then, over the following weeks, the change spreads.
+The subject starts to see their own body becoming hers. Their hands. Their hair. Their face, from the inside.
+[DAY 30. Split frame: on the left, what the camera sees, a big man in a grey cell. On the right, what he sees, her.]
+But the camera sees no change at all.
+The body does not change. Not a single hair. It all happens in the mind.
+[A doctor holds up a mirror to the subject. He sees her. He starts to cry.]
+And it does not go away. The file says it is permanent. It cannot be reversed.
+[Back to the apartment, that first night. The investigator washing his face in Rivers' bathroom.]
+That is what happened to the investigator.
+He was taken in that same night, with the crate, the drawings, and the note.
+
+------------------------------------------------------------------
+03:40  CHAPTER 4: SAFE
+------------------------------------------------------------------
+[The file page. Danger scale: SAFE, EUCLID, KETER. SAFE lights green with a marker ring.]
+
+Its object class is Safe. It does nothing unless you light it.
+[A heavy vault door rolls shut. Caption: BIO-SITE 66. 217.]
+Two hundred and seventeen cigarettes are locked in a secure vault at Bio-Site 66.
+[A smaller case, carried down a corridor. Caption: RESEARCH SECTOR-09. 25.]
+The other twenty-five are kept at Research Sector-09, for research into other effects like it.
+[An interview room. A researcher with a clipboard. Across the table, the investigator.]
+Everyone who has been exposed is interviewed every day.
+Every change in what they see is written down. And the researchers watch for differences between them.
+[The note, flat on the desk, lit by the lamp. The handwriting, close, line by line.]
+And then there is the note Rivers left on his desk.
+I see her everywhere. That sad blue lady.
+I feel like I should know her, but I can't remember.
+I love her, but I don't know why.
+[The last lines of the note, written smaller and smaller, sloping off the page.]
+Her favourite flavour. Where did you go. I miss you.
+[The file page. Most of it is blank.]
+And there the file stops.
+No dates. No logs. No word on who rolled those cigarettes.
+And no word on who she is.
+
+------------------------------------------------------------------
+04:40  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[Black. Then the interview room again, lit by one lamp. The clipboard. A tape recorder turning.]
+
+From here on, this is not in the file. This is our story about the investigator. We'll call him Ray Holt.
+[Caption: DAILY INTERVIEW. DAY 1. Ray, tired, stubble, hands around a paper cup.]
+On the first day, Ray said he saw her only in mirrors.
+RAY: She looks sad. Like she's waiting for someone.
+[DAY 40. Ray looks at his hands on the table. He turns them over slowly.]
+By the fortieth day, he no longer saw himself at all.
+He said it did not feel like a curse. It felt like being let into somebody's house.
+[DAY 90. The researcher flips back through months of notes. She frowns.]
+The researchers were watching for differences between the subjects. That was the order.
+[Pages from different subjects laid side by side. The same lines underlined on each.]
+But there were none. Every subject, in every interview, was describing the same woman.
+And over the months, they all started to say the same small things.
+[Close on the pages. The same phrase circled again and again.]
+That she liked the window seat. That she hummed when she cooked.
+That she always smoked the same brand. Her favourite flavour.
+
+------------------------------------------------------------------
+05:40  CHAPTER 6: TWO CUPS
+------------------------------------------------------------------
+[Rivers' apartment again, in memory, from Ray's eyes. Dim, quiet.]
+
+Then, one day, Ray remembered something from that first night in Rivers' apartment.
+[The kitchen. Two coffee cups on the drying rack. Close on one: a mark of blue lipstick on the rim.]
+Two coffee cups by the sink. One of them had blue lipstick on the rim.
+[A closet: a man's coats. And one small woman's coat, dark blue.]
+A woman's coat in the closet.
+[The bathroom shelf: two toothbrushes.]
+Two toothbrushes.
+[A cut-out montage: the landlord shaking his head, a lease with one name, neighbours in doorways shrugging.]
+The Foundation checked. The lease had one name on it. Rivers.
+No photos of a woman. No letters. No neighbour had ever seen one.
+[The sketches on the wall, in order. The first ones are sharp and careful. The later ones get vaguer, until the face
+is only an outline.]
+And the drawings. The first ones were sharp and full of detail. The later ones got vaguer and vaguer.
+Rivers was not drawing a stranger.
+He was drawing someone he was forgetting. Before she was gone completely.
+RAY: He wasn't in love with a picture. He lived with her.
+
+------------------------------------------------------------------
+06:40  CHAPTER 7: WHO SHE IS
+------------------------------------------------------------------
+[The crate under the bed. Rivers' hands, at the desk, rolling a cigarette, writing on it in blue ink.]
+
+In our story, this is the answer.
+The Blue Lady was a real woman. And one day, the world forgot her.
+[A photo frame on a shelf. The woman in it fades out, leaving Rivers smiling at nobody.]
+Her name went from every record. Her face went from every photo. Even the people who loved her lost her.
+[Rivers at the desk, holding one cigarette up to the lamp.]
+All that was left was her brand of cigarettes. Her favourite flavour. And a man who could still almost remember.
+So he rolled them by hand, two hundred and forty-two of them, and wrote her name on each one.
+[Smoke rising from his cigarette, forming her face, clear for a moment.]
+That is why the change cannot be reversed.
+Taking her out of someone would mean erasing her for good. Every smoker is now a place where she still exists.
+[The interview room. DAY 400. Ray, very still. The researcher leans in.]
+On Ray's last recorded interview, the researcher asked him one more question.
+What does she want?
+[Ray lifts his head. In the dark window glass behind him, her reflection, smiling for the first time.]
+RAY: She's been alone for a long time. Two hundred and forty-two isn't very many.
+[The vault at Bio-Site 66. Behind the door, very faint, someone humming.]
+She does not want to be remembered.
+She wants to be everyone.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[The empty apartment. The lamp on the desk, the walls bare now.]
+
+The file never names the investigator, or the woman. Those parts were ours.
+What it does say is that every smoker sees the same face, that the change is in the mind, and that it never goes away.
+[The crate lid, closed. Blue Lady, written on the cardboard.]
+And it says every last cigarette is locked away.
+
+[Black. RULE 013: NEVER LIGHT IT.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Very faint: a lighter clicks once, far off. Then silence.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Like SCP-012, the file is short (no dates, no logs), so our story starts at 4:40. The narrator says it's ours at the
+  start of Ch 5 and again in the END.
+- Our story adds: the investigator's name (Ray Holt), the daily interviews where every subject says the same small things,
+  the two cups and the coat, the sketches fading, and the answer (a woman the world forgot, and she wants more room).
+  The file only says nobody knows who she is, that every smoker sees the same woman, and gives the note.
+- The note is quoted from the file, lightly tidied ("I used to should know her" read as "I should know her") so the
+  narrator doesn't stumble. Tell me if you want it word for word.
+- Suicide is said once, never shown (see the safety note at the top).
+- Ray has 3 spoken lines: a second voice, a man in his forties, tired, low, American. As before, I'll make samples and you pick.
+- Title ideas for later: "SCP-013: Smoke One and You'll See Her Forever (SCP Explained)" /
+  "SCP-013: The Cigarettes That Turn You Into a Stranger (SCP Explained)".
