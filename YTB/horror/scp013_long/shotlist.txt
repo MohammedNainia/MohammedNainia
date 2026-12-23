@@ -1,0 +1,27 @@
+SCP-013 BLUE LADY CIGARETTES: animated shot list  (16:9, 7:32 + 13 s end-screen tail, paper cut-out, full animation)
+DRAFT 1. Take times come from the voice (voice/layout_en.json, words_en.json); shots are cut on the words in art/anim.py.
+Sets are in art/sets.py. No Haru. Smoke, lamp light, recorder reels, handwriting, the phone screen and the split frame are drawn
+live. SAFETY: no body, no method; Rivers' desk is empty, the chair pushed back.
+
+COLD OPEN  A01 first frame: Ray's back at the bathroom mirror, the Blue Lady in the glass, smoke; A02 her face close, she touches
+           it; A03 the open crate, BLUE LADY; A04 her face, sad; A05 the wall of drawings; A06 title stamp.
+CH1 THE APARTMENT  B01-B11  the block at night, one window lit; the taped door; the open door, APARTMENT OF IRVINE RIVERS; the
+                   empty desk, lamp, note, chair pushed back; pan over the drawings; under the bed, the crate opens; CIVILIAN
+                   INVESTIGATOR kneeling; FOUNDATION AGENT in the doorway; the agent on the phone; Ray rubs his eyes, her face
+                   in the window.
+CH2 BLUE LADY      C01-C06  242 in rows; one cigarette, "Blue Lady"; the smoker, smoke becomes her outline; the description
+                   card filled in; her face builds up (hair, eyes, lips); IDENTITY UNKNOWN.
+CH3 THE MIRROR     D01-D10  DAY 1 her in three mirrors; the window; the phone's black screen; DAY 9 his hand becomes hers;
+                   her face close; DAY 30 split frame (WHAT THE CAMERA SEES / WHAT HE SEES); the subject alone; the doctor's
+                   hand mirror, the subject cries; the mirror flickers him/her; the room, everything taken.
+CH4 SAFE           E01-E08  SAFE ringed; the vault door rolls shut, BIO-SITE 66 / 217; the corridor and the case, RESEARCH
+                   SECTOR-09 / 25; the interview room; the logs; the note written line by line; the last lines sloping; blank.
+CH5 WHAT THE FILE DOESN'T SAY  F01-F07  NOT IN THE FILE; RAY HOLT; DAY 1, her sad face in the glass behind him; DAY 40 his hands;
+                   DAY 90 the researcher; the logs, the same phrases circled; close on each phrase.
+CH6 TWO CUPS       G01-G09  the room in memory (sepia); the cups, blue lipstick; her coat; two toothbrushes; the lease, ONE
+                   TENANT; the neighbours shrug; the drawings sharp to vague; the last one fades; Ray: "He lived with her."
+CH7 WHO SHE IS     H01-H12  her face; the photo loses her; the drawings fade; her brand; Rivers rolling at the desk; the crate;
+                   her face in smoke; her in the mirrors; DAY 400; Ray's answer, her smiling in the glass; the vault door; her
+                   smile, cut to black.
+END        I01-I04  the empty room; her in the mirror; the three mirrors; the vault.  RULE 013: NEVER LIGHT IT.
+           TAIL: the dark page, the rule shrinks to the bottom, corners empty for the end screen.
