@@ -1,0 +1,229 @@
+SCP-014 EXPLAINED: THE CONCRETE MAN  (long-form episode 14, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-014, one file.
+
+Format: same as SCP-001 to 013. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-014" by Whitewings, SCP Wiki, https://scpwiki.com/scp-014.
+All art is our own. The page's header photo has its own licence; we don't use it.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rules 1, 2): a man in a chair, grey creeping up his hands, and he
+  can't look away from it.
+- The cold open asks a question that only the last chapter answers, out loud: "And one rule nobody explains: no music
+  written after 1937. By the end of this file, you will know why." (rule 3). The answer, in Chapter 7: new music tells him
+  how long he has been alone, and every year he learns about turns a little more of him to stone.
+- Cold open about 28 s, short title card (rule 4).
+- Chapter 1 starts with an event: 1915, a young man dragged into an asylum, shouting that he is turning to concrete (rule 5).
+- About 8.5 min (rule 6).
+- Tempo plan as in SCP-013: cold open and facts faster, reveals at normal speed with long pauses.
+
+WHAT THE FILE SAYS (all of it): Object class Safe. Kept at Site-[redacted], seated in a chair with arms, if possible facing
+a window. Music played regularly, ideally all the time, none from after 1937. A camera in his room at all times.
+A white man who looks about 30, black hair, brown eyes, a roundish face. Robert Chetford. Committed to the Norwich Asylum,
+Connecticut, in 1915 for "delusional insanity": he said he was cursed to live forever and was slowly turning into concrete.
+The asylum closed in 1937 and the patients were moved to other places. The Foundation heard rumours in 19[redacted] of a
+patient who never moved and never aged, and took him in. He doesn't age, has no metabolism, doesn't eat, drink or sweat,
+and only breathes to speak. Only his eyes and voice move. Decades in one position, yet no bed sores and no wasted muscle.
+He talks normally but knows almost nothing that happened after he was locked up. One addendum, by Dr. [redacted]: without
+the history he would take Chetford for a sane, well-adjusted quadriplegic. Chetford is proof that the mind rules the
+body: he believes he is concrete and will live forever, and so he is as close to both as he can be. Somehow.
+No interviews, no tests, no incidents, no dates past 1937.
+Chapters 1 to 4: only what the file says. Chapters 5 to 7: our story, and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a bare room, one window, a man in a wooden armchair. His hands on the armrests are grey, cracked
+like a pavement. The grey creeps up his wrist as we watch. Only his eyes move, down to it, then up to us.]
+
+Believe something hard enough, and your body will obey.
+Robert Chetford believed he was turning into concrete. He was right.
+[Close: his face. Skin, then a hairline crack. His lips barely move.]
+He cannot move. He cannot eat. He cannot die.
+[A gramophone in the corner, a record turning. A label: 1936.]
+The Foundation keeps him calm with music. And one rule nobody explains: no music written after 1937.
+By the end of this file, you will know why.
+This is SCP-014. The Concrete Man.
+
+[Title, 2 s: SCP-014 THE CONCRETE MAN]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE ASYLUM
+------------------------------------------------------------------
+[1915. Rain. A brick building on a hill. Caption: NORWICH ASYLUM, CONNECTICUT, 1915. Two orderlies drag a young man up the
+steps. He fights them.]
+
+In 1915, two orderlies carried a young man up the steps of the Norwich Asylum in Connecticut.
+His name was Robert Chetford. He was shouting the same thing, over and over.
+ROBERT: I'm turning to stone! Can't you see it? It's in my hands!
+[An intake desk. A doctor writes in a ledger. Close on the ink: DELUSIONAL INSANITY.]
+The doctor wrote two words in the ledger. Delusional insanity.
+[Robert on a narrow bed, holding up his hands to the lamp. To us: grey dust on his fingertips. The doctor sees nothing.]
+Robert said he had been cursed. That he would live forever. And that, slowly, he was turning into concrete.
+[A ward at night. Rows of beds. Everyone sleeping except Robert, staring at his hands.]
+Nobody believed him. Why would they?
+[Morning light moves across the ward. Robert's bed. He sits in the same position as last night.]
+But every morning, he was sitting a little more still.
+
+------------------------------------------------------------------
+01:30  CHAPTER 2: THE PATIENT WHO DIDN'T AGE
+------------------------------------------------------------------
+[A calendar on the ward wall, pages flying: 1916, 1919, 1924. Nurses come and go, their hair going grey.]
+
+The years went by. The nurses got older. The doctors retired.
+[Robert in an armchair by a window. Same face. Same black hair.]
+Robert did not.
+[A young nurse sets down a tray of food. Later she takes it away, untouched.]
+He stopped eating. He stopped drinking. First his legs went still. Then his arms.
+[Close: his fingers on the armrest, fixed, a fine crack along one knuckle.]
+By the end, he could move only his eyes, and his voice.
+[The asylum gates. A sign: CLOSED. 1937. Carts of patients leaving.]
+In 1937, the asylum closed its doors, and the patients were sent away to other hospitals.
+[Years later. A bar, a newspaper, two men whispering. A cut-out headline: STRANGE PATIENT NEVER AGES.]
+Decades later, a rumour reached the Foundation. Somewhere in the system was a patient who never moved, and never got old.
+[A black car outside a hospital. Agents in coats walk in. Caption: 19[REDACTED].]
+They went to look. The year they found him is still blacked out. But they took him.
+
+------------------------------------------------------------------
+02:30  CHAPTER 3: CONCRETE
+------------------------------------------------------------------
+[A medical room. Robert in his chair under a bright lamp. Doctors with clipboards around him.]
+
+The Foundation's doctors examined him. And they found nothing that should be alive.
+[A clipboard, items ticked off: FOOD: NONE. WATER: NONE. SWEAT: NONE.]
+He does not eat. He does not drink. He does not sweat. His body uses no energy at all.
+[A doctor holds a mirror under his nose. No mist.]
+He does not even breathe. Except when he wants to speak.
+[A doctor lifts his sleeve. The arm under it: smooth, full, healthy.]
+A man who sits in one position for decades should be covered in sores, his muscles wasted to nothing.
+Robert's body is perfect. Like a statue.
+[His face. The doctor leans in, unsure. Robert's eyes follow him.]
+And he looks about thirty years old. The same face he had in 1915.
+[A slow push in on his eyes. A clock ticks somewhere.]
+But inside that still body, he is awake. He is not in a coma. He thinks. He listens. He remembers.
+He has been awake for every second of it.
+
+------------------------------------------------------------------
+03:30  CHAPTER 4: SAFE
+------------------------------------------------------------------
+[A file page. Stamp: OBJECT CLASS: SAFE.]
+
+The Foundation calls him Safe. He cannot hurt anyone. He cannot even lift a finger.
+[A plain cell at Site-[REDACTED]. A wooden armchair with arms. A window.]
+His containment is simple. A chair with arms. If possible, facing a window.
+[A security camera in the corner of the ceiling, its red light on.]
+A camera on him at all times.
+[The gramophone. A record lowers. Soft dance music from the 1930s.]
+And music. Played often. Played all the time, if possible.
+[The page again. One line, underlined twice: NO MUSIC COMPOSED AFTER 1937.]
+But never anything written after 1937.
+[A researcher at a desk, listening. Robert's voice from a speaker.]
+He talks like anyone else. Polite. Calm. He asks about the weather. He talks about songs he likes.
+ROBERT: That's a good one. They used to play that one on Sundays.
+[The researcher writes: KNOWS NOTHING AFTER CONFINEMENT.]
+But ask him about the world, and he knows almost nothing. For him, it is still the time before the gates closed.
+[A note signed DR. [REDACTED].]
+One doctor wrote that if he didn't know the history, he would think Robert was just a sane, well-adjusted man who could
+not move.
+That is all the file says.
+
+------------------------------------------------------------------
+04:35  CHAPTER 5: WHAT THE FILE DOESN'T SAY
+------------------------------------------------------------------
+[The file page, its edges going dark. The narrator's words on it as typed lines.]
+
+From here on, this is our story. The file leaves gaps, and we fill them.
+[The asylum, 1937. Carts loaded with patients. Orderlies come to Robert's room.]
+The file says the patients were moved to other hospitals in 1937.
+It does not say how they moved a man made of concrete.
+[Four orderlies try to lift his chair. It does not move. One of them slips, swears. They try again with a bar.]
+In our story, they tried. Four men, then six. They could not lift him.
+His chair had sunk into the floorboards.
+[A clerk with a list. He looks at Robert. He looks at the list. He draws a line through a name.]
+So a clerk did the easy thing. He wrote that Robert Chetford had been transferred.
+[The orderlies leave. The door closes. The key turns.]
+And they locked the door.
+[Robert's eyes, in the dark room. The sound of carts leaving, then silence.]
+ROBERT: Hello? I'm still here. Hello?
+
+------------------------------------------------------------------
+05:30  CHAPTER 6: THE EMPTY BUILDING
+------------------------------------------------------------------
+[The empty asylum, from outside. Snow, then leaves, then snow. Windows breaking one by one.]
+
+The building stood empty. Nobody came.
+[Inside Robert's room: a gramophone on the windowsill, left behind. The last record on it, still turning slowly.]
+Someone had left a gramophone on the windowsill. The last record of 1937, still on the turntable.
+[The needle stuck in a groove. The same two bars of music, over and over.]
+When the music stopped, he called out until his voice was gone.
+[The window. Seasons outside. Robert's face in the glass, not changing.]
+He could not turn his head. So he watched the window. Spring. Winter. Spring.
+He counted the years by the leaves.
+[A boy climbs in through a broken window downstairs. Creeps up the corridor. Hears a voice.]
+Years later, kids started daring each other to go inside. They came back with a story.
+A man in a chair, in a room at the end of the hall. A man who said good evening, and asked what year it was.
+[The boy runs. The headline again: STRANGE PATIENT NEVER AGES.]
+That was the rumour the Foundation heard. Not a patient somewhere in the system.
+A man left behind, alone, in the dark.
+
+------------------------------------------------------------------
+06:35  CHAPTER 7: THE WINDOW
+------------------------------------------------------------------
+[Site-[REDACTED]. Robert in his cell. A young researcher with a portable speaker, curious.]
+
+In our story, this is why the music stops at 1937.
+[The researcher presses play. A modern song, loud, bright, nothing like the 1930s.]
+In his first year at the Site, a new researcher wanted to see what Robert would make of modern music.
+[Robert's eyes widen. He listens.]
+ROBERT: I don't know this one. What year is it?
+[The researcher hesitates. Then he tells him. We don't hear the number. Robert's eyes.]
+The researcher told him the year.
+[A long silence. Close: a crack runs from his collar up his neck, slowly, like ice on a pond.]
+And they watched the grey move. Up his neck. Across his jaw.
+[His lips go stiff mid-word. The researcher stops the music, panicked.]
+His mind rules his body. Learning how long he had been alone, he believed it. And belief is what turns him to stone.
+[The camera feed: Robert's mouth, frozen half open. Then, slowly, a breath. A word.]
+It took a week before he could speak again.
+[The doctor's note, the last line: HE BELIEVES HE IS CONCRETE AND WILL LIVE FOREVER. Then one word below: SOMEHOW.]
+So now the music is always old. The calendar on his wall always says 1937. Nobody tells him what year it is.
+[Robert in his chair, facing the window, an old song playing. The light outside is modern: a jet trail crosses the sky.]
+Because every year he finds out about takes a little more of him.
+[Close on his eyes, watching the jet trail.]
+And one day, there will be nothing left that can talk.
+Just a statue that is still awake.
+
+------------------------------------------------------------------
+07:50  END
+------------------------------------------------------------------
+[The empty asylum room. A pale square on the floor where a chair once stood.]
+
+The file never says he was left behind, and it never says why the music stops at 1937. Those parts were ours.
+What it does say is that he does not age, does not eat, cannot move, and is awake.
+[The Site cell. The chair. The window. The record turning.]
+And that, somehow, he believes he will live forever.
+
+[Black. RULE 014: KEEP THE MUSIC OLD.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Very faint: an old record crackles, far off. Then silence.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Like SCP-012 and 013, the file is short (no logs, no dates after 1937), so our story starts at 4:35. The narrator says
+  it's ours at the start of Ch 5 and again in the END.
+- Our story adds: he was too heavy to move, so a clerk wrote "transferred" and they locked him in; years alone in the
+  empty asylum with one record; kids found him, which became the rumour; and the 1937 rule: learning how many years have
+  passed turns more of him to stone. The file only says the asylum closed in 1937, no music after 1937, and the rumour.
+- Cut after voicing: "For more than a hundred years, he has only been able to look, and talk." (cold open to about 30 s).
+- Robert has 4 spoken lines: a second voice, a young man (looks 30), American, soft and polite, a little old-fashioned.
+  As before, I'll make samples and you pick.
+- Title ideas for later: "SCP-014: He Can't Move, Can't Die, and He's Awake (SCP Explained)" /
+  "SCP-014: The Man Slowly Turning Into Concrete (SCP Explained)".
