@@ -24,7 +24,7 @@ PARA = 0.7           # between two takes in one chapter (a new picture)
 CHAPTER = 3.5        # between chapters: the chapter card
 TITLE = 2.6          # after the cold open: the 2 s title card
 TAIL = 13.0          # after 'The next file is already open.': the end screen boxes
-GAP = dict(c1r1=0.5, c2p2=1.0, c2p7=1.0, c3p3=1.0, c3p5=0.9, c4p5=1.2, c5p5=1.2, c5r1=1.4, c6p1=1.0, c6p6=1.2,
+GAP = dict(c1r1=0.5, c2p2=1.0, c2p7=1.0, c3p3=1.0, c3p5=0.9, c4p5=1.2, c5p5=1.2, c5r1=1.4, c6p6=1.2,
            c7r1=1.2, c7p3=1.4, c7p4=1.8, c7p6=1.5, c7p9=1.4, c9p1=5.0)   # c5r1: the key turns, silence, then his voice; c7p4: the crack spreads; c9p1: black + RULE 014 card
 RTEMPO = 1.0
 COLD = 1.2

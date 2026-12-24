@@ -1,0 +1,76 @@
+SCP-014 THE CONCRETE MAN: shot list (times from voice/layout_en.json; art/anim.py SHOTS)
+
+   0.00  A01   believe something hard enough: grey creeping over his fingers
+   4.96  A02   he believed he was turning into concrete. He was right.
+   9.46  A03   he cannot move, eat, die
+  14.36  A04   the Foundation keeps him calm with music
+  17.28  A05   one rule nobody explains: no music after 1937
+  22.50  A06   by the end of this file, you will know why
+  25.38  A07   this is SCP-014. The Concrete Man.
+  29.96  CH1   chapter card
+  32.51  B01   1915: two orderlies carry a young man up the steps
+  44.70  B02   "I'm turning to stone! It's in my hands!"
+  48.88  B03   the doctor wrote two words: delusional insanity
+  54.30  B04   cursed to live forever; turning into concrete: dust on his fingertips
+  63.26  B05   nobody believed him
+  66.56  B06   every morning he was sitting a little more still
+  69.79  CH2   chapter card
+  73.29  C01   the years went by; nurses older; doctors retired
+  78.56  C02   Robert did not
+  80.36  C03   he stopped eating, stopped drinking: the tray, untouched
+  83.76  C04   first his legs went still; then his arms
+  87.84  C05   only his eyes, and his voice
+  92.33  C06   1937: the asylum closed its doors
+  98.67  C07   decades later, a rumour
+ 108.45  C08   they went to look; the year is still blacked out; they took him
+ 114.01  CH3   chapter card
+ 117.51  D01   nothing that should be alive
+ 122.70  D02   he does not eat, drink, sweat; no energy at all
+ 130.89  D03   he does not even breathe: the mirror under his nose stays clear
+ 135.30  D04   decades in one position; his body is perfect, like a statue
+ 147.31  D05   he looks thirty; the same face he had in 1915
+ 153.26  D06   inside that still body, he is awake
+ 164.78  CH4   chapter card
+ 168.28  E01   the Foundation calls him Safe
+ 175.70  E02   a chair with arms, facing a window
+ 181.82  E03   a camera on him at all times
+ 184.95  E04   and music
+ 190.42  E05   but never anything written after 1937
+ 193.97  E06   he talks like anyone else
+ 201.99  E07   "a good one; they played it on Sundays"
+ 205.77  E08   for him it is still before the gates closed
+ 214.13  E09   one doctor wrote: a sane, well-adjusted man who cannot move
+ 224.20  CH5   chapter card
+ 227.70  F01   from here on, this is our story
+ 233.76  F02   moved in 1937: how do you move a man made of concrete
+ 242.45  F03   four men, then six; they could not lift him
+ 252.25  F04   so a clerk did the easy thing
+ 254.93  F05   he wrote: transferred
+ 258.48  F06   and they locked the door
+ 261.42  F07   "Hello? I'm still here. Hello?"
+ 265.06  CH6   chapter card
+ 268.56  G01   the building stood empty. Nobody came.
+ 272.25  G02   someone left a gramophone on the windowsill: the last record of 1937
+ 279.92  G03   when the music stopped, he called out until his voice was gone
+ 284.24  G04   spring, winter, spring: he counted the years by the leaves
+ 294.54  G05   kids dared each other to go inside
+ 300.10  G06   a man in a chair at the end of the hall, who said good evening
+ 306.88  G07   and asked what year it was
+ 309.73  G08   that was the rumour
+ 315.43  G09   a man left behind, alone, in the dark
+ 320.44  CH7   chapter card
+ 323.94  H01   this is why the music stops at 1937
+ 329.08  H02   a new researcher and modern music
+ 335.56  H03   "I don't know this one. What year is it?"
+ 339.26  H04   the researcher told him the year
+ 342.84  H05   the grey moves: up his neck, across his jaw
+ 348.94  H06   his mind rules his body: belief is what turns him to stone
+ 360.78  H07   it took a week before he could speak again
+ 364.17  H08   the music is always old; the calendar always says 1937
+ 376.29  H09   every year he finds out about takes a little more of him
+ 382.67  H10   nothing left that can talk; a statue that is still awake
+ 390.04  I01   the file never says he was left behind; what it does say
+ 408.50  I02   and that, somehow, he believes he will live forever
+ 413.46  BLK   BLK
+ 413.86  RULE  RULE
+ 416.46  TAIL  the end screen: a dark page, corners empty, the rule small at the bottom
