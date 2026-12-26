@@ -1,0 +1,464 @@
+[
+ {
+  "id": "c0p1",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "There is a pipe in this street that wasn't here yesterday.",
+  "tts": "There is a pipe in this street that wasn't here yesterday."
+ },
+ {
+  "id": "c0p2",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "It comes from a warehouse filled, wall to wall, with pipes. More than a hundred and ninety kilometers of them. And when nobody is looking, they grow.",
+  "tts": "It comes from a warehouse filled, wall to wall, with pipes. More than a hundred and ninety kilometers of them. And when nobody is looking, they grow."
+ },
+ {
+  "id": "c0p3",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "Eleven people have died in there. Twenty more are still missing. And from deep inside, something is still banging on the pipes. By the end of this file, you will know who. This is SCP-015. The Pipe Nightmare.",
+  "tts": "Eleven people have died in there. Twenty more are still missing. And from deep inside, something is still banging on the pipes. By the end of this file, you will know who. This is S-C-P zero one five. The Pipe Nightmare."
+ },
+ {
+  "id": "c1p1",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "It starts with the water.",
+  "tts": "It starts with the water."
+ },
+ {
+  "id": "c1p2",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "One morning, a family turns on the kitchen tap, and what comes out is black, and warm.",
+  "tts": "One morning, a family turns on the kitchen tap, and what comes out is black, and warm."
+ },
+ {
+  "id": "c1p3",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "The father goes down to the cellar to look at the pipes.",
+  "tts": "The father goes down to the cellar to look at the pipes."
+ },
+ {
+  "id": "c1p4",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "And he finds one he has never seen before. It comes straight out of the wall, from the direction of the old warehouse down the street.",
+  "tts": "And he finds one he has never seen before. It comes straight out of the wall, from the direction of the old warehouse down the street."
+ },
+ {
+  "id": "c1p5",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "Nobody put it there. And the next morning, it is longer.",
+  "tts": "Nobody put it there. And the next morning, it is longer."
+ },
+ {
+  "id": "c1p6",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "His house was not the only one. Under the street, through the sewers, the pipes were reaching out. Eleven buildings. Eleven houses, shops and offices, all quietly plumbed into the same thing.",
+  "tts": "His house was not the only one. Under the street, through the sewers, the pipes were reaching out. Eleven buildings. Eleven houses, shops and offices, all quietly plumbed into the same thing."
+ },
+ {
+  "id": "c1p7",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "That is when the Foundation came.",
+  "tts": "That is when the Foundation came."
+ },
+ {
+  "id": "c2p1",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Inside the warehouse, there is no warehouse. There are only pipes.",
+  "tts": "Inside the warehouse, there is no warehouse. There are only pipes."
+ },
+ {
+  "id": "c2p2",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Vents. Boilers. Valves. More than a hundred and ninety kilometers of pipe, packed into one building.",
+  "tts": "Vents. Boilers. Valves. More than a hundred and ninety kilometers of pipe, packed into one building."
+ },
+ {
+  "id": "c2p3",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Some are as thin as a finger. Some are wide enough to crawl through.",
+  "tts": "Some are as thin as a finger. Some are wide enough to crawl through."
+ },
+ {
+  "id": "c2p4",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Some look brand new. Some are rusted through, and leaking.",
+  "tts": "Some look brand new. Some are rusted through, and leaking."
+ },
+ {
+  "id": "c2p5",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "The Foundation tested what they are made of. Steel. Wood. Glass. Granite.",
+  "tts": "The Foundation tested what they are made of. Steel. Wood. Glass. Granite."
+ },
+ {
+  "id": "c2p6",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Pressed ash. Bone.",
+  "tts": "Pressed ash. Bone."
+ },
+ {
+  "id": "c2p7",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Human flesh.",
+  "tts": "Human flesh."
+ },
+ {
+  "id": "c2p8",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "And here is the strange part. Not one of them is made of anything a plumber would use. No lead. No copper. No plastic. Whoever built this, it wasn't a plumber.",
+  "tts": "And here is the strange part. Not one of them is made of anything a plumber would use. No lead. No copper. No plastic. Whoever built this, it wasn't a plumber."
+ },
+ {
+  "id": "c2p9",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "And nobody has ever seen it grow. It only grows when no one is watching.",
+  "tts": "And nobody has ever seen it grow. It only grows when no one is watching."
+ },
+ {
+  "id": "c3p1",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Early on, someone did the obvious thing. He brought a wrench.",
+  "tts": "Early on, someone did the obvious thing. He brought a wrench."
+ },
+ {
+  "id": "c3p2",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "SCP-015 does not like tools.",
+  "tts": "S-C-P zero one five does not like tools."
+ },
+ {
+  "id": "c3p3",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Anyone who carries a tool inside, anyone who tries to break it, or fix it, or even hits it, sets it off. The pipes near them burst, spray them for a few seconds, then stop.",
+  "tts": "Anyone who carries a tool inside, anyone who tries to break it, or fix it, or even hits it, sets it off. The pipes near them burst, spray them for a few seconds, then stop."
+ },
+ {
+  "id": "c3p4",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "The file lists what has come out of them. Oil. Mercury. Rats.",
+  "tts": "The file lists what has come out of them. Oil. Mercury. Rats."
+ },
+ {
+  "id": "c3p5",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "An insect nobody can identify. Ground glass. Sea water.",
+  "tts": "An insect nobody can identify. Ground glass. Sea water."
+ },
+ {
+  "id": "c3p6",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Entrails. Molten iron.",
+  "tts": "Entrails. Molten iron."
+ },
+ {
+  "id": "c3p7",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "And it does not stop at one. The pipes keep bursting around that person, one after another.",
+  "tts": "And it does not stop at one. The pipes keep bursting around that person, one after another."
+ },
+ {
+  "id": "c3p8",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Until they get out.",
+  "tts": "Until they get out."
+ },
+ {
+  "id": "c3p9",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "Or until they die.",
+  "tts": "Or until they die."
+ },
+ {
+  "id": "c4p1",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "The Foundation calls it Euclid. It can be held. But it does not want to be.",
+  "tts": "The Foundation calls it Euclid. It can be held. But it does not want to be."
+ },
+ {
+  "id": "c4p2",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "They cut it back from all eleven buildings, to the warehouse it fills today.",
+  "tts": "They cut it back from all eleven buildings, to the warehouse it fills today."
+ },
+ {
+  "id": "c4p3",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "It cannot be moved. So the Foundation keeps it where it is, with a gap of at least two meters all the way around. Nothing is allowed to touch the building. Not a fence, not a wall, not a lamp post.",
+  "tts": "It cannot be moved. So the Foundation keeps it where it is, with a gap of at least two meters all the way around. Nothing is allowed to touch the building. Not a fence, not a wall, not a lamp post."
+ },
+ {
+  "id": "c4p4",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "When a new pipe pokes out, it is capped and sealed at once, and the spot is written in a log.",
+  "tts": "When a new pipe pokes out, it is capped and sealed at once, and the spot is written in a log."
+ },
+ {
+  "id": "c4p5",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "The log is long.",
+  "tts": "The log is long."
+ },
+ {
+  "id": "c4p6",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "People do still go in. Only in teams of three. Tied together with safety lines. Tracked by GPS.",
+  "tts": "People do still go in. Only in teams of three. Tied together with safety lines. Tracked by GPS."
+ },
+ {
+  "id": "c4p7",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "No tools. No violence. And no repairs. Not one pipe, not one leak, is ever fixed.",
+  "tts": "No tools. No violence. And no repairs. Not one pipe, not one leak, is ever fixed."
+ },
+ {
+  "id": "c4p8",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "Eleven people have died in SCP-015. Twenty are still missing.",
+  "tts": "Eleven people have died in S-C-P zero one five. Twenty are still missing."
+ },
+ {
+  "id": "c4p9",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "And guards report banging and screaming, from somewhere deep inside. That is all the file says.",
+  "tts": "And guards report banging and screaming, from somewhere deep inside. That is all the file says."
+ },
+ {
+  "id": "c5p1",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "From here on, this is our story. The file leaves gaps, and we fill them.",
+  "tts": "From here on, this is our story. The file leaves gaps, and we fill them."
+ },
+ {
+  "id": "c5p2",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "In our story, a team of three goes in to look for the missing. A leader, and two others behind him.",
+  "tts": "In our story, a team of three goes in to look for the missing. A leader, and two others behind him."
+ },
+ {
+  "id": "c5l1",
+  "chapter": 5,
+  "speaker": "leader",
+  "text": "Line's tight. We're moving. Twenty meters in.",
+  "tts": "Line's tight. We're moving. Twenty meters in."
+ },
+ {
+  "id": "c5p3",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "The control room watches their dots on the map. Thirty meters. Fifty. A hundred. The warehouse is only sixty meters long.",
+  "tts": "The control room watches their dots on the map. Thirty meters. Fifty. A hundred. The warehouse is only sixty meters long."
+ },
+ {
+  "id": "c5l2",
+  "chapter": 5,
+  "speaker": "leader",
+  "text": "It goes on. It just goes on. Some of these aren't metal anymore.",
+  "tts": "It goes on. It just goes on. Some of these aren't metal anymore."
+ },
+ {
+  "id": "c5p4",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "Then the line goes slack.",
+  "tts": "Then the line goes slack."
+ },
+ {
+  "id": "c5p5",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "The rope to the outside now ends in a wall of pipe. Sealed. As if it had always been there.",
+  "tts": "The rope to the outside now ends in a wall of pipe. Sealed. As if it had always been there."
+ },
+ {
+  "id": "c5l3",
+  "chapter": 5,
+  "speaker": "leader",
+  "text": "Control, we've lost the line. Control?",
+  "tts": "Control, we've lost the line. Control?"
+ },
+ {
+  "id": "c6p1",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "The radio stops working. But the banging starts.",
+  "tts": "The radio stops working. But the banging starts."
+ },
+ {
+  "id": "c6p2",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "It is not random. Bang, bang, bang. Pause. Bang, bang. Over and over, the same pattern.",
+  "tts": "It is not random. Bang, bang, bang. Pause. Bang, bang. Over and over, the same pattern."
+ },
+ {
+  "id": "c6p3",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Inside, the leader puts his hand on a pipe. It is warm. And it is moving, very slightly, like something breathing.",
+  "tts": "Inside, the leader puts his hand on a pipe. It is warm. And it is moving, very slightly, like something breathing."
+ },
+ {
+  "id": "c6l1",
+  "chapter": 6,
+  "speaker": "leader",
+  "text": "There's something in this one.",
+  "tts": "There's something in this one."
+ },
+ {
+  "id": "c6p4",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "He knocks three times. And from inside the pipe, something knocks back.",
+  "tts": "He knocks three times. And from inside the pipe, something knocks back."
+ },
+ {
+  "id": "c6p5",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "It is one of the flesh pipes.",
+  "tts": "It is one of the flesh pipes."
+ },
+ {
+  "id": "c6l2",
+  "chapter": 6,
+  "speaker": "leader",
+  "text": "No! No tools!",
+  "tts": "No! No tools!"
+ },
+ {
+  "id": "c6p6",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "In the control room, one dot goes out.",
+  "tts": "In the control room, one dot goes out."
+ },
+ {
+  "id": "c7p1",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "In our story, this is the answer.",
+  "tts": "In our story, this is the answer."
+ },
+ {
+  "id": "c7p2",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "The leader presses his ear to the pipe. And under the knocking, he hears it.",
+  "tts": "The leader presses his ear to the pipe. And under the knocking, he hears it."
+ },
+ {
+  "id": "c7v1",
+  "chapter": 7,
+  "speaker": "pipe",
+  "text": "Is someone there? Please. I can't find the door.",
+  "tts": "Is someone there? Please. I can't find the door."
+ },
+ {
+  "id": "c7p3",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "He knows that voice. It belongs to a man from the memorial wall. One of the twenty.",
+  "tts": "He knows that voice. It belongs to a man from the memorial wall. One of the twenty."
+ },
+ {
+  "id": "c7p4",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "The missing were never lost in SCP-015. Nobody walks out because nobody walks anywhere in there.",
+  "tts": "The missing were never lost in S-C-P zero one five. Nobody walks out because nobody walks anywhere in there."
+ },
+ {
+  "id": "c7p5",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "SCP-015 takes them. And it makes them part of itself. That is what the flesh pipes are. That is who is banging.",
+  "tts": "S-C-P zero one five takes them. And it makes them part of itself. That is what the flesh pipes are. That is who is banging."
+ },
+ {
+  "id": "c7p6",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "And it explains the last rule. No repairs.",
+  "tts": "And it explains the last rule. No repairs."
+ },
+ {
+  "id": "c7p7",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "Because every pipe in there was once someone who came in to fix something.",
+  "tts": "Because every pipe in there was once someone who came in to fix something."
+ },
+ {
+  "id": "c7p8",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "The team of three never came out. In the file, the number of missing is twenty. In our story, it is twenty-two.",
+  "tts": "The team of three never came out. In the file, the number of missing is twenty. In our story, it is twenty-two."
+ },
+ {
+  "id": "c7p9",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "And under a quiet street, in a cellar that was sealed off years ago, a pipe is still knocking. Three knocks. Then two. Waiting for somebody to knock back.",
+  "tts": "And under a quiet street, in a cellar that was sealed off years ago, a pipe is still knocking. Three knocks. Then two. Waiting for somebody to knock back."
+ },
+ {
+  "id": "c8p1",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "The file never says who is banging, and it never says where the missing went. Those parts were ours. What it does say is that the pipes grow when nobody watches. That some of them are made of human flesh.",
+  "tts": "The file never says who is banging, and it never says where the missing went. Those parts were ours. What it does say is that the pipes grow when nobody watches. That some of them are made of human flesh."
+ },
+ {
+  "id": "c8p2",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "And that twenty people went in, and never came out.",
+  "tts": "And that twenty people went in, and never came out."
+ },
+ {
+  "id": "c9p1",
+  "chapter": 9,
+  "speaker": "narr",
+  "text": "The next file is already open.",
+  "tts": "The next file is already open."
+ }
+]

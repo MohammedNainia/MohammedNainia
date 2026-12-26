@@ -1,0 +1,260 @@
+SCP-015 EXPLAINED: THE PIPE NIGHTMARE  (long-form episode 15, 16:9, about 8.5 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-015, one file.
+
+Format: same as SCP-001 to 014. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA 3.0, read on the page today): "SCP-015" by Dr Gears, SCP Wiki, https://scpwiki.com/scp-015.
+All art is our own. The page's header image (by Scorpion451) has its own licence; we don't use it.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rules 1, 2): a pipe crawling across a dark floor toward a drain,
+  and it stops dead the moment the light turns on it.
+- The cold open asks a question that only the last chapter answers, out loud: "And from deep inside, something is still
+  banging on the pipes. By the end of this file, you will know who." (rule 3). The answer, in Chapter 7: the twenty
+  missing people. They didn't get lost in it. They became part of it.
+- Cold open about 28 s, short title card (rule 4).
+- Chapter 1 starts with an event: a family's tap runs black, and a pipe nobody installed comes through their cellar wall
+  (rule 5).
+- About 8.5 min (rule 6).
+- Tempo plan as in SCP-013 and 014: cold open and facts faster, reveals at normal speed with long pauses.
+
+WHAT THE FILE SAYS (all of it): Object class Euclid. It can't be moved, so it is contained where it is. A gap of at least
+2 m (6 ft) around the whole building at all times; nothing may touch it. Exploration only in teams of three, with full
+safety lines and GPS. Any pipe that pokes out must be capped and sealed at once, and the spot logged. No aggressive action
+inside. No hand or power tools anywhere inside. No repairs or maintenance anywhere on it.
+It is a mass of pipes, vents, boilers and plumbing that fills a warehouse in [redacted]. The pipes seem to grow when
+nobody is watching, trying to connect to nearby buildings through sewers and underground plumbing. Over 190 km (120
+miles) of pipe, from 2.5 cm to over 1 m wide. Some new, some rusted and leaking. Pipes made of bone, wood, steel, pressed
+ash, human flesh, glass and granite. None of lead, PVC, copper or any normal pipe material.
+It reacts to tools and aggression: anyone violent, carrying tools, or trying to damage or repair it makes nearby pipes
+burst and spray them for a few seconds, then stop. Contents reported: oil, mercury, rats, an unidentified insect, ground
+glass, sea water, entrails, molten iron. Pipes keep bursting around the person until they die or retreat.
+It was cut back to its current size after it attached to 11 other buildings in the area. 11 personnel killed, 20 still
+missing. Reports of banging and screaming from inside.
+Chapters 1 to 4: only what the file says (Chapter 1 shows one of the 11 buildings as a scene). Chapters 5 to 7: our story,
+and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 28 s)
+------------------------------------------------------------------
+[No black. First frame: a dark street at night, a storm drain. A rusted pipe slides across the cobbles toward it like a
+snake. A torch beam swings round. The pipe freezes. Just a pipe, lying in the road.]
+
+There is a pipe in this street that wasn't here yesterday.
+[The torch beam follows it back. Down the street, through a gap in a fence, to a warehouse. Pipes push out of every
+window like roots.]
+It comes from a warehouse filled, wall to wall, with pipes. More than a hundred and ninety kilometers of them.
+And when nobody is looking, they grow.
+[Inside: a forest of pipes in the dark. A drip. Then, far away: bang. Bang. Bang.]
+Eleven people have died in there. Twenty more are still missing.
+And from deep inside, something is still banging on the pipes.
+By the end of this file, you will know who.
+This is SCP-015. The Pipe Nightmare.
+
+[Title, 2 s: SCP-015 THE PIPE NIGHTMARE]
+
+------------------------------------------------------------------
+00:28  CHAPTER 1: THE CELLAR
+------------------------------------------------------------------
+[A small kitchen at breakfast. A mother fills a glass at the tap. Caption: [REDACTED], ONE OF ELEVEN.]
+
+It starts with the water.
+[The water comes out black. It smells. She drops the glass.]
+One morning, a family turns on the kitchen tap, and what comes out is black, and warm.
+[The cellar stairs. The father with a torch. Something knocks inside the wall.]
+The father goes down to the cellar to look at the pipes.
+[The torch finds a pipe coming out of the brick wall. Not iron. Pale, grey, with joints like knuckles.]
+And he finds one he has never seen before. It comes straight out of the wall, from the direction of the old warehouse
+down the street.
+[Close: the pipe. A tiny crack opens in the brick around it as it pushes in, slowly.]
+Nobody put it there. And the next morning, it is longer.
+[The street from above. Lines spreading under the houses from the warehouse, like veins under skin. Eleven buildings
+light up one by one.]
+His house was not the only one. Under the street, through the sewers, the pipes were reaching out.
+Eleven buildings. Eleven houses, shops and offices, all quietly plumbed into the same thing.
+[Black cars. Men in coats. Tape across the street.]
+That is when the Foundation came.
+
+------------------------------------------------------------------
+01:30  CHAPTER 2: WHAT IT'S MADE OF
+------------------------------------------------------------------
+[The warehouse door opens. A wall of pipes, floor to ceiling, so thick there is no room to stand.]
+
+Inside the warehouse, there is no warehouse. There are only pipes.
+[A cut-out map unrolls: the warehouse, and a tangle of lines inside it. A counter: 190 KM.]
+Vents. Boilers. Valves. More than a hundred and ninety kilometers of pipe, packed into one building.
+[A thin pipe, the width of a finger, next to a pipe a man could crawl through.]
+Some are as thin as a finger. Some are wide enough to crawl through.
+[A shiny new pipe. A rusted pipe, dripping.]
+Some look brand new. Some are rusted through, and leaking.
+[A researcher with a clipboard taps pipes one by one. Each tap, a sample card: STEEL. WOOD. GLASS. GRANITE.]
+The Foundation tested what they are made of. Steel. Wood. Glass. Granite.
+[Next card: PRESSED ASH. Then BONE. The researcher's hand slows.]
+Pressed ash. Bone.
+[He touches the last pipe. It gives a little under his fingers, like skin. The card: HUMAN FLESH.]
+Human flesh.
+[A list: LEAD, COPPER, PVC, each crossed out.]
+And here is the strange part. Not one of them is made of anything a plumber would use. No lead. No copper. No plastic.
+Whoever built this, it wasn't a plumber.
+[A wide shot of the dark tangle. A pipe at the edge of frame shifts, just slightly, when the camera looks away.]
+And nobody has ever seen it grow. It only grows when no one is watching.
+
+------------------------------------------------------------------
+02:35  CHAPTER 3: NO TOOLS
+------------------------------------------------------------------
+[A worker in overalls inside the pipes, a big wrench in his hand. He reaches for a leaking valve.]
+
+Early on, someone did the obvious thing. He brought a wrench.
+[The pipe next to him shudders. A rivet pops.]
+SCP-015 does not like tools.
+[The pipe bursts. Something sprays him, hard. He falls back, arms over his face.]
+Anyone who carries a tool inside, anyone who tries to break it, or fix it, or even hits it, sets it off.
+The pipes near them burst, spray them for a few seconds, then stop.
+[Cut-out cards fly past, one per burst: OIL. MERCURY. RATS.]
+The file lists what has come out of them. Oil. Mercury. Rats.
+[INSECTS (UNIDENTIFIED). GROUND GLASS. SEA WATER.]
+An insect nobody can identify. Ground glass. Sea water.
+[ENTRAILS. The last card glows orange: MOLTEN IRON.]
+Entrails. Molten iron.
+[The worker crawls backward. Pipe after pipe bursts along his path, chasing him.]
+And it does not stop at one. The pipes keep bursting around that person, one after another.
+[He reaches the door and falls out into the light. Behind him, silence. The pipes are still.]
+Until they get out.
+[Inside, the wrench lies on the floor in a puddle.]
+Or until they die.
+
+------------------------------------------------------------------
+03:35  CHAPTER 4: EUCLID
+------------------------------------------------------------------
+[A file page. Stamp: OBJECT CLASS: EUCLID.]
+
+The Foundation calls it Euclid. It can be held. But it does not want to be.
+[Workers with saws outside, cutting pipes off the neighbouring buildings. The pipes pull back into the warehouse.]
+They cut it back from all eleven buildings, to the warehouse it fills today.
+[A plan from above: the warehouse, and a ring of empty ground around it. A ruler: 2 M.]
+It cannot be moved. So the Foundation keeps it where it is, with a gap of at least two meters all the way around.
+Nothing is allowed to touch the building. Not a fence, not a wall, not a lamp post.
+[A guard walks the perimeter. At the foot of the wall, a small pipe noses up out of the dirt.]
+When a new pipe pokes out, it is capped and sealed at once, and the spot is written in a log.
+[The log book. Page after page of entries.]
+The log is long.
+[Three explorers at the door, roped together, GPS units on their chests.]
+People do still go in. Only in teams of three. Tied together with safety lines. Tracked by GPS.
+[A sign on the door, three rules: NO TOOLS. NO VIOLENCE. NO REPAIRS.]
+No tools. No violence. And no repairs. Not one pipe, not one leak, is ever fixed.
+[A memorial wall: eleven names. Below it, twenty blank lines.]
+Eleven people have died in SCP-015. Twenty are still missing.
+[The door, closed. From behind it, faint: bang. Bang. Then a long, far-off scream.]
+And guards report banging and screaming, from somewhere deep inside.
+That is all the file says.
+
+------------------------------------------------------------------
+04:40  CHAPTER 5: THE TEAM OF THREE
+------------------------------------------------------------------
+[The file page, its edges going dark. The narrator's words on it as typed lines.]
+
+From here on, this is our story. The file leaves gaps, and we fill them.
+[Three explorers inside, roped together, headlamps on. A screen in a control room shows three GPS dots.]
+In our story, a team of three goes in to look for the missing. A leader, and two others behind him.
+LEADER: Line's tight. We're moving. Twenty meters in.
+[The control room. A technician watches the dots. They move further than the building is long.]
+The control room watches their dots on the map. Thirty meters. Fifty. A hundred.
+The warehouse is only sixty meters long.
+[Inside: the pipes get older, stranger. A pipe of glass with something dark moving in it.]
+LEADER: It goes on. It just goes on. Some of these aren't metal anymore.
+[The safety line behind them. It goes slack, then taut, then slack.]
+Then the line goes slack.
+[The third explorer turns round. The rope ends in a clean, sealed stump, grown into a pipe wall.]
+The rope to the outside now ends in a wall of pipe. Sealed. As if it had always been there.
+[The three headlamps, close together, in the dark.]
+LEADER: Control, we've lost the line. Control?
+
+------------------------------------------------------------------
+05:35  CHAPTER 6: THE BANGING
+------------------------------------------------------------------
+[The control room. A speaker crackles. Then: bang, bang, bang. Pause. Bang, bang.]
+
+The radio stops working. But the banging starts.
+[A technician leans to the speaker, pencil ready.]
+It is not random. Bang, bang, bang. Pause. Bang, bang. Over and over, the same pattern.
+[Inside: the leader puts his palm flat on a pipe. It is warm.]
+Inside, the leader puts his hand on a pipe. It is warm. And it is moving, very slightly, like something breathing.
+LEADER: There's something in this one.
+[He knocks on it, three times. A pause. From inside the pipe: three knocks back.]
+He knocks three times. And from inside the pipe, something knocks back.
+[The pipe up close. Pale. Soft. Joints like knuckles. The pipe from the family's cellar.]
+It is one of the flesh pipes.
+[The second explorer gets out a pocketknife, to cut it open. The leader grabs his wrist.]
+LEADER: No! No tools!
+[Too late. A pipe overhead bursts. Sea water, cold and heavy, floods the passage. Headlamps tumble.]
+[The control room. On the screen, one GPS dot goes out.]
+In the control room, one dot goes out.
+[Silence on the speaker. Then, much later: a new knock, from somewhere new.]
+
+------------------------------------------------------------------
+06:40  CHAPTER 7: WHO IS BANGING
+------------------------------------------------------------------
+[The leader and the third explorer, alone, pressed against the warm pipe.]
+
+In our story, this is the answer.
+[The leader presses his ear to the flesh pipe. Under the knocking, very faint, a voice.]
+The leader presses his ear to the pipe. And under the knocking, he hears it.
+VOICE IN THE PIPE (muffled, far): Is someone there? Please. I can't find the door.
+[The leader's face. He knows the voice.]
+He knows that voice. It belongs to a man from the memorial wall. One of the twenty.
+[A slow pull back. The pipe they are touching runs into another, and another. Dozens of soft pale pipes, all warm.]
+The missing were never lost in SCP-015. Nobody walks out because nobody walks anywhere in there.
+[Close: a pipe with the shape of a hand pressed out from inside, fingers spread.]
+SCP-015 takes them. And it makes them part of itself.
+That is what the flesh pipes are. That is who is banging.
+[The leader's headlamp. Behind him, the third explorer's rope. It ends in a pipe wall.]
+And it explains the last rule. No repairs.
+[The capped pipe outside the warehouse wall. A guard bends to seal it.]
+Because every pipe in there was once someone who came in to fix something.
+[Wide. The two lights in the dark. One, then the other, goes out.]
+[The control room: twenty-two blank lines on the memorial wall now.]
+The team of three never came out. In the file, the number of missing is twenty.
+In our story, it is twenty-two.
+[The family's cellar. The pale pipe in the wall, sealed with a cap. Silence. Then: bang, bang, bang. Pause. Bang, bang.]
+And under a quiet street, in a cellar that was sealed off years ago, a pipe is still knocking.
+Three knocks. Then two.
+Waiting for somebody to knock back.
+
+------------------------------------------------------------------
+07:55  END
+------------------------------------------------------------------
+[The warehouse at night, from the street, pipes against the sky.]
+
+The file never says who is banging, and it never says where the missing went. Those parts were ours.
+What it does say is that the pipes grow when nobody watches. That some of them are made of human flesh.
+[The sign on the door: NO TOOLS. NO VIOLENCE. NO REPAIRS.]
+And that twenty people went in, and never came out.
+
+[Black. RULE 015: IF A PIPE KNOCKS, DON'T KNOCK BACK.]
+
+------------------------------------------------------------------
+08:15  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Very faint: a single knock, far off, inside a pipe. Then silence.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- Like SCP-012 to 014, the file is short (no logs, no interviews, no dates), so our story starts at 4:40. The narrator
+  says it's ours at the start of Ch 5 and again in the END.
+- Chapter 1 shows one of the 11 buildings as a scene (the family, the cellar pipe). The file only says it attached to 11
+  buildings through sewers and plumbing; the family is ours, but it doesn't add facts.
+- Our story adds: a team of three goes in, the building is bigger inside than out, the line gets sealed, the knocking in a
+  pattern, the flesh pipes are the missing people, and the "no repairs" reason. The file only lists the flesh pipes, the
+  20 missing and the banging and screaming, side by side, without linking them.
+- The worker with the wrench in Ch 3 just acts out the file's rule; he isn't named and isn't a file event.
+- Two new voices: the LEADER (6 short radio lines, calm then scared, American, 40s) and the VOICE IN THE PIPE (1 muffled
+  line). Option: reuse Ryan Kurk (Robert in SCP-014) for the leader. Or I make samples and you pick, as before.
+- Rule card: "RULE 015: IF A PIPE KNOCKS, DON'T KNOCK BACK."
+- Title ideas for later: "SCP-015: 20 People Went Into These Pipes and Never Came Out (SCP Explained)" /
+  "SCP-015: The Warehouse Full of Pipes That Grow When You Look Away (SCP Explained)".

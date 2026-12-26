@@ -1,0 +1,90 @@
+SCP-015 THE PIPE NIGHTMARE: shot list (start, shot, length in seconds)
+
+   0.00  A01     4.54  a pipe slides toward the storm drain; the light hits it; it stops dead
+   4.54  A02     4.08  the beam follows it back to the warehouse
+   8.62  A03     2.51  more than a hundred and ninety kilometers of them
+  11.13  A04     3.46  and when nobody is looking, they grow
+  14.59  A05     3.78  eleven dead, twenty missing
+  18.37  A06     4.24  something is still banging on the pipes
+  22.61  A07     3.46  by the end of this file, you will know who
+  26.07  A08     5.19  this is SCP-015
+  31.26  CH1     2.45
+  33.71  B01     2.33  it starts with the water
+  36.04  B02     6.51  what comes out is black, and warm
+  42.55  B03     3.21  the father goes down to the cellar
+  45.76  B04     3.30  and he finds one he has never seen before
+  49.06  B05     5.47  straight out of the wall, from the direction of the old warehouse
+  54.53  B06     4.32  and the next morning, it is longer
+  58.85  B07    15.48  under the street, the pipes were reaching out: eleven buildings
+  74.33  B08     2.89  that is when the Foundation came
+  77.22  CH2     3.20
+  80.42  C01     5.56  there are only pipes
+  85.98  C02     7.71  more than a hundred and ninety kilometers of pipe
+  93.69  C03     4.58  as thin as a finger; wide enough to crawl through
+  98.27  C04     4.80  brand new; rusted through, and leaking
+ 103.07  C05     7.22  the Foundation tested what they are made of
+ 110.29  C06     3.37  pressed ash; bone
+ 113.66  C07     3.41  human flesh: we see it first, then the word
+ 117.07  C08    10.44  no lead, no copper, no plastic
+ 127.51  C09     3.88  whoever built this, it wasn't a plumber
+ 131.39  C10     6.34  it only grows when no one is watching
+ 137.73  CH3     3.20
+ 140.93  D01     4.14  he brought a wrench
+ 145.07  D02     5.66  SCP-015 does not like tools
+ 150.73  D03     8.38  anyone who carries a tool, breaks it, fixes it, sets it off
+ 159.11  D04     5.34  the pipes near them burst, spray them, then stop
+ 164.45  D05    14.86  oil, mercury, rats ... molten iron
+ 179.31  D06     7.35  the pipes keep bursting around that person
+ 186.66  D07     2.51  until they get out
+ 189.17  D08     3.11  or until they die
+ 192.28  CH4     3.20
+ 195.48  E01     6.96  the Foundation calls it Euclid
+ 202.44  E02     5.08  they cut it back from all eleven buildings
+ 207.52  E03     8.92  it cannot be moved; a gap of at least two meters all the way around
+ 216.44  E04     7.08  nothing is allowed to touch the building
+ 223.52  E05     3.54  when a new pipe pokes out, it is capped and sealed at once
+ 227.06  E06     4.82  the spot is written in a log; the log is long
+ 231.88  E07     7.96  only in teams of three
+ 239.84  E08     4.64
+ 244.48  E09     4.21  not one leak is ever fixed
+ 248.69  E10     7.24  eleven dead; twenty still missing
+ 255.93  E11     8.01
+ 263.94  CH5     3.20
+ 267.14  F01     6.55  from here on, this is our story
+ 273.69  F02     7.37  a team of three goes in
+ 281.06  F03     5.54  "Line's tight. We're moving."
+ 286.60  F04     9.64  thirty meters; fifty; a hundred; the warehouse is only sixty meters long
+ 296.24  F05     6.73  "Some of these aren't metal anymore."
+ 302.97  F06     2.84  then the line goes slack
+ 305.81  F07     6.86  the rope now ends in a wall of pipe, sealed
+ 312.67  F08     4.25  "Control, we've lost the line. Control?"
+ 316.92  CH6     3.20
+ 320.12  G01     4.55  the radio stops working; the banging starts
+ 324.67  G02    10.43  bang bang bang, pause, bang bang: written down
+ 335.10  G03     9.01  he puts his hand on a pipe: it is warm, and moving, like something breathing
+ 344.11  G04     2.44  "There's something in this one."
+ 346.55  G05     8.36  he knocks three times; and from inside the pipe, something knocks back
+ 354.91  G06     2.75  it is one of the flesh pipes: the colour comes back
+ 357.66  G07     2.38  "No! No tools!"
+ 360.04  G08     2.15  too late: sea water floods the passage
+ 362.19  G09     3.50  in the control room, one dot goes out
+ 365.69  CH7     3.20
+ 368.89  H01     3.67  in our story, this is the answer
+ 372.56  H02     6.91  he presses his ear to the pipe
+ 379.47  H03     5.26  the voice: a face, only just there under the skin
+ 384.73  H04     7.87  he knows that voice: a man from the memorial wall
+ 392.60  H05    11.24  the missing were never lost: dozens of pale pipes
+ 403.84  H06     8.38  it makes them part of itself: a hand pressed out from inside
+ 412.22  H07     3.24  that is what the flesh pipes are
+ 415.46  H08     3.38  that is who is banging
+ 418.84  H09     5.59  and it explains the last rule: no repairs
+ 424.43  H10     6.08  every pipe in there was once someone who came in to fix something
+ 430.51  H11    11.04  the two lights go out; the wall gets two more lines
+ 441.55  H12    19.16  in a sealed cellar, a pipe is still knocking
+ 460.71  I01     9.68  the file never says who is banging, and never says where the missing went
+ 470.39  I02     3.76  what it does say: they grow when nobody watches
+ 474.15  I03     4.46  some of them are made of human flesh
+ 478.61  I04     4.97  twenty people went in, and never came out
+ 483.58  BLK     0.40
+ 483.98  RULE    2.80
+ 486.78  TAIL   16.32
