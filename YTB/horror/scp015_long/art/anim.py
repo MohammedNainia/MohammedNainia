@@ -659,14 +659,18 @@ B1 = ev('burst', tw('sets', S_('c3p3'))); B2 = ev('burst', tw('burst', S_('c3p3'
 def warn(t, t0): return ramp(t, t0 - 0.6, t0) * 6 * math.sin(t * 50)
 
 
+def flinch(t, t0): return 'worker_hit' if t < t0 + 0.4 else P('worker_hit2', dx=5 * math.sin(step(t, 12) * 31), dy=3 * math.sin(step(t, 12) * 23))
+def runner(t): return 'worker_run' if int(t * 5.5) % 2 else 'worker_run2'
+
+
 def D03(t, u):                                                          # anyone who carries a tool, breaks it, fixes it, sets it off
-    p = 'worker' if t < B1 else 'worker_hit'
+    p = 'worker' if t < B1 else flinch(t, B1)
     return grade(mazev(t, M((1040, 600, 1.3), (1020, 640, 1.5), u), [P('leak', dx=warn(t, B1) if t < B1 else 0), p], amb=0.35, fx=[jet(LK[0], LK[1], t, B1, B1 + 9, WAT, ang=170, spread=30, speed=950, size=11)]), t, shake=8 * pulse(t, B1, B1 + 0.5))
 
 
 def D04(t, u):                                                          # the pipes near them burst, spray them, then stop
     js = [jet(LK[0], LK[1], t, B2, STOP2, WAT, 165, 30, 950, size=11, seed=3), jet(420, 420, t, B2 + 0.4, STOP2, (90, 110, 120), 20, 26, 900, size=9, seed=4), jet(1420, 260, t, B2 + 0.7, STOP2, WAT, 140, 26, 900, size=10, seed=5)]
-    return grade(mazev(t, M((940, 560, 1.0), (920, 600, 1.15), u), ['leak', 'worker_hit'], amb=0.35, fx=js), t, shake=7 * pulse(t, B2, B2 + 0.6) + 2 * (B2 < t < STOP2))
+    return grade(mazev(t, M((940, 560, 1.0), (920, 600, 1.15), u), ['leak', flinch(t, B1)], amb=0.35, fx=js), t, shake=7 * pulse(t, B2, B2 + 0.6) + 2 * (B2 < t < STOP2))
 
 
 STUFF = [(tw('Oil', S_('c3p4')), 'OIL', (30, 22, 18), 'drop', 7, 420), (tw('Mercury', S_('c3p4')), 'MERCURY', (176, 182, 194), 'ball', 12, 110), (tw('Rats', S_('c3p4')), 'RATS', (104, 92, 86), 'rat', 17, 34),
@@ -690,11 +694,11 @@ CHASE = [ev('burst', S_('c3p7') + 1.6 + i * 1.15) for i in range(4)]
 def D06(t, u):                                                          # the pipes keep bursting around that person
     x = lerp(700, -160, ramp(t, S_('c3p7') + 0.8, E_('c3p7') + 0.3)); bob = 10 * abs(math.sin(t * 9))
     js = [jet(1500 - i * 270, 300 + (i % 2) * 160, t, b, b + 2.2, (WAT, (90, 110, 120), (30, 22, 18), (150, 60, 40))[i], 125, 26, 950, size=11, seed=30 + i) for i, b in enumerate(CHASE)]
-    return grade(mazev(t, M((1040, 560, 1.15), (760, 580, 1.15), u), ['leak', P('worker_run', dx=x, dy=-bob)], amb=0.35, fx=js), t, shake=6 * hits(t, CHASE, 0.3))
+    return grade(mazev(t, M((1040, 560, 1.15), (760, 580, 1.15), u), ['leak', P(runner(t), dx=x, dy=-bob)], amb=0.35, fx=js), t, shake=6 * hits(t, CHASE, 0.3))
 
 
 def D07(t, u):                                                          # until they get out
-    k = u / CUR_D; a = mazev(t, M((460, 640, 1.6), (380, 640, 2.0), u), ['exit', P('worker_run', dx=lerp(60, -330, k), dy=-8 * abs(math.sin(t * 9)), s=lerp(1, 0.86, k), pivot=(620, 980), alpha=1 - ramp(k, 0.75, 0.95))], lights=((280, 640, 520, 1.3),), front=False)
+    k = u / CUR_D; a = mazev(t, M((460, 640, 1.6), (380, 640, 2.0), u), ['exit', P(runner(t), dx=lerp(60, -330, k), dy=-8 * abs(math.sin(t * 9)), s=lerp(1, 0.86, k), pivot=(620, 980), alpha=1 - ramp(k, 0.75, 0.95))], lights=((280, 640, 520, 1.3),), front=False)
     glow(a, 275, 640, 260, (255, 246, 214), 0.5, clamp(M((460, 640, 1.6), (380, 640, 2.0), u))); return grade(a, t)
 
 

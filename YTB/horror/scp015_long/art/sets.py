@@ -418,9 +418,12 @@ def maze():
     pcs['worker'] = person(960, 980, 0.42, 15611, OVER, after=lambda l, m: wrench(l, m), sh_l=96, el_l=26, hand_l='grip', look=(1, -0.1), head=6)
     pcs['worker_hit'] = person(860, 980, 0.42, 15612, OVER, sh_l=150, el_l=-60, sh_r=-150, el_r=60, hand_l='open', hand_r='open', look=(1, 0), head=-14, face='afraid', hip_r=-20, hip_l=16)
     pcs['worker_run'] = person(620, 980, 0.42, 15613, OVER, sh_l=48, el_l=80, sh_r=-60, el_r=-70, hand_l='open', hand_r='open', look=(-1, 0), head=-12, face='afraid', hip_r=-44, kn_r=40, hip_l=36, kn_l=-10)
+    pcs['worker_run2'] = person(620, 966, 0.42, 15616, OVER, sh_l=22, el_l=70, sh_r=-28, el_r=-86, hand_l='open', hand_r='open', look=(-1, 0), head=-14, face='afraid', hip_r=-10, kn_r=6, hip_l=8, kn_l=62)
+    pcs['worker_hit2'] = person(850, 984, 0.42, 15617, OVER, sh_l=55, el_l=150, sh_r=-55, el_r=-150, hand_l='open', hand_r='open', look=(-1, 0.3), head=-20, face='afraid', hip_r=-26, kn_r=24, hip_l=24, kn_l=-22)
     L = Layer(15614); L.oval(960, 990, 330, 46, (24, 18, 18)); L.oval(860, 980, 80, 9, (80, 74, 70)); band(L, [(820, 992), (1070, 968)], 34, INKC); band(L, [(820, 992), (1070, 968)], 28, (186, 190, 196)); L.oval(1086, 966, 44, 36, INKC); L.oval(1086, 966, 39, 31, (186, 190, 196))
     L.fill([(1096, 930), (1140, 944), (1100, 974), (1080, 966)], (24, 18, 18), smooth=False); pcs['wrench'] = (L, dict(rim_rgb=(150, 144, 136), shadow=(4, 6)))
-    L = Layer(15615); rect(L, 130, 330, 420, 940, (255, 250, 226)); pcs['exit'] = (L, NONE)
+    L = Layer(15615); rect(L, 104, 300, 446, 946, INKC); rect(L, 110, 306, 440, 944, (92, 78, 66)); rect(L, 138, 336, 412, 944, (240, 214, 160)); rect(L, 162, 372, 388, 944, (250, 234, 196)); rect(L, 190, 420, 360, 944, (255, 248, 226))
+    L.fill([(138, 336), (184, 366), (184, 930), (138, 944)], (128, 108, 90), smooth=False); L.oval(174, 650, 6, 8, INKC); L.fill([(138, 944), (412, 944), (560, 1010), (60, 1010)], (214, 186, 134), smooth=False); pcs['exit'] = (L, NONE)
     def clip(l, m):
         w = m.J()['wr_r']; rect(l, w[0] - 44, w[1] - 84, w[0] + 54, w[1] + 40, (150, 120, 80)); rect(l, w[0] - 34, w[1] - 70, w[0] + 44, w[1] + 30, (240, 238, 230))
     pcs['res'] = person(700, 980, 0.42, 15616, LABC, after=clip, sh_r=-40, el_r=-80, hand_r='grip', sh_l=80, el_l=20, hand_l='point', look=(1, 0), head=4)

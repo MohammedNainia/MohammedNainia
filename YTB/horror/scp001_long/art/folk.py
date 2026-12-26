@@ -44,7 +44,7 @@ class Man:
                 ux, uy, nx, ny, _ = limb(l, J['hip_' + sd], J['kn_' + sd], 62 * k, 40 * k, p['pants'], bulge=6 * k, at=0.2)
                 limb(l, J['kn_' + sd], J['an_' + sd], 42 * k, 30 * k, p['pants'], bulge=5 * k, at=0.3)
                 l.stroke([add(J['kn_' + sd], (-26 * k, -6 * k)), add(J['kn_' + sd], (20 * k, 4 * k))], 2.2 * k + 0.6, p['pants_d'])
-                l.stroke([J['hip_' + sd], J['an_' + sd]], 1.4 * k + 0.5, p['pants_d'])
+                l.stroke([J['hip_' + sd], J['kn_' + sd], J['an_' + sd]], 1.4 * k + 0.5, p['pants_d'])
                 ax, ay = J['an_' + sd]; toe = -1 if sd == 'r' else 1
                 l.fill([(ax - 40 * k, ay - 30 * k), (ax + 40 * k, ay - 30 * k), (ax + 44 * k + toe * 20 * k, ay + 34 * k), (ax - 46 * k + toe * 20 * k, ay + 36 * k)], p['boots'])
         # torso
