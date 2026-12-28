@@ -209,6 +209,10 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
 - End screens (2026-12-16, set in Studio, video files untouched) on all 7 longs, over the RULE card: next episode top left
   (001>002>...>006>007; 007 uses "most recent upload"), Subscribe logo top right. When SCP-008 long is out, point SCP-007's box
   at it if "most recent upload" doesn't, and give the new long the same end screen.
+- SCP-015 long PUBLISHED 2026-12-28: "SCP-015: These Pipes Grow When Nobody Is Watching (SCP Explained)",
+  https://www.youtube.com/watch?v=4B5DJTaungQ. Thumbnail: Creation of Adam, "DON'T TOUCH THE PIPES". Not for kids, AI label on, in the
+  playlist. End screen starts at 8:07 (after the rule card), video box "best for viewer": point it at SCP-016 when that is out.
+  SCP-014's end screen points at SCP-015. When importing an end screen, move its start to after the rule card (import defaults to the last 20 s).
 - Shorts Related video (2026-12-16): SCP-008 Short > SCP-003 long, SCP-006 Short > SCP-006 long, SCP-007 Short > SCP-007 long.
   Every new SCP Short gets its Related video set to the matching long.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
