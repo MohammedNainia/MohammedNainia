@@ -110,7 +110,7 @@ Most people do not live through it.
 The ones who do become aggressive. Like rabies, it may want them to bite.
 [The figure from Chapter 2, now standing, clean, no red anywhere. Behind it, people start to cough.]
 And one more thing. Remember this one.
-The people who change stop bleeding. They do not look sick anymore.
+The people who change stop bleeding. The disease stops showing.
 But everyone they infect still gets the full disease.
 
 ------------------------------------------------------------------
@@ -224,7 +224,7 @@ NORA: It's only dust, sweetheart. It's only dust.
 [The frozen room. The petri dish. The red threads, still.]
 
 Nora is ours. The file never says that anybody got out.
-What it does say is that the ones who change stop looking sick, that they still spread it, and that if there is an outbreak,
+What it does say is that the ones who change stop bleeding, that they still spread it, and that if there is an outbreak,
 nobody will be evacuated, under any circumstances.
 [The threads turn toward the camera.]
 Now you know why.
@@ -249,8 +249,8 @@ NOTES FOR THE USER
 - Our story adds: the dropped glass, the thirty people, Nora, her daughter, and the idea that it could make somebody look
   healthy. The base for it is in the file: changed hosts no longer show the bleeding but still infect others, and nobody
   is evacuated. The file gives no reason for the no-evacuation rule; the reason is ours.
-- Two small touches are our reading, not the file's words: "It can tell if you are alone" (the file: the waiting time
-  depends on how many other hosts are around) and "It had looked at the problem" (the file only lists what grew).
+- Three small touches are our reading, not the file's words: "It can tell if you are alone" (the file: the waiting time
+  depends on how many other hosts are around), "The disease stops showing" (the file: they stop bleeding) and "It had looked at the problem" (the file only lists what grew).
 - Blood is told, not shown: a paper figure changes colour. This keeps the video away from an age limit. We also leave out
   the file's list of where the blood comes from.
 - New voices: NORA (4 lines, 30s, tired and gentle, must sound a little too calm at the end), a SOLDIER (2 lines, through a
