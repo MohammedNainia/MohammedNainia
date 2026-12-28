@@ -2,10 +2,10 @@
     py build.py            -> en/*.wav, en/raw_words.json (faster-whisper), layout_en.json, words_en.json, preview_en.mp3
     py build.py --layout   -> layout + preview only (after changing gaps)
     (a tempo or squeeze change needs the full run: it re-makes the wavs)
-Narrator: Artlist "Spuds Oxley - Grandpa". Nora (c6n1, c6n2, c7n1), soldier (c6s1, c7s1, through a speaker / a mask) and the
-girl (c7g1): voices picked by the user from samples. Their words carry the 4th field True in words_en.json.
+Narrator: Artlist "Spuds Oxley - Grandpa". Nora: Jessa. Soldier: James (c6s1 wall speaker, c7s1 gas mask). Girl: Cupcake.
+The user left the choice of the three to us. Nora's and the soldier's takes are cut from one read each (en/c6n1, c6n2, c7n1 from
+one file at 0-3.2, 3.7-10.2, 10.75-end; c6s1, c7s1 from another at 0-6.1, 6.6-end). Their words carry True in words_en.json.
 c0p2.mp3 is the first sentence of its take (the take goes on: "Gills, like a fish."), cut at 2.2 s: clearer "gills".
-Until they are voiced, takes without an mp3 are left out of the layout.
 Takes come from lines.json (py lines.py). Chapter 9 is the end-screen tail: RULE card in the gap before it, 13 s hold after.
 
 TEMPO PLAN (LONGS_LESSONS.md, "Narration tempo"): faster facts, slow reveals.
@@ -17,7 +17,7 @@ import numpy as np, imageio_ffmpeg
 
 HERE = os.path.dirname(os.path.abspath(__file__)); FF = imageio_ffmpeg.get_ffmpeg_exe()
 LINES = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
-ORDER = [l['id'] for l in LINES if os.path.exists(os.path.join(HERE, 'en', l['id'] + '.mp3'))]; TXT = {l['id']: l['text'] for l in LINES}; CH = {l['id']: l['chapter'] for l in LINES}
+ORDER = [l['id'] for l in LINES]; TXT = {l['id']: l['text'] for l in LINES}; CH = {l['id']: l['chapter'] for l in LINES}
 REYES = {l['id'] for l in LINES if l['speaker'] != 'narr'}   # character takes (variable name kept from episode 8)
 REVEAL = {'c2p3', 'c3p6', 'c4p6', 'c4p11', 'c5p7', 'c6p6', 'c6p7', 'c7p1', 'c7p3', 'c7p5', 'c7p6', 'c7p7', 'c7p8', 'c7p9', 'c8p2'}
 TEMPO = 1.05
@@ -35,7 +35,10 @@ CUT = dict()
 SQ = lambda s: f'silenceremove=stop_periods=-1:stop_duration={s}:stop_threshold=-42dB:stop_silence={s},'
 SQUEEZE, BODYSQ = SQ(0.3), SQ(0.35)
 RADIO = 'highpass=f=350,lowpass=f=3000,acompressor=threshold=-20dB:ratio=4,volume=1.3'   # wall speaker / gas mask
-FX = dict(c6s1=RADIO, c7s1='highpass=f=250,lowpass=f=2600,volume=1.2')
+LIM = 'alimiter=limit=0.85:level=disabled'
+# levels: the narrator's takes sit at -17 LUFS, the characters just under him, the whisper (c6n2) lowest
+FX = dict(c6s1=RADIO + ',volume=6dB,' + LIM, c7s1='highpass=f=250,lowpass=f=2600,volume=8.5dB,' + LIM, c6n1='volume=9dB,' + LIM,
+          c6n2='volume=10.5dB,' + LIM, c7n1='volume=4.5dB,' + LIM, c7g1='volume=-4dB')
 TRIM = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
         'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse')
 D =os.path.join(HERE, 'en')
