@@ -54,7 +54,7 @@ This is SCP-016.
 ------------------------------------------------------------------
 [A deep coal tunnel, one lamp. A miner swings a pick. It slips.]
 
-Deep in a coal mine, a man cuts his hand.
+Deep in a coal mine, a man hurts his hand.
 [The hand, close. Black dust in the red line of the cut. Something in the dust uncurls.]
 It is a small cut. Coal dust gets into it, and he keeps working.
 But something was asleep in that coal.
@@ -65,7 +65,7 @@ The government sends a crisis team, trained for exactly this.
 [The same doctors, inside a tent, coughing.]
 The crisis team catches it too.
 [Black trucks. Men in full protective suits, faceless.]
-Then the Foundation arrives. They do not try to cure anyone. They kill every infected person there, except one.
+Then the Foundation arrives. They do not try to cure anyone. Of everyone who was infected, only one man is left alive.
 [The miner, alone, behind thick glass, looking at his bandaged hand.]
 The man with the cut on his hand. They call him Patient Zero.
 [The mine entrance. A flash. The hillside drops, dust rolls out.]
@@ -139,7 +139,7 @@ Number three used to be a chemical engineer. He had poisoned his wife.
 In the water, his chest grew an organ nobody had ever seen. A chamber, and two tubes. It drank the water, and it kept
 swelling.
 [Guards at the glass. One of them steps back. A shot, off screen. The light flickers.]
-Somebody in the room understood what it was making. And they shot him.
+Somebody in the room understood what it was making. The guards did not wait.
 [The diagram again. Two labels appear: ACETYLENE. OXYGEN.]
 It was full of explosive gas. He was turning into a bomb.
 [The three doors side by side.]
@@ -184,7 +184,7 @@ Everybody in there knows about the bomb. Everybody is afraid. So on the second d
 [Cut-out silhouettes on a wall: claws. A long jaw. Arms that bend twice.]
 One man grows claws, for the door. One woman grows thin enough for the air vent.
 [Soldiers in suits. White flashes under the door. Then nothing moves.]
-The soldiers kill them, one by one. That is easy. You can see them.
+The soldiers stop them, one by one. That is easy. You can see them.
 [Nora, hands over her mouth so nobody hears her cough. A photo of a small girl in her fist.]
 Nora does not want to fight. She does not want to climb. She wants one thing.
 NORA (whispering): I just want to go home. Please. I just want to go home.
