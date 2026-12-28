@@ -1,0 +1,260 @@
+SCP-016 EXPLAINED: THE SENTIENT MICRO-ORGANISM  (long-form episode 16, 16:9, about 9 min)
+DRAFT 1, for approval. Not voiced yet. Only SCP-016, one file.
+
+Format: same as SCP-001 to 015. No Haru. Spuds Oxley - Grandpa narrating. Paper cut-out art, 16:9. Seven chapters on the
+timeline. Ends on the RULE card, then the 15 s end-screen tail.
+Source (CC BY-SA, read on the page today): "SCP-016" by DrClef, SCP Wiki, https://scpwiki.com/scp-016.
+All art is our own.
+
+BUILT ON LONGS_LESSONS.md:
+- The threat is the first sentence and the first shot (rules 1, 2): a man in a flooding cell, and slits opening in his neck.
+- The cold open asks a question that only the last chapter answers, out loud: "By the end of this file, you will know why
+  they are most afraid of the healthy ones." (rule 3). The answer, in Chapter 7: the best way out of a sealed base is not
+  claws or gills. It is to look like you never had it.
+- Cold open about 30 s, short title card (rule 4).
+- Chapter 1 starts with an event: a miner cuts his hand in a coal seam (rule 5).
+- About 9 min (rule 6).
+- Tempo plan as in SCP-013 to 015: cold open and facts faster, reveals at normal speed with long pauses.
+
+WHAT THE FILE SAYS (the parts we use): Object class Keter. Kept in a petri dish in a 5 x 5 x 5 m room, at 0 C or colder. A
+blood-borne pathogen from a mine worker hurt in a deep coal seam; coal dust got into the wound. It infected the rest of the
+mining camp and the CDC crisis team sent to help. The Foundation terminated all affected personnel, took Patient Zero into
+captivity and collapsed the mine. Lives up to 6 hours on hard surfaces and several minutes in air. Incubation 24 hours to 2
+years, depending on how many other people are around. First it looks like a cold; then a small amount of blood in the lungs
+makes it airborne; then the host bleeds out, with blood thrown over 5 m. A survivor goes back to incubation.
+Under high stress it stops spreading and rewrites the host's body: major changes in 24 hours, complete in 2 weeks. Most
+hosts die of it. They get more aggressive. Transformed hosts no longer bleed, but whoever they infect still gets the normal
+disease. Five test subjects (gills; muscle and bone knuckles; the engineer's gas organ; no stress, no change; the silk).
+Outbreak: Code Sigma lockdown, infected terminated by troops in protective suits, on-site nuclear device after 48 hours,
+remaining personnel not evacuated under any circumstances.
+Chapters 1 to 5: only what the file says. Chapters 6 and 7: our story, and the narrator says so.
+
+------------------------------------------------------------------
+00:00  COLD OPEN  (about 30 s)
+------------------------------------------------------------------
+[No black. First frame: a man in an orange jumpsuit up to his chin in black water, in a sealed cell, face pressed to the
+ceiling light. The water closes over him. On his neck, three slits open.]
+
+This man is about to drown. But the disease inside him wants to live.
+[He breathes out. Bubbles come from his neck.]
+It gives him gills.
+[A petri dish in a frozen room. Red threads inside it, very slowly reaching toward the camera.]
+SCP-016 starts like a common cold. But if you are scared enough, it rebuilds your body.
+[A base from above, at night, every door slamming shut, one after another. A steel case with a yellow warning sign.]
+If it gets loose, the Foundation has forty-eight hours to stop it. Then it sets off a nuclear bomb, with its own people
+still inside. Even the healthy ones.
+[A row of people behind glass. All of them look fine.]
+By the end of this file, you will know why they should fear the healthy ones most.
+This is SCP-016.
+
+[Title, 2 s: SCP-016 THE SENTIENT MICRO-ORGANISM]
+
+------------------------------------------------------------------
+00:32  CHAPTER 1: THE MINE
+------------------------------------------------------------------
+[A deep coal tunnel, one lamp. A miner swings a pick. It slips.]
+
+Deep in a coal mine, a man cuts his hand.
+[The hand, close. Black dust in the red line of the cut. Something in the dust uncurls.]
+It is a small cut. Coal dust gets into it, and he keeps working.
+But something was asleep in that coal.
+[The camp at night. A row of huts, lights on. Coughing from one, then the next, then the next.]
+A few days later, he has a cough. A few days after that, so does the whole camp.
+[White vans on a dirt road. Doctors in masks, cases in their hands.]
+The government sends a crisis team, trained for exactly this.
+[The same doctors, inside a tent, coughing.]
+The crisis team catches it too.
+[Black trucks. Men in full protective suits, faceless.]
+Then the Foundation arrives. They do not try to cure anyone. They kill every infected person there, except one.
+[The miner, alone, behind thick glass, looking at his bandaged hand.]
+The man with the cut on his hand. They call him Patient Zero.
+[The mine entrance. A flash. The hillside drops, dust rolls out.]
+And then they blow up the mine.
+
+------------------------------------------------------------------
+01:30  CHAPTER 2: JUST A COLD
+------------------------------------------------------------------
+[A cut-out body on a file page. A red dot in the chest.]
+
+This is what it does when nobody is in danger.
+[A calendar. One day circled. Then the pages fly past: two years.]
+First, it waits. Maybe one day. Maybe two years. The file says it depends on how many other people are nearby.
+[A crowd of paper people, one of them with the red dot. The dot pulses faster.]
+It can tell if you are alone.
+[A tissue. A red nose. Itchy eyes. A cartoon-plain poster: COMMON COLD.]
+Then you get a cold. Itchy eyes. A runny nose. A cough. Aches.
+[The lungs on the file page. A fine red mist in them.]
+Then it puts a little blood in your lungs. Just enough that every cough fills the air with it.
+[A cough in a lift. Red dots hang in the light, then drift toward the others.]
+It can live in the air for minutes. On a door handle, for six hours.
+[The figure on the file page turns red from the head down, like a filling glass. No gore, only the paper colour changing.]
+And in the last stage, the blood comes out. All of it. Hard enough to reach the other side of the room.
+[The figure, white again. The red dot is still there, small, blinking slowly.]
+Most people die there. But if somebody lives, they are not cured.
+It goes back to sleep inside them. And it waits again.
+
+------------------------------------------------------------------
+02:35  CHAPTER 3: WHEN YOU ARE AFRAID
+------------------------------------------------------------------
+[Two doors in a corridor. One says CALM. One says AFRAID. The second one opens by itself.]
+
+[A heart, beating faster. The red threads around it stop, and turn, as if listening.]
+But if you are in terrible danger, SCP-016 stops spreading. It changes its plan.
+[A strand of DNA cut from paper. Small red hands fold it into a new shape.]
+It rewrites the body it is living in, to get out of whatever is killing it.
+[A clock: 24 H. A hand changes shape in silhouette.]
+In one day, the changes are big. In two weeks, you are something else completely.
+[A row of empty beds.]
+Most people do not live through it.
+[An eye, close. The pupil narrows.]
+The ones who do become aggressive. Like rabies, it may want them to bite.
+[The figure from Chapter 2, now standing, clean, no red anywhere. Behind it, people start to cough.]
+And one more thing. Remember this one.
+The people who change stop bleeding. They do not look sick anymore.
+But everyone they infect still gets the full disease.
+
+------------------------------------------------------------------
+03:35  CHAPTER 4: FIVE PEOPLE
+------------------------------------------------------------------
+[A corridor with five numbered cell doors.]
+
+So the Foundation tested it. On five prisoners.
+[Door 1. Water runs in under it.]
+Number one was infected, locked in a room, and the room was slowly filled with water.
+[The man from the cold open, underwater, turning calmly. His arms are fins now. His eyes are closed over.]
+He grew gills. He lived for two more weeks. His arms and legs became fins, he lost his eyes, and he learned to see with
+sound, like a whale.
+[The water drains. The shape on the floor of an empty room. The light goes off.]
+Then they drained the room.
+[Door 2. The same water. A fist hits the steel from inside. A dent.]
+Number two. The same water. But he grew muscle, and thick bone on his knuckles, and he tried to punch his way out through
+a steel door.
+[The dents stop.]
+He drowned.
+[A typed note on the file: SAME SITUATION, TWO DIFFERENT RESPONSES. INTERESTING.]
+A doctor wrote a note. Same situation, two different responses. Interesting.
+[Door 3. A thin man with glasses, very still, water at his waist.]
+Number three used to be a chemical engineer. He had poisoned his wife.
+[His chest, in cutaway like a diagram. A chamber. Two tubes. It swells.]
+In the water, his chest grew an organ nobody had ever seen. A chamber, and two tubes. It drank the water, and it kept
+swelling.
+[Guards at the glass. One of them steps back. A shot, off screen. The light flickers.]
+Somebody in the room understood what it was making. And they shot him.
+[The diagram again. Two labels appear: ACETYLENE. OXYGEN.]
+It was full of explosive gas. He was turning into a bomb.
+[The three doors side by side.]
+One swimmer. One fighter. One engineer. It gave each of them their own way out.
+
+------------------------------------------------------------------
+05:00  CHAPTER 5: THE BOX
+------------------------------------------------------------------
+[Door 4. A man sitting on a clean bed, eyes shut, concentrating. The wall clock ticks.]
+
+Number four was told to think about growing wings. No water, no danger.
+[The bed, empty.]
+Nothing grew. He died of the ordinary disease.
+[A deep mine shaft from above. A clear plastic box hangs over it on one cable. A man inside. A red timer on the outside.]
+Number five was told to think about wings too. But they put him in a clear box, three hundred meters above a mine shaft,
+with a timer on the outside. They told him that at zero, the box would drop.
+[His wrist. The skin lifts. Something thin comes out of it, through an air hole.]
+It did not give him wings.
+[A white thread shoots up, catches the cable, wraps it again and again.]
+A thin tentacle grew out of his wrist, through an air hole, and spun a strong white thread, like a spider. He tied the box
+to the cable.
+[He sits back. He almost smiles. The timer: 00:03.]
+It was a better answer than wings. It had looked at the problem, and solved it.
+[The timer: 00:00. White.]
+But the timer was never for the cable. It was for a bomb.
+
+------------------------------------------------------------------
+06:00  CHAPTER 6: FORTY-EIGHT HOURS
+------------------------------------------------------------------
+[The file page, its edges going dark. The narrator's words on it as typed lines.]
+
+From here on, this is our story. The file gives the rules for an outbreak. We used them.
+[A red light turns in a corridor. Doors slam. A clock starts: 48:00:00.]
+In our story, somebody drops a glass. The lab is sealed, with thirty people inside. The clock starts.
+[Nora, a nurse, 30s, dark hair tied back, sits against a wall with her knees up. She rubs her eyes.]
+One of them is a nurse, Nora. On the first evening, her eyes begin to itch.
+NORA: It's dust. It's only dust.
+[A speaker on the wall.]
+SOLDIER (over the speaker): Nobody comes out. Anyone who shows symptoms, step away from the others.
+[The clock: 31:00:00. In the dark behind her, a man's back splits his shirt. Somebody screams.]
+Everybody in there knows about the bomb. Everybody is afraid. So on the second day, they start to change.
+[Cut-out silhouettes on a wall: claws. A long jaw. Arms that bend twice.]
+One man grows claws, for the door. One woman grows thin enough for the air vent.
+[Soldiers in suits. White flashes under the door. Then nothing moves.]
+The soldiers kill them, one by one. That is easy. You can see them.
+[Nora, hands over her mouth so nobody hears her cough. A photo of a small girl in her fist.]
+Nora does not want to fight. She does not want to climb. She wants one thing.
+NORA (whispering): I just want to go home. Please. I just want to go home.
+[Close: her eye. Behind it, very faintly, the red threads stop. And turn. As if listening.]
+
+------------------------------------------------------------------
+07:05  CHAPTER 7: THE HEALTHY ONE
+------------------------------------------------------------------
+[Morning light through a small window. Nora wakes up. She breathes in. Her nose is clear.]
+
+On the last morning, Nora wakes up, and her cold is gone.
+[Soldiers in suits stand over her. A lamp on her eyes. A needle.]
+They check her eyes. They check her lungs. They take her blood, twice.
+SOLDIER: She's clean.
+[The clock stops: 02:14:00.]
+Every infected person is dead. The clock stops with two hours left. The bomb is never used.
+[A long quarantine: a calendar, four weeks crossed off. Nora waves through glass, smiling.]
+They watch her for a month. She never coughs once. So they let her go home.
+[Nora at her front door. A small girl runs to her. They hug.]
+Now think about the prisoners. It gave the first one gills. It gave the engineer a bomb.
+[The hug, slowly closer, on Nora's calm face over the girl's shoulder.]
+What would it give to somebody who only needs to walk out of the door?
+[Hold. Nora's eyes. In the black of the pupil, a thread of red uncurls.]
+It would make her look healthy.
+[The row of people behind glass from the cold open. All of them look fine.]
+That is why nobody is allowed to leave. Claws can be shot. Gills can be drained. But the best way out of a locked room is a
+clean test, and a normal face.
+[A kitchen, breakfast. The girl rubs her eyes. A tissue box on the table.]
+Two days later, the little girl has a cold.
+GIRL: Mama? My eyes are itchy.
+[Nora puts a hand on her forehead. She is smiling. She has been smiling the whole time.]
+NORA: It's only dust, sweetheart. It's only dust.
+
+------------------------------------------------------------------
+08:15  END
+------------------------------------------------------------------
+[The frozen room. The petri dish. The red threads, still.]
+
+Nora is ours. The file never says that anybody got out.
+What it does say is that the ones who change stop looking sick, that they still spread it, and that if there is an outbreak,
+nobody will be evacuated, under any circumstances.
+[The threads turn toward the camera.]
+Now you know why.
+
+[Black. RULE 016: NEVER CORNER IT.]
+
+------------------------------------------------------------------
+08:35  END SCREEN TAIL  (15 s)
+------------------------------------------------------------------
+[The dark file page, empty in the top corners (the end screen boxes go there). The RULE card fades down small at the
+bottom. A slow camera drift. Very faint: one small sneeze, far off. Then silence.]
+
+The next file is already open.
+
+[Hold 13 s with no more narration, for the end screen: next episode top left, Subscribe top right.]
+
+------------------------------------------------------------------
+NOTES FOR THE USER
+------------------------------------------------------------------
+- This file is richer than SCP-013 to 015: it has a real test log. So the file carries the video until 6:00 and our story
+  is only the last third. The narrator says it's ours at the start of Ch 6 and again in the END.
+- Our story adds: the dropped glass, the thirty people, Nora, her daughter, and the idea that it could make somebody look
+  healthy. The base for it is in the file: changed hosts no longer show the bleeding but still infect others, and nobody
+  is evacuated. The file gives no reason for the no-evacuation rule; the reason is ours.
+- Two small touches are our reading, not the file's words: "It can tell if you are alone" (the file: the waiting time
+  depends on how many other hosts are around) and "It had looked at the problem" (the file only lists what grew).
+- Blood is told, not shown: a paper figure changes colour. This keeps the video away from an age limit. We also leave out
+  the file's list of where the blood comes from.
+- New voices: NORA (4 lines, 30s, tired and gentle, must sound a little too calm at the end), a SOLDIER (2 lines, through a
+  mask) and the GIRL (1 line). I make samples and you pick. James (the leader in SCP-015) could do the soldier.
+- Rule card: "RULE 016: NEVER CORNER IT."
+- Title ideas for later: "SCP-016: The Disease That Rebuilds You When You're Scared (SCP Explained)" /
+  "SCP-016: It Starts Like a Cold. Then It Gives You Gills (SCP Explained)".
