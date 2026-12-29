@@ -1,0 +1,124 @@
+SCP-016 THE SENTIENT MICRO-ORGANISM: shot list (start, shot, length in seconds)
+
+   0.00  A01     3.22  a man up to his chin in black water, his face at the light. it closes over him
+   3.22  A02     3.89  on his neck, slits open
+   7.11  A03     2.14  it gives him gills
+   9.25  A04     3.42  a dish in a frozen room
+  12.67  A05     1.86  the threads reach
+  14.53  A06     2.22  it rebuilds the body
+  16.75  A07     3.62  forty-eight hours; every door slams shut
+  20.37  A08     1.96  a nuclear bomb
+  22.33  A09     2.60  with its own people still inside
+  24.93  A10     1.77  even the healthy ones
+  26.70  A11     4.88  by the end you will know why
+  31.58  A12     3.90  the title stamp; object class Keter
+  35.48  CH1     2.45  chapter card: THE MINE
+  37.93  B01     3.70  a miner swings a pick, and it slips
+  41.63  B02     4.58  a small cut; coal dust gets into it
+  46.21  B03     3.31  something was asleep in that coal
+  49.52  B04     6.63  one hut coughs, then all of them
+  56.15  B05     4.99  the government sends a crisis team
+  61.14  B06     2.71  the crisis team catches it too
+  63.85  B07     2.28  then the Foundation arrives
+  66.13  B08     2.56  they do not try to cure anyone
+  68.69  B09     5.45  the lights go out, one is left
+  74.14  B10     5.97  Patient Zero
+  80.11  B11     2.61  and then they blow up the mine
+  82.72  CH2     3.20  chapter card: JUST A COLD
+  85.92  C01     2.92  what it does when nobody is in danger
+  88.84  C02     4.90  maybe one day. maybe two years
+  93.74  C03     4.20  it depends on how many people are nearby
+  97.94  C04     2.83  it can tell if you are alone
+ 100.77  C05     1.52  it is just a cold
+ 102.29  C06     4.87  itchy eyes, a runny nose, a cough, aches
+ 107.16  C07     2.74  a little blood in the lungs
+ 109.90  C08     5.48  every cough fills the air; it hangs there for minutes
+ 115.38  C09     4.30  on a door handle, for six hours
+ 119.68  C10     7.86  the last stage: the paper turns red from the head down
+ 127.54  C11     6.04  most die there; if somebody lives, the dot is still there
+ 133.58  C12     5.09  it waits again
+ 138.67  CH3     3.20  chapter card: WHEN YOU ARE AFRAID
+ 141.87  D01     1.94  the door marked AFRAID opens by itself
+ 143.81  D02     4.82  SCP-016 stops spreading
+ 148.63  D03     2.54  and turns, as if listening
+ 151.17  D04     2.42  it rewrites the body it is living in
+ 153.59  D05     2.99  to get out of whatever is killing it
+ 156.58  D06     6.87  the hand keeps changing: 24 hours, then 2 weeks
+ 163.45  D07     3.19  most do not live through it
+ 166.64  D08     2.70  the pupil narrows: aggressive
+ 169.34  D09     3.84  like rabies
+ 173.18  D10     3.78  remember this one
+ 176.96  D11     6.60  the red drains out of the figure
+ 183.56  D12     4.86  but everyone they infect gets the full disease
+ 188.42  CH4     3.20  chapter card: FIVE PEOPLE
+ 191.62  E01     4.27  five prisoners, five doors
+ 195.89  E02     3.66  number one, locked in a room
+ 199.55  E03     4.25  the room slowly fills
+ 203.80  E04     3.72  he grew gills
+ 207.52  E05     8.31  fins; no eyes; he sees with sound
+ 215.83  E06     2.88  they drained the room. the light goes off
+ 218.71  E07     6.65  number two stands in the same water
+ 225.36  E08     4.42  he tried to punch through a steel door
+ 229.78  E09     1.99  he drowned
+ 231.77  E10     7.54  the note: same situation, two different responses
+ 239.31  E11     5.14  number three, very still
+ 244.45  E12    10.80  the swelling: a chamber with two tubes
+ 255.25  E13     6.45  somebody understood. the guards did not wait
+ 261.70  E14     6.90  acetylene. oxygen. he was turning into a bomb
+ 268.60  E15     8.85  its own way out
+ 277.45  CH5     3.20  chapter card: THE BOX
+ 280.65  F01     6.57  number four thought about wings
+ 287.22  F02     4.01  nothing grew
+ 291.23  F03     3.98  the prisoner in the hanging box
+ 295.21  F04     7.18  the box hangs over a three hundred meter shaft
+ 302.39  F05     3.91  at zero, the box would drop
+ 306.30  F06     5.91  a thin tentacle grows out of his wrist and through the air hole
+ 312.21  F07     6.47  he ties the box to the cable
+ 318.68  F08     6.67  it had looked at the problem, and solved it
+ 325.35  F09     6.60  it was for a bomb
+ 331.95  CH6     2.95  chapter card: FORTY-EIGHT HOURS
+ 334.90  G01     3.36  our story
+ 338.26  G02     4.29  the outbreak rules appear one by one
+ 342.55  G03     2.98  somebody drops a glass
+ 345.53  G04     5.44  sealed; thirty people; the clock starts
+ 350.97  G05     3.82  Nora the nurse sits in the red light
+ 354.79  G06     2.42  her eyes begin to itch
+ 357.21  G07     3.53  it's only dust
+ 360.74  G08     6.81  the voice from the speaker
+ 367.55  G09     4.80  thirty-one hours left, everybody is afraid
+ 372.35  G10     2.95  they start to change
+ 375.30  G11     3.00  claws, for the door
+ 378.30  G12     4.22  thin enough for the vent
+ 382.52  G13     2.98  the soldiers stop them, one by one
+ 385.50  G14     3.31  that is easy. you can see them
+ 388.81  G15     4.70  she coughs into her hands and fights it
+ 393.51  G16     2.86  she wants one thing
+ 396.37  G17     2.83  I just want to go home
+ 399.20  G18     3.53  the threads stop, and turn
+ 402.73  CH7     2.70  chapter card: THE HEALTHY ONE
+ 405.43  H01     4.69  her cold is gone
+ 410.12  H02     3.42  they check her eyes, her lungs
+ 413.54  H03     2.76  they take her blood, twice
+ 416.30  H04     2.08  she's clean
+ 418.38  H05     8.70  the clock stops with two hours left
+ 427.08  H06     1.74  they watch her for a month
+ 428.82  H07     1.86  she never coughs once
+ 430.68  H08     3.24  so they let her go home
+ 433.92  H09     8.85  now think about the prisoners
+ 442.77  H10     5.79  somebody who only needs to walk out of the door
+ 448.56  H11     3.20  it would make her look healthy
+ 451.76  H12     3.45  that is why nobody is allowed to leave
+ 455.21  H13     1.70  claws get you shot
+ 456.91  H14     2.52  gills can be drained
+ 459.43  H15     7.56  a clean test, and a normal face
+ 466.99  H16     4.33  the little girl has a cold
+ 471.32  H17     3.26  Mama? my eyes are itchy
+ 474.58  H18     2.72  it's only dust, sweetheart
+ 477.30  H19     4.27  she has been smiling the whole time
+ 481.57  I01     5.60  a dish in a frozen room
+ 487.17  I02     7.22  they stop bleeding, they still spread it
+ 494.39  I03     7.62  every door shuts: nobody is evacuated
+ 502.01  I04     2.77  now you know why
+ 504.78  BLK     0.40  black
+ 505.18  RULE    2.80  rule 016: never corner it
+ 507.98  TAIL   16.52  the end screen: a dark page, corners empty, the rule small at the bottom
