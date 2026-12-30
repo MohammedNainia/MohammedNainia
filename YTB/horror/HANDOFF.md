@@ -211,11 +211,12 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   at it if "most recent upload" doesn't, and give the new long the same end screen.
 - SCP-015 long PUBLISHED 2026-12-28: "SCP-015: These Pipes Grow When Nobody Is Watching (SCP Explained)",
   https://www.youtube.com/watch?v=4B5DJTaungQ. Thumbnail: Creation of Adam, "DON'T TOUCH THE PIPES". Not for kids, AI label on, in the
-  playlist. End screen starts at 8:07 (after the rule card), video box "best for viewer": point it at SCP-016 when that is out.
+  playlist. End screen starts at 8:07 (after the rule card), video box: SCP-016.
   SCP-014's end screen points at SCP-015. When importing an end screen, move its start to after the rule card (import defaults to the last 20 s).
 - SCP-016 long PUBLISHED 2026-12-30: "SCP-016: The Disease That Knows When You're Afraid (SCP Explained)",
   https://www.youtube.com/watch?v=0XxqSNulrf8 (folder scp016_long; thumbnail: Mona Lisa, "SHE FEELS FINE", thumb.py).
-  Studio steps still TO DO: AI use Yes, playlist, end screen (start just after the rule card, about 8:28), and point SCP-015's end screen at SCP-016.
+  Not for kids, AI label on, in the playlist. End screen starts at 8:28 (after the rule card), video box "best for viewer": point it at
+  SCP-017 when that is out. SCP-015's end screen points at SCP-016.
 - Shorts Related video (2026-12-16): SCP-008 Short > SCP-003 long, SCP-006 Short > SCP-006 long, SCP-007 Short > SCP-007 long.
   Every new SCP Short gets its Related video set to the matching long.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
