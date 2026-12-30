@@ -36,7 +36,7 @@ SQUEEZE, BODYSQ, CHARSQ = SQ(0.3), SQ(0.35), SQ(0.6)
 RADIO = 'highpass=f=350,lowpass=f=3000,acompressor=threshold=-20dB:ratio=4,volume=1.3'   # c6i1: her radio
 LIM = 'alimiter=limit=0.85:level=disabled'
 # levels: the narrator's takes sit at -17 LUFS, the characters just under him
-FX = dict(c5t1='volume=5dB,' + LIM, c6i1=RADIO + ',volume=-1dB,' + LIM, c7i1='volume=-2dB', c7i4='volume=-2dB')
+FX = dict(c5t1='volume=5dB,' + LIM, c6i1=RADIO + ',volume=6.5dB,' + LIM, c7i1='volume=-2dB', c7i4='volume=-2dB')
 TRIM = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
         'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse')
 
