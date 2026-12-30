@@ -1,0 +1,115 @@
+SCP-017 SHADOW PERSON: shot list (start, shot, length in seconds)
+
+   0.00  A01     3.50  a man in a silver suit changes a lamp; behind him, in the box, a small black shape
+   3.50  A02     2.32  one step to the left: his shadow slides over the glass
+   5.82  A03     3.42  it leaps. three fast frames. white
+   9.24  A04     3.28  the ladder, the lamp on the floor; the shape back in its box
+  12.52  A05     5.24  it looks like a small child made of smoke
+  17.76  A06     3.92  a shadow falls across the glass, and it turns its head
+  21.68  A07     3.04  surrounded by light
+  24.72  A08     3.96  those lights can never go out
+  28.68  A09     3.06  and it is not to save the people in that building
+  31.74  A10     3.71  the title stamp, and the class: KETER
+  35.45  CH1     2.45  chapter card: ONE LAMP
+  37.90  B01     4.04  one small light turns red
+  41.94  B02     2.10  a lamp has burned out
+  44.04  B03     3.40  hands check the dials: generator 1, generator 2
+  47.44  B04     3.14  the red phone, at once
+  50.58  B05     2.08  somebody has to go in
+  52.66  B06     5.89  a suit like a mirror cut into the shape of a person
+  58.55  B07     2.08  at the steel door, one warning
+  60.63  B08     4.37  never step in front of a lamp that still works
+  65.00  B09     4.60  the door opens. white
+  69.60  B10     2.33  sideways, along the wall
+  71.93  B11     7.50  from above: a tiny figure goes round the edge
+  79.43  B12     2.59  the new lamp clicks on; the head turns back
+  82.02  CH2     3.20  chapter card: THE CHILD
+  85.22  C01     6.90  the outline and the ruler: 80 cm
+  92.12  C02     5.03  it fills with smoke
+  97.15  C03     4.73  no eyes. no mouth
+ 101.88  C04     4.64  a lens to the glass: only more smoke
+ 106.52  C05     5.14  wrapped around what?
+ 111.66  C06     6.17  layers of black paper peel away. under each one is another
+ 117.83  C07     5.87  the file line, typed
+ 123.70  CH3     3.20  chapter card: WHAT IT DOES
+ 126.90  D01     4.29  in the light, nothing at all
+ 131.19  D02     3.04  a pencil on a string; its shadow slides down the glass
+ 134.23  D03     3.24  three fast frames: it leaps, it closes, the string is empty
+ 137.47  D04     4.09  not the shadow: the thing that made it
+ 141.56  D05     4.34  the cloth folds round a chair, corner by corner
+ 145.90  D06     4.33  for a moment, it is as big as whatever it caught
+ 150.23  D07     3.90  and it shrinks, back to a child's size
+ 154.13  D08     6.91  no pieces. no dust
+ 161.04  D09     7.52  pencil, chair, man, truck, and a question mark
+ 168.56  D10     1.24  remember that
+ 169.80  CH4     3.20  chapter card: THE BOX OF LIGHT
+ 173.00  E01     4.30  how do you lock up something that eats whatever blocks the light?
+ 177.30  E02     3.30  you make sure that nothing does
+ 180.60  E03     9.26  the cage
+ 189.86  E04    10.05  lamps on every side, all pointing at the cage
+ 199.91  E05     4.37  never a dark side
+ 204.28  E06     5.14  one lamp: a shadow
+ 209.42  E07     4.89  lamps all around: no shadow
+ 214.31  E08     3.20  there are generators
+ 217.51  E09     4.18  somebody watches them, all the time
+ 221.69  E10     7.68  the file: Keter
+ 229.37  E11     6.56  a small concrete cube
+ 235.93  E12     2.96  the file never says that it tried to leave
+ 238.89  E13     4.33  so why are they this afraid of a power cut?
+ 243.22  CH5     2.70  chapter card: THE LONG SHADOW
+ 245.92  F01     2.68  the file never says where they found it
+ 248.60  F02     4.93  stamp: OUR STORY
+ 253.53  F03     5.24  a weather station near the top of the world, 78 degrees north
+ 258.77  F04     7.97  the sun never sets. it goes round the sky in a circle
+ 266.74  F05     4.04  two people: Ingrid, and Tomas
+ 270.78  F06     2.94  Tomas looks out of the window
+ 273.72  F07     4.17  through the window: a child, out there
+ 277.89  F08     3.14  he takes a blanket, and he runs
+ 281.03  F09     2.60  the sun is low behind him
+ 283.63  F10     3.53  his shadow gets there first
+ 287.16  F11     4.36  his footprints. they go halfway
+ 291.52  F12     2.39  then they stop
+ 293.91  F13     4.58  she stays in the doorway
+ 298.49  F14     6.38  the hut has a long shadow too. it stops a few steps short
+ 304.87  CH6     3.20  chapter card: THE CLOCK HAND
+ 308.07  G01     3.48  it stands there, and it does not move
+ 311.55  G02    11.08  the shadow of the radio mast goes round, like the hand of a clock
+ 322.63  G03     3.27  closer to the child
+ 325.90  G04     3.24  twenty metres of steel, gone
+ 329.14  G05     3.24  four clean holes
+ 332.38  G06     2.84  and now she understands it
+ 335.22  G07     3.62  every night, the sun sinks a little lower
+ 338.84  G08     4.02  every night, the shadows get a little longer
+ 342.86  G09     4.70  tomorrow, it will be long enough
+ 347.56  G10     3.23  and she is inside it
+ 350.79  G11     5.66  out on the ice, with a radio, her shadow pointing away
+ 356.45  G12     2.50  behind her, the cloth opens as wide as a house, and folds
+ 358.95  G13     2.70  when the helicopters come, there is no station
+ 361.65  G14     4.44  one woman on the ice, turning slowly with the sun
+ 366.09  G15     5.18  men in silver suits put lamps around it
+ 371.27  G16     4.22  from above: a full ring of light. for the first time, everybody feels safe
+ 375.49  CH7     2.90  chapter card: THE BIGGEST SHADOW
+ 378.39  H01     2.90  a doctor writes down everything she saw
+ 381.29  H02     3.42  the mast. the hut. Tomas
+ 384.71  H03     6.12  one question. how long until you take it away?
+ 390.83  H04     4.40  two weeks, maybe
+ 395.23  H05     2.44  you have eleven days: the sun is touching the hills
+ 397.67  H06     1.85  until what?
+ 399.52  H07     3.11  until the first night
+ 402.63  H08     5.13  her hand, and its shadow on the paper
+ 407.76  H09     3.99  what do you think night is? his smile goes
+ 411.75  H10     5.82  night is not the sky going dark. the sun is still shining
+ 417.57  H11     3.48  there is just something in the way
+ 421.05  H12     6.24  night is the shadow of the Earth
+ 427.29  H13     5.94  the dark edge crosses the ice, toward the ring
+ 433.23  H14     4.16  it jumps at the thing that made it
+ 437.39  H15     5.89  it never found a limit. we only hope that there is one
+ 443.28  H16     5.94  one turns red. a hand is already on the phone
+ 449.22  H17     3.20  they are not guarding the people in that building
+ 452.42  H18     6.69  they are guarding everything it stands on
+ 459.11  I01     6.72  the white room, from far above
+ 465.83  I02     7.57  in the light, from every angle, all the time
+ 473.40  I03     3.88  one flickers, and holds
+ 477.28  BLK     0.70  black
+ 477.98  RULE    2.60  the rule: NEVER LET A SHADOW TOUCH IT.
+ 480.58  TAIL   16.92  end screen: a dark page, the corners empty
