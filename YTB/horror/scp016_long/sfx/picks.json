@@ -1,0 +1,442 @@
+{
+ "cough_m": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_f5a2f3258a.mp3",
+  "https://pixabay.com/sound-effects/people-man-cough-91622/",
+  "man cough by freesound_community"
+ ],
+ "cough_m2": [
+  "https://cdn.pixabay.com/download/audio/2022/03/24/audio_81bb071e7f.mp3",
+  "https://pixabay.com/sound-effects/people-man-coughing-cough-101979/",
+  "Man Coughing Cough by freesound_community"
+ ],
+ "cough_m3": [
+  "https://cdn.pixabay.com/download/audio/2022/03/19/audio_e59e3f0b23.mp3",
+  "https://pixabay.com/sound-effects/people-cough-man-95610/",
+  "Cough Man by freesound_community"
+ ],
+ "cough_f": [
+  "https://cdn.pixabay.com/download/audio/2022/03/26/audio_f39d5be805.mp3",
+  "https://pixabay.com/sound-effects/people-woman-cough-107517/",
+  "woman cough by freesound_community"
+ ],
+ "cough_f2": [
+  "https://cdn.pixabay.com/download/audio/2024/11/28/audio_53e231f7c7.mp3",
+  "https://pixabay.com/sound-effects/people-single-cough-woman-269716/",
+  "single cough woman by FreeEverythingxx"
+ ],
+ "cough_many": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_bfa9427853.mp3",
+  "https://pixabay.com/sound-effects/people-coughing-82093/",
+  "Coughing by freesound_community"
+ ],
+ "sneeze": [
+  "https://cdn.pixabay.com/download/audio/2025/05/29/audio_5dc138b37f.mp3",
+  "https://pixabay.com/sound-effects/people-sneeze-sfx-351566/",
+  "Sneeze SFX by DRAGON-STUDIO"
+ ],
+ "sneeze2": [
+  "https://cdn.pixabay.com/download/audio/2025/09/03/audio_8b0cc70626.mp3",
+  "https://pixabay.com/sound-effects/people-female-sneeze-399203/",
+  "Female Sneeze by u_quur7tvo6p"
+ ],
+ "pickaxe": [
+  "https://cdn.pixabay.com/download/audio/2025/04/28/audio_4aeebc6e8a.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-pickaxe-blow-333695/",
+  "Pickaxe Blow by CreatorsHome"
+ ],
+ "sonar": [
+  "https://cdn.pixabay.com/download/audio/2022/03/19/audio_2542614b50.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-sonar-ping-95840/",
+  "Sonar Ping by freesound_community"
+ ],
+ "drain": [
+  "https://cdn.pixabay.com/download/audio/2023/11/17/audio_7a834caf1c.mp3",
+  "https://pixabay.com/sound-effects/household-water-goes-down-the-drain-176707/",
+  "Water goes down the drain by 40727898"
+ ],
+ "page": [
+  "https://cdn.pixabay.com/download/audio/2025/05/05/audio_ca4220361e.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-turn-a-page-336933/",
+  "Turn a Page by CreatorsHome"
+ ],
+ "timer": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_308ab52b30.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-analog-timer-74998/",
+  "Analog Timer by freesound_community"
+ ],
+ "truck": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_3fcab4306d.mp3",
+  "https://pixabay.com/sound-effects/city-truck-passing-2-27104/",
+  "TRUCK (PASSING) - 2 by freesound_community"
+ ],
+ "panic": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_d29f9b4e6f.mp3",
+  "https://pixabay.com/sound-effects/people-029586-crowd-in-panic-66480/",
+  "029586_Crowd in panic by freesound_community"
+ ],
+ "fill": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_03d596ca6a.mp3",
+  "https://pixabay.com/sound-effects/household-filling-bathtub-with-water-70449/",
+  "Filling Bathtub with Water by freesound_community"
+ ],
+ "gasp": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_7423ff42df.mp3",
+  "https://pixabay.com/sound-effects/people-gasp-male-6780/",
+  "Gasp Male by freesound_community"
+ ],
+ "alarm": [
+  "https://cdn.pixabay.com/download/audio/2022/03/24/audio_0f02cf58f0.mp3",
+  "https://pixabay.com/sound-effects/city-facility-siren-loopable-100687/",
+  "Facility Siren (Loopable) by freesound_community"
+ ],
+ "amb_drone": [
+  "https://cdn.pixabay.com/download/audio/2026/02/10/audio_3309cf5b66.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-deep-haunting-drone-482880/",
+  "Deep Haunting Drone by DRAGON-STUDIO"
+ ],
+ "amb_facility": [
+  "https://cdn.pixabay.com/download/audio/2026/02/10/audio_95e066195d.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-creepy-industrial-hum-482882/",
+  "Creepy Industrial Hum by DRAGON-STUDIO"
+ ],
+ "amb_room": [
+  "https://cdn.pixabay.com/download/audio/2023/02/13/audio_b3a678ca3f.mp3",
+  "https://pixabay.com/sound-effects/household-the-ambience-room-tone-139064/",
+  "The Ambience Room Tone by SoundsForYou"
+ ],
+ "boom": [
+  "https://cdn.pixabay.com/download/audio/2025/10/10/audio_4146617901.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-cinematic-boom-01-414572/",
+  "Cinematic Boom 01 by DRAGON-STUDIO"
+ ],
+ "chains": [
+  "https://cdn.pixabay.com/download/audio/2025/07/04/audio_7ba531e42d.mp3",
+  "https://pixabay.com/sound-effects/horror-chain-rattling-prison-370007/",
+  "chain rattling (Prison) by TanwerAman"
+ ],
+ "choir": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_2a0dbeb976.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-dark-choir-01-87395/",
+  "Dark Choir 01 by freesound_community"
+ ],
+ "clock": [
+  "https://cdn.pixabay.com/download/audio/2025/06/10/audio_63b6707ae6.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-slow-cinematic-clock-ticking-357979/",
+  "Slow Cinematic Clock Ticking by DRAGON-STUDIO"
+ ],
+ "explosion": [
+  "https://cdn.pixabay.com/download/audio/2026/03/02/audio_9cba2fdf07.mp3",
+  "https://pixabay.com/sound-effects/horror-explosion-with-debris-494320/",
+  "Explosion with Debris by DRAGON-STUDIO"
+ ],
+ "eye_wet": [
+  "https://cdn.pixabay.com/download/audio/2025/10/24/audio_65954cdfab.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-wet-squelch-425547/",
+  "Wet Squelch by Wolff-SFX"
+ ],
+ "gunshot_far": [
+  "https://cdn.pixabay.com/download/audio/2026/11/03/audio_8aa534df37.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-distant-gunshots-631485/",
+  "Distant Gunshots by DRAGON-STUDIO"
+ ],
+ "heartbeat": [
+  "https://cdn.pixabay.com/download/audio/2025/07/09/audio_f722e59523.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-heartbeat-sound-372448/",
+  "Heartbeat Sound by DRAGON-STUDIO"
+ ],
+ "hit_whoosh": [
+  "https://cdn.pixabay.com/download/audio/2025/12/21/audio_676c3953e6.mp3",
+  "https://pixabay.com/sound-effects/boom-swoosh-impact-454860/",
+  "Boom Swoosh Impact by Universfield"
+ ],
+ "lights_off": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_128a0000f5.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-power-down-7103/",
+  "Power Down by freesound_community"
+ ],
+ "marker": [
+  "https://cdn.pixabay.com/download/audio/2022/01/18/audio_53e7fa38bb.mp3",
+  "https://pixabay.com/sound-effects/household-marker-lineswav-14823/",
+  "Marker Lines.WAV by freesound_community"
+ ],
+ "paper": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_84ed283853.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-sliding-hard-folder-80106/",
+  "Sliding Hard Folder by freesound_community"
+ ],
+ "photo": [
+  "https://cdn.pixabay.com/download/audio/2021/08/04/audio_c61ad10486.mp3",
+  "https://pixabay.com/sound-effects/technology-camera-shutter-6305/",
+  "Camera Shutter by freesound_community"
+ ],
+ "quill": [
+  "https://cdn.pixabay.com/download/audio/2022/03/13/audio_4541c6d7c8.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-quill-pen-writing-on-hard-paper-various-speed-57020/",
+  "Quill pen writing on hard paper various speed by freesound_community"
+ ],
+ "stamp": [
+  "https://cdn.pixabay.com/download/audio/2022/03/10/audio_c082c74781.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-traditional-stamp-44189/",
+  "traditional stamp by freesound_community"
+ ],
+ "static": [
+  "https://cdn.pixabay.com/download/audio/2025/04/06/audio_7ad9983b3e.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-radio-static-323621/",
+  "Radio Static by DRAGON-STUDIO"
+ ],
+ "whisper": [
+  "https://cdn.pixabay.com/download/audio/2026/01/24/audio_bc9df40b3c.mp3",
+  "https://pixabay.com/sound-effects/horror-creepy-whisper-472369/",
+  "Creepy Whisper by DRAGON-STUDIO"
+ ],
+ "blast_door": [
+  "https://cdn.pixabay.com/download/audio/2025/04/13/audio_e0daaf845f.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-closing-large-metal-door-001-326819/",
+  "Closing large metal door-001 by AudioPapkin"
+ ],
+ "creak_metal": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_e56c8e0382.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-creaking-metal-28486/",
+  "Creaking Metal by freesound_community"
+ ],
+ "crickets": [
+  "https://cdn.pixabay.com/download/audio/2025/07/14/audio_8714bc189b.mp3",
+  "https://pixabay.com/sound-effects/nature-night-atmosphere-with-crickets-374652/",
+  "Night atmosphere with crickets by Schorsch1964"
+ ],
+ "door_slam": [
+  "https://cdn.pixabay.com/download/audio/2023/10/18/audio_9d4fe9be46.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-metal-door-slam-172172/",
+  "Metal Door Slam by SoundReality"
+ ],
+ "flesh": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_aec3e8adf8.mp3",
+  "https://pixabay.com/sound-effects/household-guts-and-entrails-22266/",
+  "guts_and_entrails by freesound_community"
+ ],
+ "glass": [
+  "https://cdn.pixabay.com/download/audio/2026/03/17/audio_2bb3b8a3fa.mp3",
+  "https://pixabay.com/sound-effects/household-glass-breaking-504033/",
+  "Glass Breaking by DRAGON-STUDIO"
+ ],
+ "rock_crack": [
+  "https://cdn.pixabay.com/download/audio/2025/07/23/audio_757dc769bf.mp3",
+  "https://pixabay.com/sound-effects/nature-earthquake-rumble-amp-cracking-379298/",
+  "Earthquake Rumble & Cracking by TheMediaGuy"
+ ],
+ "run_concrete": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_b708dfc7a4.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-concrete-footsteps-6752/",
+  "Concrete Footsteps by freesound_community"
+ ],
+ "squish": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_c1b8b2449b.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-wet-squish-1-79324/",
+  "wet squish 1 by freesound_community"
+ ],
+ "wheel": [
+  "https://cdn.pixabay.com/download/audio/2026/03/30/audio_5fa568400e.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-groaning-metal-511322/",
+  "Groaning Metal by DRAGON-STUDIO"
+ ],
+ "whoosh": [
+  "https://cdn.pixabay.com/download/audio/2025/07/18/audio_f5a010a2d7.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-whoosh-cinematic-376875/",
+  "Whoosh Cinematic by DRAGON-STUDIO"
+ ],
+ "wind": [
+  "https://cdn.pixabay.com/download/audio/2025/10/27/audio_db2153bb2a.mp3",
+  "https://pixabay.com/sound-effects/nature-quiet-evening-wind-426731/",
+  "Quiet Evening Wind by dbsound"
+ ],
+ "gen_hum": [
+  "https://cdn.pixabay.com/download/audio/2025/08/12/audio_a26d711df6.mp3",
+  "https://pixabay.com/sound-effects/technology-electric-generators-loopable-388827/",
+  "Electric generators LOOPABLE by FreeSoundFX"
+ ],
+ "breaker": [
+  "https://cdn.pixabay.com/download/audio/2022/03/10/audio_6c0375fa3e.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-breaker-switch-45684/",
+  "Breaker Switch by freesound_community"
+ ],
+ "lever": [
+  "https://cdn.pixabay.com/download/audio/2025/08/08/audio_74c5d5efeb.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-large-lever-pushed-amp-pulled-moving-the-lever-386435/",
+  "Large Lever Pushed & Pulled by Lesiakower"
+ ],
+ "crawl": [
+  "https://cdn.pixabay.com/download/audio/2025/12/16/audio_31c4e08ab3.mp3",
+  "https://pixabay.com/sound-effects/medium-bug-crawling-quickly-sound-effect-449530/",
+  "Medium Bug Crawling Quickly Sound Effect by u_xu8o84gxds"
+ ],
+ "crawl2": [
+  "https://cdn.pixabay.com/download/audio/2022/01/18/audio_83f837894a.mp3",
+  "https://pixabay.com/sound-effects/nature-bs-swarm-of-roacheswav-14442/",
+  "BS _Swarm of roaches.wav by freesound_community"
+ ],
+ "pulse": [
+  "https://cdn.pixabay.com/download/audio/2024/04/07/audio_ffb78672f1.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-sci-fi-sound-effect-designed-circuits-hum-24-200825/",
+  "Sci-Fi Sound Effect - Designed Circuits - Hum 24 by GregorQuendel"
+ ],
+ "birds": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_31e350625e.mp3",
+  "https://pixabay.com/sound-effects/nature-summer-mid-morning-birds-dove-robin-goldfinch-notl-190705-25866/",
+  "Summer mid morning birds dove robin goldfinch NOTL 190705 by freesound_community"
+ ],
+ "breath": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_b92b3e583c.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-monster-breathing-67456/",
+  "Monster breathing by freesound_community"
+ ],
+ "dark_wind": [
+  "https://cdn.pixabay.com/download/audio/2026/08/31/audio_7a52818171.mp3",
+  "https://pixabay.com/sound-effects/horror-darkness-wind-594962/",
+  "Darkness Wind by SoundReality"
+ ],
+ "door_creak": [
+  "https://cdn.pixabay.com/download/audio/2026/01/24/audio_3c0d38c9c5.mp3",
+  "https://pixabay.com/sound-effects/household-creaky-old-door-472357/",
+  "Creaky Old Door by DRAGON-STUDIO"
+ ],
+ "door_creak2": [
+  "https://cdn.pixabay.com/download/audio/2025/09/09/audio_97b70d825d.mp3",
+  "https://pixabay.com/sound-effects/household-old-wooden-door-402153/",
+  "Old Wooden Door by Universfield"
+ ],
+ "keys_jingle": [
+  "https://cdn.pixabay.com/download/audio/2024/04/02/audio_1d1c2b3351.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-keys-jingling-199749/",
+  "Keys Jingling by VoiceBosch"
+ ],
+ "lamp_buzz": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_c101708936.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-factory-fluorescent-light-buzz-6871/",
+  "Factory Fluorescent light buzz by freesound_community"
+ ],
+ "rain": [
+  "https://cdn.pixabay.com/download/audio/2024/01/25/audio_b05a8ceddc.mp3",
+  "https://pixabay.com/sound-effects/nature-rain-sound-188158/",
+  "Rain sound by boons_freak"
+ ],
+ "switch_off": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_a3f32dd4f9.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-light-switch-off-86314/",
+  "Light Switch Off by freesound_community"
+ ],
+ "gunshot": [
+  "https://cdn.pixabay.com/download/audio/2026/03/30/audio_a36d571bca.mp3",
+  "https://pixabay.com/sound-effects/horror-gunshot-511311/",
+  "Gunshot by DRAGON-STUDIO"
+ ],
+ "padlock": [
+  "https://cdn.pixabay.com/download/audio/2021/09/17/audio_06014415fb.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-unlock-padlock-deadbolt-on-door-001-8441/",
+  "Unlock Padlock Deadbolt On Door 001 by EdR"
+ ],
+ "steps": [
+  "https://cdn.pixabay.com/download/audio/2021/08/04/audio_ce285cbeb9.mp3?filename=freesound_community-indoor-footsteps-6385.mp3",
+  "/sound-effects/household-indoor-footsteps-6385/",
+  "Indoor Footsteps by freesound_community"
+ ],
+ "underwater": [
+  "https://cdn.pixabay.com/download/audio/2025/07/18/audio_933e33d21a.mp3",
+  "https://pixabay.com/sound-effects/nature-underwater-ambience-376890/",
+  "Underwater Ambience by DRAGON-STUDIO"
+ ],
+ "bubble": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_68202d9c14.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-single-water-bubbles-70650/",
+  "Single Water Bubbles by freesound_community"
+ ],
+ "trickle": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_14f842ef4a.mp3",
+  "https://pixabay.com/sound-effects/nature-water-trickling-31169/",
+  "Water Trickling by freesound_community"
+ ],
+ "murmur": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_a922f9cf53.mp3",
+  "https://pixabay.com/sound-effects/people-crowd-murmuring-60721/",
+  "Crowd Murmuring by freesound_community"
+ ],
+ "keyboard": [
+  "https://cdn.pixabay.com/download/audio/2025/05/01/audio_555697663f.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-keyboard-typing-sound-effect-335503/",
+  "Keyboard Typing Sound Effect by DRAGON-STUDIO"
+ ],
+ "space2": [
+  "https://cdn.pixabay.com/download/audio/2025/02/23/audio_b371629a97.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-ambient-soundscapes-007-space-atmosphere-304974/",
+  "Ambient soundscapes 007 (space atmosphere) by AudioPapkin"
+ ],
+ "steps2": [
+  "https://cdn.pixabay.com/download/audio/2024/07/28/audio_cfdfb15e0d.mp3?filename=jarasnat-walking-in-the-building-sound-227690.mp3",
+  "/sound-effects/film-special-effects-walking-in-the-building-sound-227690/",
+  "Walking in the building sound by JARASNAT"
+ ],
+ "snip": [
+  "https://cdn.pixabay.com/download/audio/2022/03/14/audio_af42cf550b.mp3?filename=freesound_community-scissors-69248.mp3",
+  "/sound-effects/film-special-effects-scissors-69248/",
+  "SCISSORS by freesound_community"
+ ],
+ "beep": [
+  "https://cdn.pixabay.com/download/audio/2023/05/31/audio_92281e08cb.mp3?filename=universfield-digital-beep-151921.mp3",
+  "/sound-effects/film-special-effects-digital-beep-151921/",
+  "Digital Beep by Universfield"
+ ],
+ "ice_crack": [
+  "https://cdn.pixabay.com/download/audio/2023/09/27/audio_efc56fc700.mp3",
+  "https://pixabay.com/sound-effects/nature-ice-crackling-168594/",
+  "Ice Crackling by VoiceBosch"
+ ],
+ "heater": [
+  "https://cdn.pixabay.com/download/audio/2022/03/09/audio_cc5dd28e1e.mp3",
+  "https://pixabay.com/sound-effects/technology-space-heater-run-hum-electric-26860/",
+  "space heater run hum electric by freesound_community"
+ ],
+ "drop": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_05a708055d.mp3",
+  "https://pixabay.com/sound-effects/nature-water-drop-85731/",
+  "water drop by freesound_community"
+ ],
+ "metal_hit": [
+  "https://cdn.pixabay.com/download/audio/2022/03/15/audio_e642d01daf.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-bullet-hit-metal-84818/",
+  "Bullet Hit Metal by freesound_community"
+ ],
+ "strings_dark": [
+  "https://cdn.pixabay.com/download/audio/2026/07/11/audio_653958b732.mp3",
+  "https://pixabay.com/sound-effects/horror-scary-horror-ambience-dissonant-strings-and-whispers-562430/",
+  "Scary Horror Ambience Dissonant Strings and Whispers by Chrysalyn"
+ ],
+ "city_night": [
+  "https://cdn.pixabay.com/download/audio/2025/04/16/audio_031005666e.mp3",
+  "https://pixabay.com/sound-effects/city-city-night-ambience-328290/",
+  "City Night Ambience by 49603404"
+ ],
+ "kids": [
+  "https://cdn.pixabay.com/download/audio/2025/07/21/audio_3462811e7d.mp3",
+  "https://pixabay.com/sound-effects/people-children-giggling-kids-laughing-hd-378111/",
+  "Children Giggling Kids Laughing HD by Virtual_Vibes"
+ ],
+ "pipe_big": [
+  "https://cdn.pixabay.com/download/audio/2021/08/09/audio_68453498dd.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-ani-big-pipe-hit-6814/",
+  "ANI Big Pipe Hit by freesound_community"
+ ],
+ "scream": [
+  "https://cdn.pixabay.com/download/audio/2024/12/20/audio_b1f73c8946.mp3",
+  "https://pixabay.com/sound-effects/people-man-scream-011-278818/",
+  "Man Scream 011 by Universfield"
+ ],
+ "splash": [
+  "https://cdn.pixabay.com/download/audio/2025/11/26/audio_0267789f35.mp3",
+  "https://pixabay.com/sound-effects/nature-water-splash-effect-443133/",
+  "Water Splash Effect by DRAGON-STUDIO"
+ ],
+ "sizzle": [
+  "https://cdn.pixabay.com/download/audio/2025/04/10/audio_16137a8f76.mp3",
+  "https://pixabay.com/sound-effects/film-special-effects-pouring-water-on-hot-frying-pan-325674/",
+  "Pouring water on hot frying pan by AudioPapkin"
+ ]
+}
