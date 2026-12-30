@@ -2,7 +2,8 @@
     py build.py            -> en/*.wav, en/raw_words.json (faster-whisper), layout_en.json, words_en.json, preview_en.mp3
     py build.py --layout   -> layout + preview only (after changing gaps)
     (a tempo or squeeze change needs the full run: it re-makes the wavs)
-Narrator: Artlist "Spuds Oxley - Grandpa". Ingrid, Tomas, doctor: to be picked from samples/. Takes without an mp3 are left out.
+Narrator: Artlist "Spuds Oxley - Grandpa". Ingrid: "Lea" (c6i1 over a radio). Tomas: "Adam", Polish. Doctor: "Christopher".
+Picked by the user from samples; their takes are cut from the sample reads by cut_chars.py. Their words carry True in words_en.json.
 Takes come from lines.json (py lines.py). Chapter 9 is the end-screen tail: RULE card in the gap before it, 13 s hold after.
 
 TEMPO PLAN (LONGS_LESSONS.md, "Narration tempo"): faster facts, slow reveals.
@@ -31,11 +32,11 @@ RTEMPO = 1.0
 COLD = 1.12
 CUT = dict()
 SQ = lambda s: f'silenceremove=stop_periods=-1:stop_duration={s}:stop_threshold=-42dB:stop_silence={s},'
-SQUEEZE, BODYSQ = SQ(0.3), SQ(0.35)
-RADIO = 'highpass=f=350,lowpass=f=3000,acompressor=threshold=-20dB:ratio=4,volume=1.3'   # wall speaker / gas mask
+SQUEEZE, BODYSQ, CHARSQ = SQ(0.3), SQ(0.35), SQ(0.6)
+RADIO = 'highpass=f=350,lowpass=f=3000,acompressor=threshold=-20dB:ratio=4,volume=1.3'   # c6i1: her radio
 LIM = 'alimiter=limit=0.85:level=disabled'
 # levels: the narrator's takes sit at -17 LUFS, the characters just under him
-FX = dict()
+FX = dict(c5t1='volume=5dB,' + LIM, c6i1=RADIO + ',volume=-1dB,' + LIM, c7i1='volume=-2dB', c7i4='volume=-2dB')
 TRIM = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
         'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse')
 
@@ -48,7 +49,7 @@ def norm(s): return re.sub(r'[^a-z0-9 ]', '', s.lower().replace('-', ' '))
 
 def prep():
     for n in ORDER:
-        subprocess.run([FF, '-y', '-v', 'error', '-i', os.path.join(D, n + '.mp3'), '-af', f'aresample=48000,' + (SQUEEZE if CH[n] == 0 else '' if (n in REYES or n in REVEAL) else BODYSQ) + f'{TRIM},atempo={RTEMPO if n in REYES else COLD if CH[n] == 0 else 1.0 if n in REVEAL else TEMPO}' + (',' + FX[n] if n in FX else '') + (f',atrim=end={CUT[n]},afade=t=out:st={CUT[n]-0.12}:d=0.12' if n in CUT else ''),
+        subprocess.run([FF, '-y', '-v', 'error', '-i', os.path.join(D, n + '.mp3'), '-af', f'aresample=48000,' + (SQUEEZE if CH[n] == 0 else CHARSQ if n in REYES else '' if n in REVEAL else BODYSQ) + f'{TRIM},atempo={RTEMPO if n in REYES else COLD if CH[n] == 0 else 1.0 if n in REVEAL else TEMPO}' + (',' + FX[n] if n in FX else '') + (f',atrim=end={CUT[n]},afade=t=out:st={CUT[n]-0.12}:d=0.12' if n in CUT else ''),
                         '-ar', '48000', '-ac', '1', os.path.join(D, n + '.wav')], check=True)
     from faster_whisper import WhisperModel
     m = WhisperModel('small.en', device='cpu', compute_type='int8'); out = {}
