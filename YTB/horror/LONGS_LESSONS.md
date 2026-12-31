@@ -99,3 +99,35 @@ SCP-013 as built (2026-12-23): the new takes came out slower than SCP-012's, so 
 talking. Final settings: COLD 1.15 (0.3 s cap), TEMPO 1.10 (0.35 s cap), PARA 0.7, reveals at 1.0. Result: cold open
 152, facts 156, reveals 137 words per minute while talking; 129 overall with the chapter cards and reveal pauses;
 7:45 with the tail. Always measure after the build: the same voice reads at different speeds from take to take.
+
+## Tempo and loudness reset (2026-12-31, the user: "extremely slow, boring, can't hear the sfx")
+
+Average words per minute over the whole video, from each video's own captions (one video per channel, so a direction, not
+proof). Ours counts to the last spoken word.
+
+| Channel (video) | Words per minute | Views |
+| --- | --- | --- |
+| Mr. Nightmare (Garage Sale) | 198 | 1.2 M |
+| MrBallen (search for the dead) | 181 | 2.3 M |
+| SCP Explained (SCP-096) | 180 | 6.6 M |
+| Dr Bob (SCP-096) | 172 | 5.2 M |
+| TheRubber (SCP-076) | 147 | 6.2 M |
+| **Us, SCP-017** | **125** (slowest chapter, the last: 117) | |
+
+SCP-017 measured: 37% of it is silence, 59 pauses over 1 s, 13 over 2 s. The loudest 1% of the effects sit 5 dB UNDER the
+voice, the beds 26 dB under it. That is why nobody hears them.
+
+Rules from SCP-018 on (they replace the 2026-12-23 plan):
+- Whole video 165 to 180 words per minute, holds and cards included. No chapter under 155. Measure after every build.
+- Pauses inside a take: 0.3 s at most. Between takes: 0.35 to 0.45 s. Chapter card 1.7 s. One real hold (0.6 to 1.2 s) per
+  chapter, only where something happens in it (a hit, a reveal). Never an empty one.
+- Write for speech: join short sentences, use contractions, one short punch line after a long one. A row of 5-word
+  sentences makes the voice stop after each.
+- Voice whole paragraphs in one take (stability about 0.35), not one take per picture.
+- Mix: main hits 1 to 6 dB OVER the voice, placed in the gaps. Effects under words at least 5 dB below them. Beds about 18 dB
+  under the voice. File at about -16 LUFS.
+- Check with a transcript of the finished mix: every word must still be understood.
+- How it's done (scp018_long/voice): lines.py groups paragraphs into takes of up to 620 characters, build.py cuts them back
+  into parts in the silences and brings each slow take towards 180 wpm while talking (at most 1.14x). SCP-018's narration
+  came out at 167 wpm overall, no chapter under 163.
+- The voice service failed three times on a spoken list of injuries (SCP-018, Ch 4). Say it mildly and show the list on screen.

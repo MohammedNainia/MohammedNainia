@@ -1,0 +1,320 @@
+[
+ {
+  "id": "c0p1",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "This man is about to drop a toy, and he has about three seconds left to live. It's a rubber ball. It falls one meter, and it bounces back two. Then four. Then eight!"
+ },
+ {
+  "id": "c0p2",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "Every time it touches something, it gets faster, and it never gets tired."
+ },
+ {
+  "id": "c0p3",
+  "chapter": 0,
+  "speaker": "narr",
+  "text": "By the end of this file, you'll know why the worst thing you can do with it is close the door... and why the file tells you to do exactly that. This is SCP-018."
+ },
+ {
+  "id": "c1p1",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "It starts in a warehouse full of old toys. A crew has been hired to clear it out, and in one of the boxes, somebody finds a red rubber ball. Six centimeters wide, the kind of bouncy ball kids had in nineteen sixty-nine. So he does what you would do. He drops it."
+ },
+ {
+  "id": "c1p2",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "It falls one meter, and it comes back up two. Then four. Then eight, and now the whole crew is laughing, because this is the best ball they've ever seen. Then sixteen... and it goes straight through the roof."
+ },
+ {
+  "id": "c1p3",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "Now, every ball you've ever dropped came back a little lower than where you let it go. It has to, because every time it hits the ground, it loses something. This one gains. You put in one, and it gives you back two."
+ },
+ {
+  "id": "c1p4",
+  "chapter": 1,
+  "speaker": "narr",
+  "text": "And at first, says the file, they thought it was a pleasant child's toy."
+ },
+ {
+  "id": "c2p1",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "By the time it reached the city, the file had stopped calling it a toy. It calls it a dangerous projectile, going at more than a hundred kilometers an hour, and it was bouncing off everything. The road, a wall, a roof, the road again."
+ },
+ {
+  "id": "c2p2",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "And how do you stop something like that? You can't catch it, and you can't wait for it to slow down, because it never will. If you heard it, it had already gone past you."
+ },
+ {
+  "id": "c2p3",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "Five people were hurt, and here's the strange part. The Foundation, the people who lock these things away, usually have to invent a story to cover up something like this. This time they didn't bother, because it was so fast that the people it hit had no idea what had happened to them."
+ },
+ {
+  "id": "c2p4",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "It didn't stop that night, and it didn't stop the next day. It went on for days, until it came down over a lake just outside the city... and the lake did what the whole city couldn't."
+ },
+ {
+  "id": "c2p5",
+  "chapter": 2,
+  "speaker": "narr",
+  "text": "It didn't push back."
+ },
+ {
+  "id": "c3p1",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "So that's how they keep it now, with nothing to bounce on. First there's a metal clamp, so it can't fall. Around the clamp there's a sealed box, one meter wide, with thick padding on every side. And around the box there's a tank, ten meters wide and ten meters deep, filled to the top with thick plastic goo."
+ },
+ {
+  "id": "c3p2",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "If somebody has to go near it, they put on armor plates and a breathing mask, and they get lowered into the slime on a cable. All of that, so nobody ever drops a toy."
+ },
+ {
+  "id": "c3p3",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "But what if it gets out anyway? The file has a rule for that day, and it's very simple. Get into another room, close every door between you and the ball, and wait for help."
+ },
+ {
+  "id": "c3p4",
+  "chapter": 3,
+  "speaker": "narr",
+  "text": "It sounds like good advice. Remember it, because it's about to go very wrong."
+ },
+ {
+  "id": "c4p1",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "Because then, somebody had an idea. There are three letters at the bottom of this file, and in the first one, a doctor is writing to his bosses. He has a suit of armor, he has a ball that hits back twice as hard, and he'd like to put the ball inside the boot. You could jump over a building in it, he says, and the kick would be, in his words, a \"helluva kick\"."
+ },
+ {
+  "id": "c4p2",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "And they let him do it. The second letter is about how it went."
+ },
+ {
+  "id": "c4p3",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "There was a malfunction in the boot, and it launched the agent almost a mile, straight up. He came down on a lake, and from that high, a lake is not soft. The letter lists everything he broke, and it's a long list."
+ },
+ {
+  "id": "c4p4",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "So you'd think that was the end of the boot. But the third letter is from the doctor again, and he's in a very good mood. Don't worry, he says, it's fixed! And by the way, he has a few more ideas."
+ },
+ {
+  "id": "c4p5",
+  "chapter": 4,
+  "speaker": "narr",
+  "text": "That's where the file stops. It never says if anybody told him no."
+ },
+ {
+  "id": "c5p1",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "So from here on, this is our story, and in our story, nobody did. We'll call him Doctor Hale. They gave him the biggest room they had, an old airship hangar sixty meters high, and in the middle of the floor they dug a pool, because the only thing that had ever stopped this ball was a lake."
+ },
+ {
+  "id": "c5p2",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "Hale built the boot, and Nadia wrote down the numbers. And on the very first test, the boot cracked open, and the ball fell out."
+ },
+ {
+  "id": "c5p3",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "So they threw themselves behind the sandbags, and Nadia read the speed off her screen. Sixty kilometers an hour. Ninety. A hundred and twenty. A hundred and forty... and then a hundred and forty again. And again. She thought the screen was broken. But the ball had stopped getting faster."
+ },
+ {
+  "id": "c5p4",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "Nine minutes later, it landed in the pool, and Hale jumped up laughing, like a man who'd won the lottery."
+ },
+ {
+  "id": "c5h1",
+  "chapter": 5,
+  "speaker": "hale",
+  "text": "You see that? It has a limit!"
+ },
+ {
+  "id": "c5n1",
+  "chapter": 5,
+  "speaker": "nadia",
+  "text": "Why does it have a limit?"
+ },
+ {
+  "id": "c5h2",
+  "chapter": 5,
+  "speaker": "hale",
+  "text": "Who cares why? A hundred and forty, I can work with. I'll fix the boot tonight, in my workshop."
+ },
+ {
+  "id": "c5p5",
+  "chapter": 5,
+  "speaker": "narr",
+  "text": "And off he went, whistling, with the most dangerous ball in the world in his coat pocket. But Nadia couldn't let it go. It had crossed a whole city without slowing down for days. So what was stopping it in here?"
+ },
+ {
+  "id": "c6p1",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "It's almost midnight, and she's still at her desk. Every bounce doubles it, so something has to be taking all of that back. Then a loose page slides off her desk, and it doesn't drop. It floats down, slowly, from side to side."
+ },
+ {
+  "id": "c6p2",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "And that's when she gets it. It's the air!"
+ },
+ {
+  "id": "c6p3",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "In the hangar, the ball flies fifty meters between one bounce and the next, and all that way, the air is dragging on it. By the time it lands, it's lost everything it gained. That was the limit. It was never the ball. It was the room."
+ },
+ {
+  "id": "c6p4",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "So in a small room, with a wall always right there, the air never gets the time. There is no limit. And then she remembers where Hale took it. His workshop is four meters wide."
+ },
+ {
+  "id": "c6p5",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "She grabs the phone. It rings on his bench, right next to the open boot, and he smiles, and reaches over to pick it up... and his sleeve touches the ball."
+ },
+ {
+  "id": "c6n1",
+  "chapter": 6,
+  "speaker": "nadia",
+  "text": "Hale, listen to me. Don't drop it!"
+ },
+ {
+  "id": "c6p6",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "One."
+ },
+ {
+  "id": "c6p7",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Two."
+ },
+ {
+  "id": "c6p8",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Three."
+ },
+ {
+  "id": "c6p9",
+  "chapter": 6,
+  "speaker": "narr",
+  "text": "Fourteen bounces. In a room that size, that's all it takes to break the speed of sound."
+ },
+ {
+  "id": "c7p1",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "She runs. When she gets there, the ball has already punched through the workshop wall, and it's landed in the storeroom next door. And at the storeroom door there's a young guard named Owen, with both hands on the wheel, doing exactly what the file told him to do."
+ },
+ {
+  "id": "c7o1",
+  "chapter": 7,
+  "speaker": "owen",
+  "text": "Close the doors and wait! That's the rule!"
+ },
+ {
+  "id": "c7n1",
+  "chapter": 7,
+  "speaker": "nadia",
+  "text": "How big is that room?"
+ },
+ {
+  "id": "c7p2",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "He doesn't know. But she does. It's five meters. It's full of sandbags, and the sandbags are the only thing slowing it down, and they're coming apart. Every hit comes sooner than the last one, and every hit leaves another dent in the steel."
+ },
+ {
+  "id": "c7p3",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "And at the other end of this corridor, wide open, is the hangar."
+ },
+ {
+  "id": "c7n2",
+  "chapter": 7,
+  "speaker": "nadia",
+  "text": "In there, it only gets faster. Out here, it has sixty meters of air. Open the door!"
+ },
+ {
+  "id": "c7p4",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "Now, put yourself in his shoes. Everybody who ever trained him has told him that a closed door keeps you safe. And a woman he's never met is asking him to let it out."
+ },
+ {
+  "id": "c7p5",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "He opens it."
+ },
+ {
+  "id": "c7p6",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "It goes over their heads so fast, they never see it. And then they lie there on the floor, in the dark, and they count. One second between the bounces. Then three. Then five. The air is taking it back."
+ },
+ {
+  "id": "c7p7",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "And just before morning, it finds the water."
+ },
+ {
+  "id": "c7p8",
+  "chapter": 7,
+  "speaker": "narr",
+  "text": "There isn't much left of Hale's workshop, only holes. Dozens of them, in the walls, in the bench, in the phone, and every single one is perfectly round, and six centimeters wide."
+ },
+ {
+  "id": "c8p1",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "Hale, Nadia and Owen are ours. But the ball, the boot, and the rule about the doors are all in the file, and that rule is still there today. Lock yourself in a room, it says. And it's good advice, too... as long as the ball isn't in there with you."
+ },
+ {
+  "id": "c8p2",
+  "chapter": 8,
+  "speaker": "narr",
+  "text": "Right now, it isn't moving. But it only needs one meter."
+ },
+ {
+  "id": "c9p1",
+  "chapter": 9,
+  "speaker": "narr",
+  "text": "The next file is already open."
+ }
+]
