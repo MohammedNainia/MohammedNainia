@@ -1,0 +1,191 @@
+SCP-018 SUPER BALL: shot list (start, shot, length in seconds, the words over it)
+
+   0.00  A01     1.62  This man is about to
+   1.62  A02     1.38  drop a toy, and he has
+   3.00  A03     2.40  about three seconds left to live.
+   5.40  A04     1.60  It's a rubber ball. It
+   7.00  A05     3.35  falls one meter, and it bounces back two.
+  10.35  A06     1.15  Then four.
+  11.50  A07     1.70  Then eight!
+  13.20  A08     2.90  Every time it touches something, it gets faster,
+  16.10  A09     1.95  and it never gets tired.
+  18.05  A10     2.10  By the end of this file, you'll know why the
+  20.15  A11     3.40  worst thing you can do with it is close the door...
+  23.55  A12     3.10  and why the file tells you to do exactly that.
+  26.65  A13     3.90  This is SCP-018.
+  30.55  CH1     1.55  chapter card
+  32.10  B01     3.10  It starts in a warehouse full of old toys.
+  35.20  B02     2.45  A crew has been hired to clear it out,
+  37.65  B03     2.30  and in one of the boxes, somebody finds a
+  39.95  B04     2.25  red rubber ball.
+  42.20  B05     1.65  Six centimeters wide,
+  43.85  B06     3.45  the kind of bouncy ball kids had in nineteen sixty-nine.
+  47.30  B07     1.65  So he does what you would do.
+  48.95  B08     1.65  He drops it.
+  50.60  B09     3.50  It falls one meter, and it comes back up two. Then
+  54.10  B10     2.30  four. Then eight, and now
+  56.40  B11     1.55  the whole crew is laughing,
+  57.95  B12     2.15  because this is the best ball they've ever seen.
+  60.10  B13     3.85  Then sixteen... and it goes straight through the roof.
+  63.95  B14     0.90
+  64.85  B15     5.35  Now, every ball you've ever dropped came back a little lower than where you let it go.
+  70.20  B16     4.55  It has to, because every time it hits the ground, it loses something.
+  74.75  B17     1.65  This one gains.
+  76.40  B18     3.30  You put in one, and it gives you back two.
+  79.70  B19     4.43  And at first, says the file, they thought it was a pleasant child's toy.
+  84.13  CH2     1.40  chapter card
+  85.53  C01     1.67  By the time it reached the city,
+  87.20  C02     2.30  the file had stopped calling it a toy.
+  89.50  C03     2.40  It calls it a dangerous projectile,
+  91.90  C04     2.55  going at more than a hundred kilometers an hour,
+  94.45  C05     2.55  and it was bouncing off everything.
+  97.00  C06     0.95  The road,
+  97.95  C07     0.80  a wall,
+  98.75  C08     0.90  a roof,
+  99.65  C09     1.10  the road again.
+ 100.75  C10     2.50  And how do you stop something like that?
+ 103.25  C11     1.75  You can't catch it, and you can't
+ 105.00  C12     2.95  wait for it to slow down, because it never will.
+ 107.95  C13     3.50  If you heard it, it had already gone past you.
+ 111.45  C14     3.40  Five people were hurt, and here's the strange part.
+ 114.85  C15     3.25  The Foundation, the people who lock these things away,
+ 118.10  C16     4.30  usually have to invent a story to cover up something like this.
+ 122.40  C17     1.75  This time they didn't bother,
+ 124.15  C18     2.60  because it was so fast that the people it hit had
+ 126.75  C19     2.35  no idea what had happened to them.
+ 129.10  C20     3.90  It didn't stop that night, and it didn't stop the next day.
+ 133.00  C21     1.85  It went on for days,
+ 134.85  C22     3.65  until it came down over a lake just outside the city... and
+ 138.50  C23     3.70  the lake did what the whole city couldn't.
+ 142.20  C24     2.24  It didn't push back.
+ 144.44  CH3     1.40  chapter card
+ 145.84  D01     3.51  So that's how they keep it now, with nothing to bounce on.
+ 149.35  D02     2.95  First there's a metal clamp, so it can't fall.
+ 152.30  D03     5.80  Around the clamp there's a sealed box, one meter wide, with thick padding on every side.
+ 158.10  D04     6.25  And around the box there's a tank, ten meters wide and ten meters deep, filled to the top
+ 164.35  D05     2.55  with thick plastic goo.
+ 166.90  D06     3.90  If somebody has to go near it, they put on armor plates and a breathing mask,
+ 170.80  D07     2.95  and they get lowered into the slime on a cable.
+ 173.75  D08     4.05  All of that, so nobody ever drops a toy.
+ 177.80  D09     2.25  But what if it gets out anyway?
+ 180.05  D10     8.70  The file has a rule for that day, and it's very simple. Get into another room, close every door between you and the ball, and wait for help.
+ 188.75  D11     2.55  It sounds like good advice.
+ 191.30  D12     3.48  Remember it, because it's about to go very wrong.
+ 194.78  CH4     1.40  chapter card
+ 196.18  E01     2.92  Because then, somebody had an idea.
+ 199.10  E02     2.85  There are three letters at the bottom of this file, and
+ 201.95  E03     3.90  in the first one, a doctor is writing to his bosses.
+ 205.85  E04     1.45  He has a suit of armor,
+ 207.30  E05     3.05  he has a ball that hits back twice as hard,
+ 210.35  E06     3.30  and he'd like to put the ball inside the boot.
+ 213.65  E07     2.85  You could jump over a building in it, he says,
+ 216.50  E08     4.60  and the kick would be, in his words, a "helluva kick".
+ 221.10  E09     1.40  And they let him do it. The
+ 222.50  E10     3.75  second letter is about how it went.
+ 226.25  E11     2.70  There was a malfunction in the boot, and it launched the agent
+ 228.95  E12     2.75  almost a mile, straight up.
+ 231.70  E13     1.75  He came down on a lake, and
+ 233.45  E14     3.25  from that high, a lake is not soft.
+ 236.70  E15     4.30  The letter lists everything he broke, and it's a long list.
+ 241.00  E16     2.10  So you'd think that was the end of the boot.
+ 243.10  E17     5.10  But the third letter is from the doctor again, and he's in a very good mood.
+ 248.20  E18     2.75  Don't worry, he says, it's fixed!
+ 250.95  E19     3.20  And by the way, he has a few more ideas.
+ 254.15  E20     4.63  That's where the file stops. It never says if anybody told him no.
+ 258.78  CH5     1.40  chapter card
+ 260.18  F01     4.17  So from here on, this is our story, and in our story,
+ 264.35  F02     2.90  nobody did. We'll call him Doctor Hale.
+ 267.25  F03     4.70  They gave him the biggest room they had, an old airship hangar sixty meters high,
+ 271.95  F04     2.70  and in the middle of the floor they dug a pool,
+ 274.65  F05     3.90  because the only thing that had ever stopped this ball was a lake.
+ 278.55  F06     1.85  Hale built the boot, and
+ 280.40  F07     1.85  Nadia wrote down the numbers.
+ 282.25  F08     4.10  And on the very first test, the boot cracked open,
+ 286.35  F09     1.75  and the ball fell out.
+ 288.10  F10     2.50  So they threw themselves behind the sandbags, and
+ 290.60  F11     1.35  Nadia read the speed off
+ 291.95  F13     1.10  her screen.
+ 293.05  F12     3.60  Sixty kilometers an hour. Ninety. A hundred and twenty.
+ 296.65  F14     4.40  A hundred and forty... and then a hundred and forty again. And again.
+ 301.05  F15     2.00  She thought the screen was broken.
+ 303.05  F16     3.15  But the ball had stopped getting faster.
+ 306.20  F17     3.15  Nine minutes later, it landed in the pool, and
+ 309.35  F18     3.60  Hale jumped up laughing, like a man who'd won the lottery.
+ 312.95  F19     2.10  You see that? It has a limit!
+ 315.05  F20     1.55  Why does it have a limit?
+ 316.60  F21     4.25  Who cares why? A hundred and forty, I can work with.
+ 320.85  F22     2.40  I'll fix the boot tonight, in my workshop.
+ 323.25  F23     1.50  And off he went, whistling,
+ 324.75  F24     3.85  with the most dangerous ball in the world in his coat pocket.
+ 328.60  F25     2.40  But Nadia couldn't let it go. It
+ 331.00  F26     3.60  had crossed a whole city without slowing down for days.
+ 334.60  F27     2.22  So what was stopping it in here?
+ 336.82  CH6     1.40  chapter card
+ 338.22  G01     3.18  It's almost midnight, and she's still at her desk.
+ 341.40  G02     4.10  Every bounce doubles it, so something has to be taking all of that back.
+ 345.50  G03     3.85  Then a loose page slides off her desk, and it doesn't drop.
+ 349.35  G04     3.70  It floats down, slowly, from side to side.
+ 353.05  G05     1.60  And that's when she gets it.
+ 354.65  G06     1.40  It's the air!
+ 356.05  G07     4.70  In the hangar, the ball flies fifty meters between one bounce and the next,
+ 360.75  G08     3.40  and all that way, the air is dragging on it.
+ 364.15  G09     3.35  By the time it lands, it's lost everything it gained.
+ 367.50  G10     1.95  That was the limit.
+ 369.45  G11     3.15  It was never the ball. It was the room.
+ 372.60  G12     5.90  So in a small room, with a wall always right there, the air never gets the time.
+ 378.50  G13     1.55  There is no limit.
+ 380.05  G14     2.35  And then she remembers where Hale took it.
+ 382.40  G15     2.65  His workshop is four meters wide.
+ 385.05  G16     1.40  She grabs the phone.
+ 386.45  G17     3.05  It rings on his bench, right next to the open boot,
+ 389.50  G18     2.95  and he smiles, and reaches over to pick it up...
+ 392.45  G19     2.35  and his sleeve touches the ball.
+ 394.80  G20     4.20  Hale, listen to me. Don't drop it!
+ 399.00  G21     1.30  One.
+ 400.30  G22     1.18  Two.
+ 401.48  G23     1.97  Three.
+ 403.45  G24     2.20  Fourteen bounces.
+ 405.65  G25     4.40  In a room that size, that's all it takes to break the speed of sound.
+ 410.05  CH7     1.40  chapter card
+ 411.45  H01     1.20  She runs.
+ 412.65  H02     6.20  When she gets there, the ball has already punched through the workshop wall, and it's landed in the storeroom next door.
+ 418.85  H03     2.10  And at the storeroom door there's
+ 420.95  H04     4.15  a young guard named Owen, with both hands on the wheel,
+ 425.10  H05     2.90  doing exactly what the file told him to do.
+ 428.00  H06     3.00  Close the doors and wait! That's the rule!
+ 431.00  H07     2.05  How big is that room?
+ 433.05  H08     1.05  He doesn't know.
+ 434.10  H09     1.25  But she does.
+ 435.35  H10     3.05  It's five meters. It's full of sandbags,
+ 438.40  H11     4.95  and the sandbags are the only thing slowing it down, and they're coming apart.
+ 443.35  H12     5.40  Every hit comes sooner than the last one, and every hit leaves another dent in the steel.
+ 448.75  H13     3.65  And at the other end of this corridor, wide open, is the hangar.
+ 452.40  H14     2.65  In there, it only gets faster.
+ 455.05  H15     2.80  Out here, it has sixty meters of air.
+ 457.85  H16     1.40  Open the door!
+ 459.25  H17     2.40  Now, put yourself in his shoes.
+ 461.65  H18     2.75  Everybody who ever trained him has told him that
+ 464.40  H19     2.55  a closed door keeps you safe.
+ 466.95  H20     3.65  And a woman he's never met is asking him to let it out.
+ 470.60  H21     2.00  He opens it.
+ 472.60  H22     3.40  It goes over their heads so fast, they never see it.
+ 476.00  H23     4.05  And then they lie there on the floor, in the dark, and they count.
+ 480.05  H24     2.00  One second between the bounces.
+ 482.05  H25     2.50  Then three. Then five.
+ 484.55  H26     2.70  The air is taking it back.
+ 487.25  H27     2.95  And just before morning, it finds the water.
+ 490.20  H28     3.65  There isn't much left of Hale's workshop, only holes.
+ 493.85  H29     2.00  Dozens of them, in the walls, in the bench,
+ 495.85  H30     1.25  in the phone,
+ 497.10  H31     5.85  and every single one is perfectly round, and six centimeters wide.
+ 502.95  I00     2.95  Hale, Nadia and Owen are ours. But
+ 505.90  I02     0.95  the ball,
+ 506.85  I03     0.90  the boot, and
+ 507.75  I04     3.35  the rule about the doors are all in the file, and that rule
+ 511.10  I01     2.10  is still there today.
+ 513.20  I05     2.50  Lock yourself in a room, it says. And
+ 515.70  I06     4.25  it's good advice, too... as long as the ball isn't in there with you.
+ 519.95  I07     4.15  Right now, it isn't moving. But it only needs one meter.
+ 524.10  BLK     0.35
+ 524.45  RULE    2.28
+ 526.73  TAIL   16.07  The next file is already open.

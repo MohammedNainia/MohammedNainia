@@ -1,7 +1,8 @@
 """SCP-018 long: cut the long takes back into parts, time the words, lay them out, preview.
     py build.py            -> en/parts/*.wav, en/raw_words.json, layout_en.json, words_en.json, preview_en.mp3
     py build.py --layout   -> layout + preview only (after changing gaps)
-Narrator: Artlist "Russell - Dramatic British TV", picked by the user. New pacing rules: LONGS_LESSONS.md, "Tempo and
+Narrator: Artlist "Russell - Dramatic British TV", picked by the user. Hale: "Lucan Rook"; Nadia: "Alexandra";
+Owen: "Adam - Engaging" (their takes are the samples the user picked). New pacing rules: LONGS_LESSONS.md, "Tempo and
 loudness reset": pauses inside a take 0.3 s at most, PARA 0.4, chapter card 1.7, holds only where a hit lands.
 Every part is levelled to -17 LUFS-ish (speech rms), so post.py can place effects against one voice level."""
 import os, sys, json, wave, subprocess, re, difflib
@@ -46,7 +47,7 @@ def align(sw, ws, L):
 def prep():
     from faster_whisper import WhisperModel
     M = WhisperModel('small.en', device='cpu', compute_type='int8'); W = {}
-    jobs = [(t['id'], t['parts'], None) for t in TAKES] + [(c, [c], 1.0) for c in CHARS]
+    jobs = [(t['id'], t['parts'], None) for t in TAKES] + [('t_' + sp, [l['id'] for l in LINES if l['speaker'] == sp], 1.0) for sp in ('hale', 'nadia', 'owen')]
     for tid, parts, k in jobs:
         f = os.path.join(D, tid + '.mp3')
         if not os.path.exists(f): print('NOT THERE', tid); continue

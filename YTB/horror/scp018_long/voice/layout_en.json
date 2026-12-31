@@ -200,178 +200,234 @@
   "audio": "parts/c5p4"
  },
  {
+  "name": "c5h1",
+  "chapter": 5,
+  "start": 312.99,
+  "end": 314.86,
+  "offset": 312.99,
+  "audio": "parts/c5h1"
+ },
+ {
+  "name": "c5n1",
+  "chapter": 5,
+  "start": 315.11,
+  "end": 316.41,
+  "offset": 315.11,
+  "audio": "parts/c5n1"
+ },
+ {
+  "name": "c5h2",
+  "chapter": 5,
+  "start": 316.66,
+  "end": 322.93,
+  "offset": 316.66,
+  "audio": "parts/c5h2"
+ },
+ {
   "name": "c5p5",
   "chapter": 5,
-  "start": 313.09,
-  "end": 326.28,
-  "offset": 313.09,
+  "start": 323.33,
+  "end": 336.52,
+  "offset": 323.33,
   "audio": "parts/c5p5"
  },
  {
   "name": "c6p1",
   "chapter": 6,
-  "start": 327.98,
-  "end": 342.29,
-  "offset": 327.98,
+  "start": 338.22,
+  "end": 352.53,
+  "offset": 338.22,
   "audio": "parts/c6p1"
  },
  {
   "name": "c6p2",
   "chapter": 6,
-  "start": 342.89,
-  "end": 345.44,
-  "offset": 342.89,
+  "start": 353.13,
+  "end": 355.68,
+  "offset": 353.13,
   "audio": "parts/c6p2"
  },
  {
   "name": "c6p3",
   "chapter": 6,
-  "start": 345.84,
-  "end": 362.01,
-  "offset": 345.84,
+  "start": 356.08,
+  "end": 372.25,
+  "offset": 356.08,
   "audio": "parts/c6p3"
  },
  {
   "name": "c6p4",
   "chapter": 6,
-  "start": 362.41,
-  "end": 374.45,
-  "offset": 362.41,
+  "start": 372.65,
+  "end": 384.69,
+  "offset": 372.65,
   "audio": "parts/c6p4"
  },
  {
   "name": "c6p5",
   "chapter": 6,
-  "start": 374.85,
-  "end": 384.33,
-  "offset": 374.85,
+  "start": 385.09,
+  "end": 394.57,
+  "offset": 385.09,
   "audio": "parts/c6p5"
+ },
+ {
+  "name": "c6n1",
+  "chapter": 6,
+  "start": 394.92,
+  "end": 398.24,
+  "offset": 394.92,
+  "audio": "parts/c6n1"
  },
  {
   "name": "c6p6",
   "chapter": 6,
-  "start": 385.13,
-  "end": 385.72,
-  "offset": 385.13,
+  "start": 399.04,
+  "end": 399.63,
+  "offset": 399.04,
   "audio": "parts/c6p6"
  },
  {
   "name": "c6p7",
   "chapter": 6,
-  "start": 386.42,
-  "end": 387.01,
-  "offset": 386.42,
+  "start": 400.33,
+  "end": 400.92,
+  "offset": 400.33,
   "audio": "parts/c6p7"
  },
  {
   "name": "c6p8",
   "chapter": 6,
-  "start": 387.61,
-  "end": 388.35,
-  "offset": 387.61,
+  "start": 401.52,
+  "end": 402.26,
+  "offset": 401.52,
   "audio": "parts/c6p8"
  },
  {
   "name": "c6p9",
   "chapter": 6,
-  "start": 389.55,
-  "end": 395.84,
-  "offset": 389.55,
+  "start": 403.46,
+  "end": 409.75,
+  "offset": 403.46,
   "audio": "parts/c6p9"
  },
  {
   "name": "c7p1",
   "chapter": 7,
-  "start": 397.54,
-  "end": 413.88,
-  "offset": 397.54,
+  "start": 411.45,
+  "end": 427.79,
+  "offset": 411.45,
   "audio": "parts/c7p1"
+ },
+ {
+  "name": "c7o1",
+  "chapter": 7,
+  "start": 428.09,
+  "end": 430.84,
+  "offset": 428.09,
+  "audio": "parts/c7o1"
+ },
+ {
+  "name": "c7n1",
+  "chapter": 7,
+  "start": 431.09,
+  "end": 432.72,
+  "offset": 431.09,
+  "audio": "parts/c7n1"
  },
  {
   "name": "c7p2",
   "chapter": 7,
-  "start": 414.28,
-  "end": 429.54,
-  "offset": 414.28,
+  "start": 433.12,
+  "end": 448.38,
+  "offset": 433.12,
   "audio": "parts/c7p2"
  },
  {
   "name": "c7p3",
   "chapter": 7,
-  "start": 429.94,
-  "end": 433.26,
-  "offset": 429.94,
+  "start": 448.78,
+  "end": 452.1,
+  "offset": 448.78,
   "audio": "parts/c7p3"
+ },
+ {
+  "name": "c7n2",
+  "chapter": 7,
+  "start": 452.45,
+  "end": 458.89,
+  "offset": 452.45,
+  "audio": "parts/c7n2"
  },
  {
   "name": "c7p4",
   "chapter": 7,
-  "start": 433.66,
-  "end": 444.56,
-  "offset": 433.66,
+  "start": 459.29,
+  "end": 470.19,
+  "offset": 459.29,
   "audio": "parts/c7p4"
  },
  {
   "name": "c7p5",
   "chapter": 7,
-  "start": 445.36,
-  "end": 446.1,
-  "offset": 445.36,
+  "start": 470.99,
+  "end": 471.73,
+  "offset": 470.99,
   "audio": "parts/c7p5"
  },
  {
   "name": "c7p6",
   "chapter": 7,
-  "start": 447.1,
-  "end": 460.61,
-  "offset": 447.1,
+  "start": 472.73,
+  "end": 486.24,
+  "offset": 472.73,
   "audio": "parts/c7p6"
  },
  {
   "name": "c7p7",
   "chapter": 7,
-  "start": 461.71,
-  "end": 464.27,
-  "offset": 461.71,
+  "start": 487.34,
+  "end": 489.9,
+  "offset": 487.34,
   "audio": "parts/c7p7"
  },
  {
   "name": "c7p8",
   "chapter": 7,
-  "start": 464.67,
-  "end": 476.24,
-  "offset": 464.67,
+  "start": 490.3,
+  "end": 501.87,
+  "offset": 490.3,
   "audio": "parts/c7p8"
  },
  {
   "name": "c8p1",
   "chapter": 8,
-  "start": 477.94,
-  "end": 493.97,
-  "offset": 477.94,
+  "start": 503.57,
+  "end": 519.6,
+  "offset": 503.57,
   "audio": "parts/c8p1"
  },
  {
   "name": "c8p2",
   "chapter": 8,
-  "start": 494.37,
-  "end": 498.2,
-  "offset": 494.37,
+  "start": 520.0,
+  "end": 523.83,
+  "offset": 520.0,
   "audio": "parts/c8p2"
  },
  {
   "name": "c9p1",
   "chapter": 9,
-  "start": 501.4,
-  "end": 503.19,
-  "offset": 501.4,
+  "start": 527.03,
+  "end": 528.82,
+  "offset": 527.03,
   "audio": "parts/c9p1"
  },
  {
   "name": "END",
   "chapter": null,
-  "start": 516.2,
-  "end": 516.2,
-  "offset": 516.2
+  "start": 541.8,
+  "end": 541.8,
+  "offset": 541.8
  }
 ]
