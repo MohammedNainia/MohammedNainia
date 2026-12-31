@@ -217,6 +217,10 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   https://www.youtube.com/watch?v=0XxqSNulrf8 (folder scp016_long; thumbnail: Mona Lisa, "SHE FEELS FINE", thumb.py).
   Not for kids, AI label on, in the playlist. End screen starts at 8:28 (after the rule card), video box "best for viewer": point it at
   SCP-017 when that is out. SCP-015's end screen points at SCP-016.
+- SCP-017 long PUBLISHED 2026-12-31: "SCP-017: Never Let Your Shadow Touch It (SCP Explained)",
+  https://www.youtube.com/watch?v=XrOMB4Txei8 (8:17). Thumbnail: Nosferatu staircase shadow, "WRONG MONSTER". Not made for
+  kids, AI use Yes, in the playlist. End screen starts at 8:01 (after the rule card), video box: Best for viewer; point it
+  at SCP-018 when that is out. SCP-016's end screen now points at SCP-017.
 - Shorts Related video (2026-12-16): SCP-008 Short > SCP-003 long, SCP-006 Short > SCP-006 long, SCP-007 Short > SCP-007 long.
   Every new SCP Short gets its Related video set to the matching long.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
