@@ -167,14 +167,14 @@ SILENCE = [(anim.SNAP + .55, 403.3, -14), (rng('BLK')[0], anim.RULE_T - .33, -26
 QUIET = [(anim.ROOF + .9, anim.ROOF + 1.6), (anim.OPN + 1.0, ev('zip_big')[0] + .45), (at('H23'), at('H24'))]
 
 
-BIG = sorted(t for n, t in EV if n in ('crash', 'boom_big', 'splash', 'splash_big', 'slam', 'glass', 'crack', 'stamp', 'boom', 'zip', 'tile', 'clamp', 'clang', 'chalk'))      # the main hits: these may come as loud as the word they land on
+BIG = sorted(t for n, t in EV if n in ('crash', 'boom_big', 'splash', 'splash_big', 'slam', 'glass', 'crack', 'stamp', 'boom', 'zip', 'clamp', 'clang', 'chalk'))      # the main hits: these may come as loud as the word they land on
 WORDS = json.load(open(os.path.join(HERE_, 'voice', 'words_en.json'), encoding='utf-8'))
 def under_words(F, clear=4.5, big=-1.0):
     """a gain for the effects: under each word they stay this far below that word; between words they are free"""
     h = SR // 200; k = N // h; e = np.sqrt(np.maximum(0, uniform_filter1d((F[:k * h].reshape(k, h) ** 2).mean(1), 9))) + 1e-9; g = np.ones(k)
     for w in WORDS:
         a, b = int(w[1] * SR), max(int(w[2] * SR), int(w[1] * SR) + 4800); seg = V[a:b]; act = seg[np.abs(seg) > np.abs(seg).max() * .05] if len(seg) else seg; lv = max(np.sqrt(np.mean(seg ** 2)) if len(seg) else 0, db(-27))
-        c = big if any(t - .05 < w[2] and t + .5 > w[1] for t in BIG) else clear; c = 9.0 if 398.9 < w[1] < 402.2 or 470.9 < w[1] < 471.6 else c; lv = max(lv, db(-20)) if c == big else lv; i, j = max(0, a // h - 4), min(k, b // h + 2); g[i:j] = np.minimum(g[i:j], np.minimum(1, lv * db(-c) / e[i:j]))
+        c = big if any(t - .05 < w[2] and t + .5 > w[1] for t in BIG) else clear; c = 9.0 if 398.9 < w[1] < 402.2 or 470.9 < w[1] < 471.6 or 98.9 < w[1] < 99.2 else c; lv = max(lv, db(-20)) if c == big else lv; i, j = max(0, a // h - 4), min(k, b // h + 2); g[i:j] = np.minimum(g[i:j], np.minimum(1, lv * db(-c) / e[i:j]))
     g = uniform_filter1d(-maximum_filter1d(-g, 5), 7); return np.interp(np.arange(N), np.arange(k) * h + h / 2, g)
 
 
