@@ -1,0 +1,210 @@
+SCP-019 THE MONSTER POT: shot list (start, shot, length in seconds, the words over it)
+
+   0.00  A01     1.60  This man is about to look
+   1.60  A02     1.25  inside a jar, and
+   2.85  A03     1.90  it's the last thing he'll ever do.
+   4.75  A04     2.10  Every hour, day and
+   6.85  A05     1.55  night, this jar makes a
+   8.40  A06     0.92  monster.
+   9.32  A07     1.60  It has never missed one.
+  10.92  A08     1.80  But tonight, it's gone quiet, and
+  12.72  A09     1.78  he thinks that means it's over.
+  14.50  A10     1.80  The monsters talk, by the way.
+  16.30  A11     2.00  They mumble, in Ancient Greek.
+  18.30  A12     2.30  By the end of this file, you'll know what they've been saying...
+  20.60  A13     2.25  and whose voice it is.
+  22.85  A14     3.04  This is SCP-019.
+  25.89  CH1     1.46  chapter card
+  27.35  B01     1.30  Watch the clock.
+  28.65  B02     3.30  It's one minute to three, and nothing in this room is moving.
+  31.95  B03     2.70  There's a jar, and it's taller than the door,
+  34.65  B04     2.60  with little painted Greeks running around the side.
+  37.25  B05     1.05
+  38.30  B06     2.55  Three o'clock. Something climbs out.
+  40.85  B07     2.05  It's about as big as a child,
+  42.90  B08     2.30  it's sort of shaped like a person,
+  45.20  B09     2.80  and the second it sees the man behind the glass, it
+  48.00  B10     1.42  throws itself at him.
+  49.42  B11     1.03
+  50.45  B12     1.85  He doesn't even put his coffee down.
+  52.30  B13     1.13  He presses the button,
+  53.43  B14     2.12  the whole room fills with fire,
+  55.55  B15     1.90  and then it's quiet again.
+  57.45  B16     3.15  He's got fifty-nine minutes until the next one.
+  60.60  B17     7.10  That's the job. A concrete room with a fire in the floor, a thick window, and somebody watching, always.
+  67.70  B18     4.45  Because one of these things is weak. You could stop it with an ordinary gun.
+  72.15  B19     1.10  But they bite,
+  73.25  B20     1.00  they claw, and
+  74.25  B21     1.87  they don't come alone for long.
+  76.12  CH2     1.28  chapter card
+  77.40  C01     3.05  So why not just smash it? They'd love to.
+  80.45  C02     6.75  It's an order, actually: if anybody ever finds a way to break this jar, they have to destroy it. Nobody has.
+  87.20  C03     1.70  It won't even scratch.
+  88.90  C04     1.95  And trying makes it worse.
+  90.85  C05     2.30  If you threaten it, they come faster.
+  93.15  C06     2.25  If you move it, they come faster.
+  95.40  C07     3.75  If the room gets too hot or too cold, faster again.
+  99.15  C08     2.20  So they keep it at exactly zero degrees,
+ 101.35  C09     3.95  and they leave it alone, and that's the best deal anybody's ever got
+ 105.30  C10     2.45  out of it. One an hour.
+ 107.75  C11     3.80  Now, if you look down into it from above, you'll see nothing at all.
+ 111.55  C12     1.90  It's just a dark hole.
+ 113.45  C13     3.40  But if you tip it, even a little, they pour out, like
+ 116.85  C14     1.65  it was full to the top the whole time.
+ 118.50  C15     1.25
+ 119.75  C16     2.00  And if you drop something inside...
+ 121.75  C17     3.95  well, the file has one word for that. Flood.
+ 125.70  C18     3.25  You've probably thought of the name already. The file never says it,
+ 128.95  C19     3.20  but there's a very old Greek story about a woman who
+ 132.15  C20     5.45  opened up something she shouldn't have, and let out every evil in the world.
+ 137.60  C21     4.35  Pandora's box. Except it was never a box.
+ 141.95  C22     5.15  Somebody translated it wrong, five hundred years ago. In the Greek, it's a jar.
+ 147.10  C23     1.25  A big one.
+ 148.35  C24     2.20  Everything horrible flew out of it.
+ 150.55  C25     3.30  And just one thing stayed at the bottom: hope.
+ 153.85  C26     1.02  Remember that.
+ 154.87  CH3     1.33  chapter card
+ 156.20  D01     2.05  One day, they didn't burn it.
+ 158.25  D02     2.60  They wanted to know what these things are,
+ 160.85  D03     2.50  so they caught one, and they put it in a cage with
+ 163.35  D04     2.40  some water and some live chickens,
+ 165.75  D05     1.97  and they waited for it to eat.
+ 167.72  D06     2.48  And what they wrote down was the sound.
+ 170.20  D07     2.75  It was talking. It was quiet,
+ 172.95  D08     4.30  and it was garbled, and it never stopped, not for a second.
+ 177.25  D09     4.85  And when they played the tape to somebody who knew, it sounded like Ancient Greek.
+ 182.10  D10     3.00  They decided it didn't mean anything.
+ 185.10  D11     1.75  Parrots talk too.
+ 186.85  D12     2.45  And less than two days later, it was dead.
+ 189.30  D13     3.60  So they looked inside it, and there was almost nothing there.
+ 192.90  D14     2.05  The bones didn't hold together.
+ 194.95  D15     2.15  The lungs barely worked.
+ 197.10  D16     2.20  It had almost no stomach, so it couldn't
+ 199.30  D17     2.30  have eaten those chickens if it had wanted to.
+ 201.60  D18     5.60  It looked like something copied out in a hurry, by somebody who forgot most of the parts.
+ 207.20  D19     6.55  And one of the doctors wrote a note that I keep coming back to. They were never intended to live for long out here.
+ 213.75  D20     4.57  So somebody tell me... what were they intended for?
+ 218.32  CH4     1.33  chapter card
+ 219.65  E01     3.80  Then the notes at the bottom of the file start to change.
+ 223.45  E02     3.75  First, the cameras miss one. It was standing right there,
+ 227.20  E03     1.75  but you could see through it,
+ 228.95  E04     4.15  and by the time anybody noticed, it had been clawing at the walls for hours.
+ 233.10  E05     3.60  Then some of them walk out of the fire.
+ 236.70  E06     3.65  And the last note says it's nearly all of them now.
+ 240.35  E07     1.65  They don't burn anymore,
+ 242.00  E08     4.15  and the people in charge are thinking about a bath of acid instead.
+ 246.15  E09     5.80  And here's the part that bothers me. Heat makes the jar work faster. It's right there on the list.
+ 251.95  E10     2.45  So for all those years,
+ 254.40  E11     2.00  every time they pressed that button,
+ 256.40  E12     2.20  they were warming up the oven.
+ 258.60  E13     1.85  That's where the file stops.
+ 260.45  E14     5.15  It's still coming out, one every hour, and it never says what those words were.
+ 265.60  CH5     1.30  chapter card
+ 266.90  F01     2.90  So from here on, this is our story,
+ 269.80  F02     3.20  and in our story, somebody finally wants to know.
+ 273.00  F03     5.00  Her name is Iris, she speaks the kind of Greek nobody's spoken for two thousand years,
+ 278.00  F04     2.40  and they've given her one night.
+ 280.40  F05     2.05  The man on the button is Boyd.
+ 282.45  F06     2.10  He's been on it for eleven years.
+ 284.55  F07     2.25  You won't hear a thing over the fire, miss.
+ 286.80  F08     1.85  So tonight, don't.
+ 288.65  F09     1.75  Ten o'clock.
+ 290.40  F10     2.90  Up it comes, and for the first time in eleven years,
+ 293.30  F11     1.80  Boyd keeps his hand off the button.
+ 295.10  F12     2.20  And Iris turns up the microphone.
+ 297.30  F13     3.00  It's one word, over and over.
+ 300.30  F14     1.45  Pente.
+ 301.75  F15     2.75  Then it fades away, like breath on a window.
+ 304.50  F16     3.90  You know that one. It's in pentagon. It means five.
+ 308.40  F17     2.20  At eleven, the next one says four.
+ 310.60  F18     1.30  At midnight, it's three. They're
+ 311.90  F19     1.70  counting down,
+ 313.60  F20     1.45  and Boyd goes white,
+ 315.05  F21     3.00  because they've burned almost a hundred thousand of these things,
+ 318.05  F22     2.55  and nobody ever told him they were numbers.
+ 320.60  F23     3.55  So she digs out the oldest tape they have, from Boyd's very first week.
+ 324.15  F24     2.80  Ninety-six thousand, it says.
+ 326.95  F25     3.70  One an hour, for eleven years. It fits.
+ 330.65  F26     2.70  But that isn't what makes her take her headphones off.
+ 333.35  F27     3.95  It's the same voice. Eleven years apart.
+ 337.30  F28     1.76  It's the same man.
+ 339.06  CH6     1.34  chapter card
+ 340.40  G01     1.80  One o'clock. Two.
+ 342.20  G02     2.80  And at two in the morning, the last one comes out, and
+ 345.00  G03     3.50  it's so faint that it's gone before it reaches the floor.
+ 348.50  G04     2.95  Hen, it says. One.
+ 351.45  G05     1.80  And then it's three o'clock,
+ 353.25  G06     1.90  and they both stop breathing, and
+ 355.15  G07     2.70  they watch the rim... and nothing comes.
+ 357.85  G08     1.00
+ 358.85  G09     1.80  Nothing comes at ten past,
+ 360.65  G10     1.90  and nothing comes at half past.
+ 362.55  G11     1.75  And Boyd starts to laugh,
+ 364.30  G12     3.20  and then he's crying a little, because he's sixty years old
+ 367.50  G13     2.05  and he's had eleven years of this,
+ 369.55  G14     1.75  and it's finally empty.
+ 371.30  G15     1.55  It's over!
+ 372.85  G16     2.35  But Iris is still looking at the tapes.
+ 375.20  G17     4.90  Why would one man sound the same for ninety-six thousand monsters?
+ 380.10  G18     2.55  And then she thinks about the one they opened up.
+ 382.65  G19     2.65  No stomach. Hardly any bones.
+ 385.30  G20     3.30  And the later ones, so thin you can see through them.
+ 388.60  G21     3.00  Have you ever made a copy of a copy of a copy?
+ 391.60  G22     1.55  They were never an army.
+ 393.15  G23     1.65  They were one man.
+ 394.80  G24     1.70  A long, long time ago,
+ 396.50  G25     2.20  he leaned over and looked inside.
+ 398.70  G26     2.10  And the jar kept him,
+ 400.80  G27     2.30  and it's been handing out copies ever since,
+ 403.10  G28     1.70  until it ran out.
+ 404.80  G29     2.00  And when she turns around to tell Boyd,
+ 406.80  G30     1.65  his chair is empty.
+ 408.45  CH7     1.30  chapter card
+ 409.75  H01     2.10  He's already at the top of the ladder.
+ 411.85  H02     3.45  She hits the microphone so hard it screams.
+ 415.30  H03     1.45  Boyd, get down!
+ 416.75  H04     1.20  Don't look in it!
+ 417.95  H05     2.05  It's all right, miss. It's empty.
+ 420.00  H06     1.50  I can see the bottom.
+ 421.50  H07     2.00  And her blood goes cold,
+ 423.50  H08     2.20  because nobody can see the bottom.
+ 425.70  H09     5.90  It's in the file. Everyone who ever looked in there saw a dark hole, and nothing else.
+ 431.60  H10     2.40  There's something down here. It's...
+ 434.00  H11     1.50  it's a little light.
+ 435.50  H12     3.80  One thing stayed at the bottom of Pandora's jar. Hope.
+ 439.30  H13     3.25  And that's what it does when it's empty. It goes quiet, and
+ 442.55  H14     2.20  it lets you hope.
+ 444.75  H15     1.50  The ladder rocks. And
+ 446.25  H16     2.40  then there's nobody on it.
+ 448.65  H17     1.70  For a moment, nothing happens.
+ 450.35  H18     1.95  Then the floor starts to shake,
+ 452.30  H19     1.44  and she remembers the word.
+ 453.74  H20     1.21  Flood.
+ 454.95  H21     2.95  They come over the top like water,
+ 457.90  H22     1.15  hundreds of them, and
+ 459.05  H23     1.95  there's nothing thin about these.
+ 461.00  H24     2.70  They fill that room right up to the glass, and
+ 463.70  H25     1.70  she waits for them to break it.
+ 465.40  H26     3.10  But they don't. They just stand there and look at her,
+ 468.50  H27     2.95  and every single mouth is moving.
+ 471.45  H28     1.40  So she turns on the speaker.
+ 472.85  H29     1.90  And it isn't Greek anymore.
+ 474.75  H30     0.93
+ 475.68  H31     1.37  Twenty million.
+ 477.05  H32     3.85  Nineteen million, nine hundred and ninety-nine thousand,
+ 480.90  H33     2.40  nine hundred and
+ 483.30  H34     2.20  ninety-nine.
+ 485.50  I01     2.35  Boyd and Iris are ours.
+ 487.85  I02     1.05  But the jar,
+ 488.90  I03     0.85  the fire,
+ 489.75  I04     1.30  the mumbling, and
+ 491.05  I05     2.40  the thing with almost nothing inside it are
+ 493.45  I06     1.35  all in the file.
+ 494.80  I07     4.05  And it's still down there, in the cold, one every hour.
+ 498.85  I08     4.15  At that speed, it'll take about two thousand three hundred years to run out.
+ 503.00  I09     3.80  And then, one night, it'll go quiet.
+ 506.80  I10     3.00  And somebody nice, who's very, very tired,
+ 509.80  I11     1.80  is going to bring a ladder.
+ 511.60  BLK     0.25
+ 511.85  RULE    2.39
+ 514.24  TAIL   15.86  The next file is already open.
