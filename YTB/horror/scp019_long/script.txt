@@ -1,6 +1,6 @@
 SCP-019 EXPLAINED: THE MONSTER POT  (long-form episode 19, 16:9, about 9 min)
-DRAFT 1, for approval. Narrator: to be picked by the user (SCP-018 was B Russell).
-1429 spoken words. Target 165 wpm or more over the whole video (LONGS_LESSONS.md, "Tempo and loudness reset").
+APPROVED 2027-01-01. Voices picked by the user: narrator A Russell, Iris 1, Boyd 1.
+1430 spoken words. Target 165 wpm or more over the whole video (LONGS_LESSONS.md, "Tempo and loudness reset").
 
 Format: no Haru. Paper cut-out art, 16:9. Seven chapters. Ends on the RULE card, then the 15 s end-screen tail.
 Source (CC BY-SA): "SCP-019" by Sophia Light, SCP Wiki, https://scpwiki.com/scp-019. All art is our own.
@@ -60,7 +60,7 @@ Now, if you look down into it from above, you'll see nothing at all. It's just a
 [The jar tilts one finger's width. A roar. A grey wave.]
 And if you drop something inside... well, the file has one word for that. Flood.
 [An old painted vase turns. A painted woman lifts a lid.]
-You've probably thought of the name already. The file never says it, but there's a very old Greek story about a woman who opened something she shouldn't have, and let out every evil in the world. Pandora's box. Except it was never a box. Somebody translated it wrong, five hundred years ago. In the Greek, it's a jar. A big one.
+You've probably thought of the name already. The file never says it, but there's a very old Greek story about a woman who opened up something she shouldn't have, and let out every evil in the world. Pandora's box. Except it was never a box. Somebody translated it wrong, five hundred years ago. In the Greek, it's a jar. A big one.
 [The lid closes. One small light is left inside.]
 Everything horrible flew out of it. And just one thing stayed at the bottom: hope. Remember that.
 
