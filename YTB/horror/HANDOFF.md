@@ -226,6 +226,10 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   First long with the faster voice (167 wpm) and loud effects: compare its retention with SCP-017's. Not kids, AI use
   Yes, in the playlist. End screen from 8:46 (Best for viewer): point it at SCP-019 when that is out. SCP-017's end
   screen now points at SCP-018.
+- SCP-019 long PUBLISHED 2027-01-01: "SCP-019: It Makes a Monster Every Hour (SCP Explained)",
+  https://www.youtube.com/watch?v=CqwEz8TDin0, 8:50. Thumbnail: the Jaws poster, text DON'T LOOK IN (the monster came out
+  more shark than our creature; the user accepted it). Not kids, AI use Yes, in the playlist. End screen from 8:34 (Best
+  for viewer): point it at SCP-020 when that is out. SCP-018's end screen now points at SCP-019.
 - Shorts Related video (2026-12-16): SCP-008 Short > SCP-003 long, SCP-006 Short > SCP-006 long, SCP-007 Short > SCP-007 long.
   Every new SCP Short gets its Related video set to the matching long.
 - Darija versions on the Facebook Page Ù‚ØµØµ Ù‡Ø§Ø±Ùˆ Ø§Ù„Ù…Ø±Ø¹Ø¨Ø© (YTB/horror/facebook): Part 1 https://www.facebook.com/reel/1300685672216645 , Part 2 https://www.facebook.com/reel/3061539507571879 , Part 3 https://www.facebook.com/reel/4490946704487451 .
