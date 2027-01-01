@@ -18,7 +18,11 @@ Branch: `claude/dead-star-philosophy-reel-2kq6ee`. Commit + push there; no PRs u
   1,053 views. Monkey's Paw (95 s) kept 55.8% but ~21% watched, so the feed stopped at 107 views (typical 603). The Window (98 s)
   got 7 views (typical 673). Mujina (97 s): 13 views at 2.7 h (typical 187). The hooks worked; the length killed them.
   Plan scripts for about 45 s of voice, cut a scene before cutting the hook or the ending.
-- ENGLISH ONLY until the user says otherwise (Darija / Facebook versions on hold).
+- YouTube is English only. Darija for the Facebook Page is ON again since 2027-01-01 (the user's request).
+  Darija NARRATOR for the SCP longs, picked by the user from 5 samples (darija_narrator/make.py): Russell on Artlist with
+  the Eleven v4 model (group 623, voice 224911, language Arabic, stability 0.35), about 43 credits per 360 characters.
+  Speech recognition writes this voice as standard Arabic, so its score can't check the takes: the user's ear decides.
+  Darija scripts need the user's approval and corrections before voicing.
 - Every reel needs a clear, understandable ending (a closer line that makes the threat obvious, e.g. "I live alone.")
   and close-ups on the key reveal so it reads at a glance on a phone.
 - Pure horror (no philosophy question). Real, everyday situations that turn wrong; horror carried by sound and ambiguity.
