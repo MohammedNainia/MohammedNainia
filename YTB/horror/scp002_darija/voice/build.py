@@ -23,7 +23,7 @@ def hz(n, keep=.36, tempo=TEMPO, db=-17): return lev(fx(tight(M.trim(M.rd(os.pat
 def build(tag):
     sd = lambda k: M.trim(M.rd(os.path.join(H, 'takes', C[tag][k]))); rad = lambda k: lev(fx(sd(k), RAD), -18)
     seq = [('h1', hz('p1'), .7), ('room', hz('p2'), .55), ('seven', hz('p3'), .6), ('rule', hz('p4'), .9), ('inside', hz('p5', .5, 1.02), .8), ('whisper', hz('p6', .6, 1., -20), 1.3),
-           ('s1', rad('s1'), .45), ('h13', hz('p7'), .8), ('s2', rad('s2'), .5), ('s3', rad('s3'), 2.2), ('h14', hz('p8', .7, 1.), 1.1), ('window', hz('p9', .5), 2.0),
+           ('s1', rad('s1'), .45), ('h13', hz('p7'), .8), ('s2', rad('s2'), .5), ('s3', rad('s3'), 2.2), ('h14', hz('p8', .7, 1.), 1.1), ('window', hz('p9b', .5), 2.0),
            ('s4', lev(sd('s4'), -17), .5), ('s5', lev(sd('s5'), -17), 1.6), ('h17', lev(fx(hz('p1'), RAD), -18), .5)]
     o = []; p = 0.; lay = {}
     for n, x, g in seq: lay[n] = [round(p, 3), round(p + len(x) / SR, 3)]; o += [x, np.zeros(int(g * SR))]; p += len(x) / SR + g
