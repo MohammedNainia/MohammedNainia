@@ -1,0 +1,51 @@
+SCP-004 DARIJA, FACEBOOK REEL: "حضاش" (Eleven) (9:16, ONE complete reel, about 1:30, made to loop)
+DRAFT 1, 2027-01-02. Waiting for the user's approval. Nothing voiced yet.
+YOUSSEF tells it (same narrator voice as the other reels). New voices: THE CHIEF (a woman), THE TEN (counting, one word each).
+Words on screen in Darija only. Source: "SCP-004" by deusprogrammer, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
+From the file: the old wooden door in an empty factory, 12 keys (10 tear you apart, 1 breaks the mind, 1 is safe), the black room with no walls behind the safe key,
+the people who live inside for good, families told they died and given made bodies to bury, the blackout of 53 minutes, people felt standing next to them, the huge green creature, light keeps it away.
+Ours: Youssef, the Chief, ten people, the photo, the count, "eleven", and the ending.
+Plants and payoffs: "my children buried me" (h1) -> h16. "Ten people. And me." (h6) -> ELEVEN. He left the light once (h9) -> that is when he died. Nobody talks to him (h10) -> h15.
+"Made bodies" (h7) -> his was real (h16). Hidden in the pictures: a photo with a candle on the shelf (it is him), ten beds, ten plates, and he has no shadow.
+PRONUNCIATION: one light r where needed, marks go in the voice text only (see SCP-003).
+
+[HOOK] A grave in the rain. Two children with an umbrella. Cut: Youssef under one lamp, black all around him, looking straight at us.
+h1   YOUSSEF  ولادي دفنوني عامين هادي. وأنا باقي حي.
+
+[THE DOOR] An old wooden door standing in an empty factory. Twelve rusty keys on nails.
+h2   YOUSSEF  كلشي بدا من هاد الباب. عندو طناش ديال السوارت.
+h3   YOUSSEF  عشرة، كيقطعوك طراف. وحدة، كتخرج ليك العقل.
+h4   YOUSSEF  ووحدة... كتدخلك لهنا.
+
+[THE ROOM] The door opens on black. Pull back and back: a tiny island of lamps, beds and a table in endless darkness.
+h5   YOUSSEF  بيت ما فيه لا حيوط، لا سقف. غير الظلام.
+h6   YOUSSEF  ساكنين فيه عشرة ديال الناس. وأنا معاهم.
+h7   YOUSSEF  ممنوع نخرجو. قالو لعائلاتنا بلي متنا، وعطاوهم جثث مصنوعة، باش يدفنوها.
+
+[THE RULE] A yellow line on the floor, where the light stops.
+h8   YOUSSEF  وعندنا قانون واحد. ما تخرجش من الضو.
+h9   YOUSSEF  أنا خرجت منو مرة وحدة. طارت ليا تصويرة ديال ولادي، وتبعتها. طفا ليا البيل... ورجعت.
+h10  YOUSSEF  ومن داك النهار، حتى واحد ما بقا كيهضر معايا.
+
+[THE BLACKOUT] The lamps die one after the other, from far to near. Full black. Only eyes, and a red emergency light that barely shows hands.
+h11  YOUSSEF  وواحد الليلة، طفاو اللامبات كاملين.
+c1   CHIEF    حتى واحد ما يتحرك! حسبو!
+t    THE TEN  واحد. جوج. تلاتة. ربعة. خمسة. ستة. سبعة. تمنية. تسعود. عشرة.
+     [One second of silence. Then, very close:]
+x    ???      حضاش.
+     [Silence. Nobody breathes.]
+c2   CHIEF    شكون... شكون قال حضاش؟
+h12  YOUSSEF  تلاتة وخمسين دقيقة فالظلام. وهوما كيحسو بشي حد واقف حداهم.
+
+[THE LIGHT] The lamps come back on. The ten are in a tight circle, crying, holding each other.
+h13  YOUSSEF  رجع الضو. وعاودو حسبو. عشرة.
+h14  YOUSSEF  وأنا كنغوت: حضاش! أنا هو حضاش!
+h15  YOUSSEF  وحتى واحد ما دار عندي.
+     [The Chief walks straight through him. Behind her, the photo with the candle: it is him.]
+h16  YOUSSEF  داك الساعة عرفت. الجثة اللي دفنو ولادي... ما كانتش مصنوعة.
+
+[THE END] The ten look at the dark. We are behind Youssef now, looking at them from outside the yellow line.
+h17  YOUSSEF  هوما ماشي خايفين من الظلام. خايفين مني أنا.
+     [He hears a breath. Very slowly, he turns his head.]
+h18  YOUSSEF  وأنا... خايف من هادا اللي ورايا.
+     [Behind him, as tall as a building, one green eye opens. It blinks: black. Straight back to the grave.]
