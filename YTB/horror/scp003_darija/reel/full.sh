@@ -1,0 +1,2 @@
+# every shot at 1080x1920 into exr/ (already finished frames are kept)
+for s in ${@:-hook old self gauge eat guard sign keep rat dark drop wake run slam scar hair voice mother lean rise grab back leave wash real home kid last}; do "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -P reel.py -- --shot $s --spp 32 --out exr --keep > r_$s.log 2>&1; echo "$s $(grep -ac FRAME r_$s.log) $(date +%T)"; done

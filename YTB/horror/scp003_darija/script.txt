@@ -1,0 +1,44 @@
+SCP-003 DARIJA, FACEBOOK REEL: "ما تبردش" (9:16, ONE complete reel, under 90 s, made to loop)
+Written 2027-01-02 overnight. The user said: go through the full process without waiting for approval. NOT PUBLISHED: he checks the finished draft first.
+ADIL tells it (same narrator voice as SCP-001 and SCP-002). New voices: THE VOICE (his dead mother), THE RADIO (his chief), THE GIRL (his daughter).
+Words on screen in Darija only. Source: "SCP-003" by Xian, rewritten by thedeadlymoose, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
+From the file: a board like a computer motherboard made of hair, nails and shell, older than any computer; the stone under it; 35 degrees;
+it grows and eats metal and stone when cold; if the power fails staff must put bare skin on it and not let go; when it touches a living thing it stops
+eating and studies it, copies it; voices inside the head.
+Ours: Adil, his scar, his mother's voice, the hand, the copy that goes home, the daughter.
+Plants and payoffs: scar (h8) -> clean hand (h11) -> no scar (h13). "She must not get cold" (h1) -> cold hand (k1) -> "I must not get cold" (h16). Last line runs into the first.
+
+[HOOK] Very close on the board: chips with fingernails, hair that moves, heat lamps glowing red. It breathes.
+h1   ADIL   هاد اللوحة مصنوعة من الضفار، والشعر. وأهم حاجة... ما تبردش.
+
+[WHAT IT IS] The board on its carved stone, in a cell, under the lamps.
+h2   ADIL   قدم من أي كمبيوتر فالعالم. وما صاوبها حتى واحد. كبرات بوحدها.
+h3   ADIL   إلا نزلات الحرارة على خمسة وتلاتين، كتفيق. وكتبدا تاكل. الحديد، الحجر، كلشي.
+
+[THE RULE]
+h4   ADIL   أنا كنعس عليها بالليل. وعندنا قانون واحد. إلا تقطع الضو، حط عليها يدك. وما تحيدهاش.
+h5   ADIL   حيت إلا قاست شي حاجة حية، كتوقف الماكلة. وكتبدا تقراها، بحال شي كتاب.
+
+[THE NIGHT] The lamps die one by one. The needle falls.
+h6   ADIL   وواحد الليلة... تقطع الضو.
+h7   ADIL   ربعين. سبعة وتلاتين. خمسة وتلاتين.
+h8   ADIL   سمعتها كتاكل فالطبلة. جريت، وحطيت عليها يدي. اليد اللي فيها واحد الجرح قديم.
+h9   ADIL   وقفات.   [silence]   ومن بعد، الشعر بدا كيطلع مع صباعي.
+m1   VOICE  وليدي... واش بردتي؟
+h10  ADIL   هادا صوت الوالدة. والوالدة، ميتة هادي عشر سنين.
+m2   VOICE  ما تحيدش يدك. قربت نكمل.
+h11  ADIL   ومن وسط اللوحة، خرجات يد. بحال يدي. غير ما فيهاش الجرح.
+     [The clean hand closes over his. Black.]
+
+[AFTER] The lamps come back on.
+r1   RADIO  عادل! صافي، الضو رجع. حيد يدك.
+h12  ADIL   حيدت يدي. كلشي عادي. ومشيت للدار.
+h13  ADIL   غسلت يدي... والجرح ما كاينش.
+h14  ADIL   عاد فهمت. عادل الحقيقي... باقي تما.
+     [In the cell: a face and a scarred hand, half sunk in the board, alive.]
+
+[HOME] He sits between three heaters. His little girl takes his hand.
+h15  ADIL   دابا أنا ساكن فدارو، مع بنتو.
+k1   GIRL   بابا! علاش يدك باردة هاكا؟
+h16  ADIL   وأهم حاجة... ما نبردش.
+     [Hair slides out of his sleeve. Cut back to the first picture.]
