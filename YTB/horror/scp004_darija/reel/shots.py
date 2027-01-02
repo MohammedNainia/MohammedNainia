@@ -35,5 +35,6 @@ SHOTS = [
  ('scared', 76.333, 79.083, 'isle yo', {}),
  ('turn', 79.083, 84.0, 'yo eye last', {}),
  ('ph_kids', 90, 91, 'grave kids', {}),
+ ('cover', 92, 93, 'yo eye last', {}),
  ('ph_yo', 91, 92, 'isle yo', {}),
 ]

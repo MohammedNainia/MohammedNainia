@@ -169,6 +169,6 @@ if 'last' in NEED:
     rounded_box('void', (160, 160, .1), (0, 0, -.05), .001, clay('vfl', (.030, .031, .033), rough=.38, sss=0, bump=.5, scale=.01, bumpdist=20, coat=.3)); TTH = clay('fang', (.40, .37, .22), rough=.28, sss=.1, bump=.6, thumb=.5, scale=.03, bumpdist=30, coat=.6); rt_ = random.Random(4); GUM = clay('gum', (.05, .022, .020), rough=.25, bump=1, thumb=1, scale=.015, bumpdist=80, coat=.8); JUP, JLO = C.empty('JUP'), C.empty('JLO')
     for k in range(17):
         a = lerp(-1.05, 1.05, k / 16); x, y = 9.2 * sin(a), 15.5 - 6.3 * cos(a); big = 1.5 if k in (5, 11) else 1
-        for J_, sg, z0, L0 in ((JUP, -1, 5.0, 2.3), (JLO, 1, .0, 1.7)): ln = L0 * big * rt_.uniform(.75, 1.1); o = fuse('th', capsule((x, y, z0), (x * .97 + rt_.uniform(-.1, .1), y - .25, z0 + sg * ln), .50, .06, 14), .045, TTH, 3); put(o, J_)
+        for J_, sg, z0, L0 in ((JUP, -1, 5.0, 2.3), (JLO, 1, .0, 1.7)): ln = L0 * big * rt_.uniform(.75, 1.1); o = fuse('th', capsule((x, y, z0), (x * .97 + rt_.uniform(-.1, .1), y - .25, z0 + sg * ln), .50, .08, 70), .040, TTH, 4); put(o, J_)
     for J_, z in ((JUP, 5.3), (JLO, -.1)): put(fuse('gm', [E(9.2 * sin(a), 15.7 - 6.3 * cos(a), z, .85, .8, .60) for a in [lerp(-1.2, 1.2, q / 40) for q in range(41)]], .11, GUM, 4), J_)
 # ------------------------------------------------ world
