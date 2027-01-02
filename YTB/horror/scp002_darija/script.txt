@@ -1,0 +1,53 @@
+SCP-002 DARIJA, FACEBOOK REEL: "البيت" (9:16, ONE complete reel, about 2 min, made to loop)
+DRAFT 1, 2027-01-02. Waiting for the user's corrections. Not voiced.
+HAMZA tells it (same narrator as SCP-001). SAID: new voice, heard on the walkie-talkie and at the end.
+Words on screen in Darija only. Source: "SCP-002", unknown author, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
+From the file: the ball of flesh from orbit, the iron hatch, the cheap flat, a window you can't see from outside, 7 missing,
+new furniture after people vanish, bone and woven hair, four children's toys, animals don't work (only living people), always keep touching your partner because your senses lie, the radio.
+Ours: Hamza, Said, Karim, the ring, the hand, what the window shows, and the ending.
+Plants and payoffs: no radio (h3) -> radio (s5). Window (h4) -> h16. Never let go (h7) -> s3. First line = last line: the reel loops.
+
+[HOOK] The bone chair in lamplight. Push in on the armrest: it ends in finger bones, with a silver ring.
+h1  HAMZA  هاد الكرسي كان بنادم. سميتو كريم، وكان صاحبي.
+
+[THE ROOM] Fire falls from the sky. A ball of flesh, an iron hatch. It opens: warm light, a normal living room.
+h2  HAMZA  من السما طاحت واحد الكورة ديال اللحم، قد الدار. فيها باب ديال الحديد.
+h3  HAMZA  ومورا الباب، كاين بيت. تلفازة، زربية، وضو شاعل. فيه كلشي، غير الراديو اللي ما كاينش.
+h4  HAMZA  وفيه شرجم. ولكن من برا، ما كاين حتى شرجم.
+
+[SEVEN] Silhouettes walk in one by one. After each one, a new object pops up in the room.
+h5  HAMZA  سبعة ديال الناس دخلو. حتى واحد ما خرج. وكل مرة كيغبر شي واحد، كتزاد فالبيت شي حاجة جديدة.
+h5b HAMZA  جربو يدخلو ليه الفيران، والقرودة. والو. هاد البيت باغي غير بنادم. وباغيه حي.
+h6  HAMZA  كريم كان هو السابع. وفديك الليلة، بان الكرسي.
+
+[THE RULE] Two gloves grip each other in front of the hatch.
+h7  HAMZA  عندنا قانون واحد. ما تطلقش من يد صاحبك. حيت لداخل، عينيك كيكدبو عليك.
+h8  HAMZA  شديت فيد سعيد، ودخلنا.
+
+[INSIDE] Slow walk. The walls breathe. He touches the rug, then the chair.
+h9  HAMZA  البيت كان سخون. والحيوط كيتنفسو.
+h10 HAMZA  قسيت الزربية. ماشي صوف. شعر ديال بنادم.
+h10b HAMZA  وفالقنت، كاينين ربعة ديال اللعب ديال الدراري الصغار. وحنا... عمرنا ما دخلنا شي دري.
+h11 HAMZA  قسيت الكرسي. ماشي خشب. عظم. وفيه الخاتم ديال كريم.
+h12 HAMZA  (whisper)  سعيد... هادا كريم.
+
+[THE HAND] The walkie-talkie crackles. Hamza's face. Everything else stops.
+s1  SAID   (radio)  حمزة! فين نتا؟
+h13 HAMZA  أنا حداك. شاد فيدك.
+s2  SAID   (radio)  حمزة... أنا برا.
+s3  SAID   (radio)  نتا طلقتي من يدي قدام الباب.
+    [2 s of silence. Slowly down his arm, to the hand he is holding.]
+h14 HAMZA  واليد اللي شاد... زيرات عليا.
+    [The hand comes out of the wall.]
+
+[THE WINDOW] He runs. Where the hatch was, there is only wall. He turns to the window: Said is right there.
+h15 HAMZA  جريت للباب. الباب ما بقاش.
+h16 HAMZA  بقا غير الشرجم. ومنو بان ليا سعيد. كنضرب فالزاج، وكنغوت. كيشوف فيا... وما كيشوفنيش.
+    [From outside: Said stares at bare flesh. No window. No sound. The room lamp goes off.]
+
+[THE END] Morning. Said alone at the hatch, looking in. On the table, something new.
+s4  SAID   فالصباح، حليت الباب. حمزة ما كاينش.
+s5  SAID   ولكن فالبيت، كاين واحد الراديو جديد.
+    [The radio. No cable. Its dial lights up by itself. Hamza's voice, through the radio:]
+h17 HAMZA  (from the radio)  هاد الكرسي كان بنادم. سميتو كريم، وكان صاحبي...
+    [Cut in the middle of the crackle, straight back to the first picture.]
