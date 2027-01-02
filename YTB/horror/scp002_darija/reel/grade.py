@@ -1,6 +1,6 @@
 """EXR -> display picture (bloom, tone curve, clay grade, grain). Shared by sheet.py (tests) and post.py (finals)"""
 import math, numpy as np, cv2, OpenEXR
-EXPO = {}
+EXPO = {'toys': 1.6}
 def smooth(a, b, x): t = np.clip((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t)
 def grade(p, sh, g, W=1080, H=1920):
     F = OpenEXR.File(p, separate_channels=True); ch = {}
