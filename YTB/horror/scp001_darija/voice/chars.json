@@ -1,0 +1,25 @@
+{
+ "yA": {
+  "seed": "yA_seed_207.wav",
+  "y1": "yA_y1_7.wav"
+ },
+ "yB": {
+  "seed": "yB_seed_107.wav",
+  "y1": "yB_y1_7.wav"
+ },
+ "rA": {
+  "seed": "rA_seed_107.wav",
+  "r1": "rA_r1_207.wav",
+  "r2": "rA_r2_7.wav"
+ },
+ "rB": {
+  "seed": "rB_seed_107.wav",
+  "r1": "rB_r1_207.wav",
+  "r2": "rB_r2_7.wav"
+ },
+ "v": {
+  "seed": "v_seed_207.wav",
+  "v1": "nsaA_107.wav",
+  "v2": "hrabA_107.wav"
+ }
+}

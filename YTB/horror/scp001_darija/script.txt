@@ -1,0 +1,25 @@
+SCP-001 DARIJA, FACEBOOK REEL: "العملاق" (9:16, ONE complete reel, about 75 s; the user wants one reel, no parts)
+DRAFT 2, 2027-01-02. Waiting for the user's corrections. Narrator: Russell (Darija voice). YASSINE, RADIO, VOICE: voices to choose.
+Words on screen in Darija only. Source: "Dr Clef's Proposal" by DrClef, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
+From the file: the giant, gate, burning sword, robot, 100 drones, missile, the word in the head, one watcher 10 km away, the message from the future.
+Ours: Yassine, the radio, "tomorrow" and his own name on the message (the file: years ahead, from the watch post), RUN, and the ending.
+Left out on purpose (religion): the garden, its tree, Cain, the word angel. It is only "a giant" and "a gate".
+
+n1  NARR     هاد العملاق عمرو ما تحرك. واللي قرب ليه، كيموت.
+n2  NARR     واقف وسط الصحرا، قدام واحد الباب كبير. راسو هابط، وفيدو سيف شاعلة فيه العافية.
+n3  NARR     صيفطو ليه مية درون، تحرقو كاملين. ضربوه بصاروخ، تحرقات البلاصة اللي خرج منها الصاروخ.
+n4  NARR     ولكن اللي كيخلع كتر، هو الصوت. اللي شاف العملاق، كيسمع كلمة وحدة فراسو. وكيديرها، بزز منو.
+v1  VOICE    نسا.      (the user: say NSA, not nsi)
+n5  NARR     وكينسا كلشي.
+n6  NARR     ياسين كيعس عليه، بوحدو، من عشرة كيلومتر.
+r1  RADIO    إلا تحرك، عيط لينا.
+y1  YASSINE  وإلا ما تحركش؟
+r2  RADIO    عمرو ما تحرك.
+n7  NARR     واحد الليلة، وصلاتو رسالة. "العملاق مشى. الباب تحل."
+n8  NARR     شاف فالمنظار. العملاق باقي فبلاصتو.
+n9  NARR     ولكن الرسالة، فيها سميتو هو. والتاريخ ديالها، غدا.
+n10 NARR     عاود شاف. وهاد المرة، سمع الكلمة.
+v2  VOICE    هرب.
+n11 NARR     العملاق هز راسو. ودار جيهة الباب.
+n12 NARR     عمرو ما كان كيمنعنا ندخلو. كان كيمنع شي حاجة تخرج.
+             [the gate opens. Black.]

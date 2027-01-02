@@ -257,3 +257,7 @@ Haru (Samara) + the voice on the monitor (a soft older woman; crackly, close-mik
 Visuals: dark living room, monitor sound-LEDs jumping; nursery with a rotating star nightlight projector; the search (closet,
 crib, curtains); final shot on the monitor's night-vision screen (render-to-texture): the baby's eyes open and a pale hand rests on
 the crib rail, inside the room she just checked. Reuse the house from scenes/mum.html.
+
+## SCP-001 Darija reel (Facebook)
+- One complete reel, never parts. Voice approved: `scp001_darija/voice/scp001_darija_fixed.mp3` (B character voices; the giant says "nsa", not "nsi").
+- `scp001_darija/styletest/`: 5 s look tests from one acted Blender scene. `scene.py --exr`, then `styles.py clay,oil,engrave,comic`, then `cut.py`. Waiting for the user's style pick before animating the full 60 s.
