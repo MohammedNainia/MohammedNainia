@@ -170,4 +170,5 @@ if opt('--blend'): bpy.ops.wm.save_as_mainfile(filepath=os.path.join(H, opt('--b
 fr = [int(v) for v in opt('--frames').split(',') if int(v) <= N_] if opt('--frames') else range(1, N_ + 1); FUN = globals()[SHOT]
 for f in fr:
     if os.path.exists(os.path.join(OUT, f'{SHOT}_{f:03d}.exr')) and '--keep' in ARGV: continue
-    t0 = time.time(); FUN(f); sc.render.filepath = os.path.join(OUT, f'{SHOT}_{f:03d}'); bpy.ops.render.render(write_still=True); print('FRAME', SHOT, f, round(time.time() - t0, 1), flush=True)
+    t0 = time.time(); FUN(f); q_ = os.environ.get('CAMX'); q_ and cam(*eval(q_), 9, None, 0, 0, f)   # CAMX=(loc),(tgt),lens: other framing for the cover
+    sc.render.filepath = os.path.join(OUT, f'{SHOT}_{f:03d}'); bpy.ops.render.render(write_still=True); print('FRAME', SHOT, f, round(time.time() - t0, 1), flush=True)
