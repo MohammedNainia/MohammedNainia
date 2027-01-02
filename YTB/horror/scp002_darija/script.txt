@@ -1,5 +1,5 @@
-SCP-002 DARIJA, FACEBOOK REEL: "البيت" (9:16, ONE complete reel, about 2 min, made to loop)
-DRAFT 1, 2027-01-02. Waiting for the user's corrections. Not voiced.
+SCP-002 DARIJA, FACEBOOK REEL: "البيت" (9:16, ONE complete reel, about 1:50, made to loop)
+APPROVED by the user 2027-01-02. Voiced: 1:44 of speech (voice/build.py). Said: option A or B, the user's choice.
 HAMZA tells it (same narrator as SCP-001). SAID: new voice, heard on the walkie-talkie and at the end.
 Words on screen in Darija only. Source: "SCP-002", unknown author, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
 From the file: the ball of flesh from orbit, the iron hatch, the cheap flat, a window you can't see from outside, 7 missing,

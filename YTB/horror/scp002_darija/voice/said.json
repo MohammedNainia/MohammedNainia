@@ -1,0 +1,18 @@
+{
+ "A": {
+  "seed": "A_seed_207.wav",
+  "s1": "A_s1_307.wav",
+  "s2": "A_s2_7.wav",
+  "s3": "A_s3_7.wav",
+  "s4": "A_s4_207.wav",
+  "s5": "A_s5_7.wav"
+ },
+ "B": {
+  "seed": "B_seed_207.wav",
+  "s1": "B_s1_207.wav",
+  "s2": "B_s2_7.wav",
+  "s3": "B_s3_7.wav",
+  "s4": "B_s4_7.wav",
+  "s5": "B_s5_7.wav"
+ }
+}
