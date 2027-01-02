@@ -266,3 +266,4 @@ the crib rail, inside the room she just checked. Reuse the house from scenes/mum
 - User chose the clay style (test 1), asked for correct hands and a gigantic, terrifying giant. Built in YTB/horror/scp001_darija/reel: 25 shots, 63 s, 1080x1920, 12 fps poses in a 24 fps file, -15.7 LUFS.
 - Rebuild: full.sh (Blender to exr/), post.py (look and captions to fin/), 8 black frames 749-756, mix.py (sound), enc2.py 1 756 out.mp4 20.
 - Sent to the user for approval. NOT posted: Facebook Page only after his yes. Caption must credit "Dr Clef's Proposal" by DrClef, SCP Wiki, CC BY-SA 3.0.
+- Facebook Page renamed by the user from "قصص هارو المرعبة" to "ملفات SCP بالدارجة" on 2027-01-02 (name locked 60 days). Picture, cover and bio changed to the YouTube art (facebook/scp_*). Old Haru posts and reels are still on the Page. Reel caption draft: scp001_darija/caption.txt, not posted yet.
