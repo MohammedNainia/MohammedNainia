@@ -1,5 +1,5 @@
 SCP-004 DARIJA, FACEBOOK REEL: "حضاش" (Eleven) (9:16, ONE complete reel, about 1:30, made to loop)
-DRAFT 1, 2027-01-02. Waiting for the user's approval. Nothing voiced yet.
+APPROVED by the user 2027-01-02. Voiced: 1:22 (voice/build.py -> narration.mp3). Voices sent to the user for approval.
 YOUSSEF tells it (same narrator voice as the other reels). New voices: THE CHIEF (a woman), THE TEN (counting, one word each).
 Words on screen in Darija only. Source: "SCP-004" by deusprogrammer, SCP Wiki, CC BY-SA 3.0 (credit in the caption).
 From the file: the old wooden door in an empty factory, 12 keys (10 tear you apart, 1 breaks the mind, 1 is safe), the black room with no walls behind the safe key,
